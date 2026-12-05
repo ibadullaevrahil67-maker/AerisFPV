@@ -28,14 +28,14 @@ std::vector<Entry> search_index;
 const NavItem navigation[] = {{ui::icon::Gauge, "Aim", {}, 0},
                               {ui::icon::Eye, "ESP", {"Elements", "Colors"}, 2},
                               {ui::icon::Game, "Drone", {}, 0},
-                              {ui::icon::Zap, "Movement", {}, 0},
+                              {ui::icon::Zap, "Miscellaneous", {}, 0},
                               {ui::icon::Flag, "Teleport", {}, 0},
                               {ui::icon::Folder, "Config", {}, 0},
                               {ui::icon::Sliders, "Settings", {"Appearance", "Keys", "Capture privacy"}, 3}};
 const NavItem translated[] = {{ui::icon::Gauge, "Сайлент", {}, 0},
                               {ui::icon::Eye, "ВХ", {"Элементы", "Цвета"}, 2},
                               {ui::icon::Game, "Дрон", {}, 0},
-                              {ui::icon::Zap, "Движение", {}, 0},
+                              {ui::icon::Zap, "Прочее", {}, 0},
                               {ui::icon::Flag, "Телепорт", {}, 0},
                               {ui::icon::Folder, "Конфиг", {}, 0},
                               {ui::icon::Sliders, "Настройки", {"Вид", "Клавиши", "Скрытие при записи"}, 3}};

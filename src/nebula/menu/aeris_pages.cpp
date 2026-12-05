@@ -372,8 +372,6 @@ void ConfigPage()
         }
         ImGui::EndDisabled();
         Hint(busy?Tr("Working…","Выполняется…"):ConfigMessage(state.value("message",std::string{})));
-        Hint(Tr("Settings are saved separately from autosave. Loading never enables game effects automatically.",
-                "Конфиги хранятся отдельно от автосохранения. Загрузка не включает игровые функции автоматически."));
     }
     EndGroup();
     EndColumns();
