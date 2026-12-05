@@ -1,4 +1,5 @@
 #include "core.h"
+#include "config_library.h"
 #include <algorithm>
 #include <bcrypt.h>
 #include <cmath>
@@ -187,7 +188,7 @@ void Config::validate()
     esp_distance = bounded(esp_distance, 1, 500, 500);
     aim_distance = bounded(aim_distance, 1, 500, 500);
     fov = bounded(fov, 1, 90, 10);
-    fly_speed = bounded(fly_speed, 1, 20, 5);
+    fly_speed = std::round(bounded(fly_speed, 1, 20, 5));
     drone_speed = bounded(drone_speed, 5, 200, 200);
     std::vector<std::string> allies;
     for(const auto &a:drone_allies){
@@ -196,7 +197,7 @@ void Config::validate()
         if(!k.empty()&&std::none_of(allies.begin(),allies.end(),[&](const auto &b){return ally_key(b)==k;}))allies.push_back(a);
     }
     drone_allies=std::move(allies);
-    multiplier = bounded(multiplier, 1, 3, 1.5);
+    multiplier = std::round(bounded(multiplier, 1, 3, 2));
     if (bone != "head" && bone != "chest")
         bone = "head";
     if (priority != "crosshair" && priority != "distance" && priority != "health")
@@ -239,15 +240,11 @@ void Config::validate()
     std::vector<int> used;
     for (size_t i = 0; i < 4; ++i)
     {
-        if (*keys[i] < VK_F1 || *keys[i] > VK_F12)
-        {
-            if (i != 0 || *keys[i] != VK_INSERT)
-                *keys[i] = defaults[i];
-        }
+        if (!valid_binding_key(*keys[i])) *keys[i] = defaults[i];
         if (std::find(used.begin(), used.end(), *keys[i]) != used.end())
         {
             *keys[i] = defaults[i];
-            while (std::find(used.begin(), used.end(), *keys[i]) != used.end())
+            while (!valid_binding_key(*keys[i]) || std::find(used.begin(), used.end(), *keys[i]) != used.end())
                 ++*keys[i];
         }
         used.push_back(*keys[i]);
@@ -314,7 +311,7 @@ Config Config::load(const std::filesystem::path &p, std::string &warning)
         c.fly_speed = j.value("fly_speed_mps", 5.);
         c.drone_speed = j.value("drone_speed_mps", 200.);
         c.drone_allies = j.value("drone_allies", std::vector<std::string>{});
-        c.multiplier = j.value("speed_multiplier", 1.5);
+        c.multiplier = j.value("speed_multiplier", 2.);
         c.appearance = j.value("appearance", default_appearance());
         c.visuals = j.value("visuals", default_visuals());
         c.show_fov = j.value("show_fov", true);

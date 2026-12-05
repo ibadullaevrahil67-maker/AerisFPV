@@ -76,6 +76,7 @@ void SetDpi(float value)
     style.ScrollbarSize = dp(5);
     style.DisabledAlpha = .45f;
     style.HoverDelayShort = .35f;
+    style.Colors[ImGuiCol_NavCursor] = {0, 0, 0, 0};
 }
 void SetAccent(int index, bool instant)
 {
@@ -140,7 +141,7 @@ void Tick(float seconds)
     c[ImGuiCol_ScrollbarGrabHovered] = P.textMute;
     c[ImGuiCol_ScrollbarGrabActive] = P.accent;
     c[ImGuiCol_TextSelectedBg] = WithAlpha(P.accent, .22f);
-    c[ImGuiCol_NavCursor] = P.accent;
+    c[ImGuiCol_NavCursor] = {0, 0, 0, 0};
 }
 bool IsAnimating()
 {

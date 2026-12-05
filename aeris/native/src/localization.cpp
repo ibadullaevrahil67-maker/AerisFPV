@@ -146,6 +146,18 @@ const std::unordered_map<std::wstring_view,std::wstring_view>& russian() {
         {L"Activate your license to continue",L"Активируйте лицензию для продолжения"},
         {L"License valid",L"Лицензия действительна"},
         {L"days left",L"дней осталось"},
+        {L"Through obstacles",L"Сквозь препятствия"},
+        {L"Target drones",L"Наводиться на дроны"},
+        {L"Player names",L"Ники игроков"},
+        {L"Drone boxes and distance",L"Рамка и дистанция дронов"},
+        {L"Combat drone crates",L"Ящики с боевыми дронами"},
+        {L"Invulnerability (host)",L"Бессмертие (хост)"},
+        {L"Infinite ammunition (host)",L"Бесконечные патроны (хост)"},
+        {L"Drone autopilot",L"Автопилот дрона"},
+        {L"Drone flight speed (m/s)",L"Скорость полёта (м/с)"},
+        {L"Soldier flight (host)",L"Полёт солдата (хост)"},
+        {L"Soldier speed (host)",L"Ускорение солдата (хост)"},
+        {L"Hide ESP from recordings",L"Скрывать ВХ при записи"},
     };
     return items;
 }

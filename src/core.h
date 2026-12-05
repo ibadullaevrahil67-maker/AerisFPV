@@ -90,7 +90,7 @@ Json default_visuals();
 struct Config
 {
     bool box{true}, skeleton{true}, distance{true}, player_names{true}, silent{}, through_obstacles{}, fly{}, speed{}, god{}, infinite_ammo{};
-    double esp_distance{500}, aim_distance{500}, fov{10}, drone_speed{200}, fly_speed{5}, multiplier{1.5};
+    double esp_distance{500}, aim_distance{500}, fov{10}, drone_speed{200}, fly_speed{5}, multiplier{2};
     std::vector<std::string> drone_allies;
     bool drone_ally(const std::string &) const;
     std::string bone{"head"};

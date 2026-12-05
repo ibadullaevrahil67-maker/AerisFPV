@@ -37,4 +37,9 @@ bool BeginColumns(const char* id, float left_weight = 0.5f);
 void NextColumn();
 void EndColumns();
 void DrawAerisPage(int page, int sub);
+bool CapturingKey();
+bool CaptureKeyInput(int key, bool down);
+bool BindingKeyBlocked(int key);
+void CancelKeyCapture();
+void RestartTransition();
 } // namespace menu
