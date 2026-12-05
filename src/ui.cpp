@@ -4,7 +4,8 @@
 #include "launcher.h"
 #include "nebula/renderer.h"
 #include "nebula/widgets.h"
-#include "game_graphics.h"
+#include "config_library.h"
+#include <future>
 #include "teleport.h"
 #include <condition_variable>
 #include "gpu_overlay.h"
@@ -176,9 +177,9 @@ struct Host
     int cw = 1280, ch = 800;
     std::wstring last_status;
     Time status_at{}, menu_log_at{};
-    Time graphics_retry_at{};
-    std::optional<GraphicsAction> graphics_action;
-    std::string graphics_status;
+    struct ConfigResult { std::vector<std::string> names; std::optional<Config> loaded; std::string message; };
+    std::future<ConfigResult> config_task;
+    Json config_state={{"names",Json::array()},{"busy",false},{"message",""}};
     unsigned updates{};
     double max_render{}, max_submit{};
     std::string selected_player, selected_drone_target;
@@ -192,6 +193,7 @@ struct Host
     bool close_wait_logged{};
     explicit Host(Application &v) : a(v), writer(v)
     {
+        config_action("refresh","");
     }
     Config config()
     {
@@ -201,6 +203,7 @@ struct Host
     Json settings(const Config &c)
     {
         auto data = aeris_settings(c);
+        data["configs"] = config_state;
         std::lock_guard lock(a.mutex);
         if (teleport_generation != a.snapshot->generation || teleport_game_state != a.snapshot->game_state)
         {
@@ -226,40 +229,49 @@ struct Host
             return L"Открыто несколько копий игры. Закройте лишние.";
         return {};
     }
-    void update_graphics()
+    void config_action(const std::string &action, const std::string &name)
     {
-        if (!graphics_action || Clock::now() < graphics_retry_at)
-            return;
-        try
-        {
-            const auto result = update_game_graphics(game_graphics_path(), *graphics_action);
-            const auto limit = std::to_string(game_frame_rate_limit);
-            switch (result)
+        if(config_task.valid()) return;
+        config_state["busy"]=true;
+        config_state["message"]="";
+        const auto snapshot=config();
+        config_task=std::async(std::launch::async,[root=a.root,action,name,snapshot]{
+            ConfigResult result;
+            try
             {
-            case GraphicsResult::applied: graphics_status = "Лимит " + limit + " FPS сохранён. Действует при следующем запуске игры."; break;
-            case GraphicsResult::restored: graphics_status = "Прежний лимит FPS восстановлен."; break;
-            case GraphicsResult::unchanged: graphics_status = "В игре уже установлен лимит не выше " + limit + " FPS."; break;
-            case GraphicsResult::no_backup: graphics_status = "Нет прежнего лимита, сохранённого Aeris."; break;
-            case GraphicsResult::limit_already_changed: graphics_status = "Игра уже изменила лимит FPS. Сохранено текущее значение."; break;
-            case GraphicsResult::game_running:
-                graphics_retry_at = Clock::now() + std::chrono::seconds(1);
-                if (graphics_status == "Ожидание выхода из игры. Оставьте Aeris открытой.")
-                    return;
-                graphics_status = "Ожидание выхода из игры. Оставьте Aeris открытой.";
-                last_status = status();
-                dirty = true;
-                return;
+                ConfigLibrary library(root);
+                if(action=="save") { library.save(name,snapshot); result.message="saved"; }
+                else if(action=="load") { result.loaded=library.load(name); result.message="loaded"; }
+                else if(action=="delete") { library.remove(name); result.message="deleted"; }
+                result.names=library.list();
             }
-            a.log.write("game_graphics_profile", {{"result", static_cast<int>(result)}});
-        }
-        catch (const std::exception &error)
+            catch(const std::exception& e) { result.message=e.what(); }
+            return result;
+        });
+        dirty=true;
+    }
+    void poll_configs()
+    {
+        if(!config_task.valid() || config_task.wait_for(std::chrono::seconds(0))!=std::future_status::ready) return;
+        auto result=config_task.get();
+        config_state["busy"]=false;
+        config_state["message"]=result.message;
+        // A failed operation must not discard the current list or live settings.
+        if(result.message.empty() || result.message=="saved" || result.message=="loaded" || result.message=="deleted")
+            config_state["names"]=result.names;
+        if(result.loaded)
         {
-            graphics_status = "Не удалось изменить лимит FPS. Подробности в журнале.";
-            a.log.write("game_graphics_profile_error", {{"reason", error.what()}});
+            {
+                std::lock_guard lock(a.mutex);
+                a.config=*result.loaded;
+                a.disarm();
+                a.warning.clear();
+            }
+            selected_player.clear(); selected_drone_target.clear();
+            teleport_after_close.reset(); teleport_waiting_focus.reset();
+            save(true);
         }
-        graphics_action.reset();
-        last_status = status();
-        dirty = true;
+        dirty=true;
     }
     void save(bool immediate = false)
     {
@@ -267,7 +279,12 @@ struct Host
     }
     void change(const echo::MenuChange &v)
     {
-        if (v.section == "@drone")
+        if (v.section == "@configs")
+        {
+            config_action(v.key,v.value.get<std::string>());
+            return;
+        }
+        else if (v.section == "@drone")
         {
             std::lock_guard lock(a.mutex);
             if (v.key == "select") { selected_drone_target = v.value.get<std::string>(); a.drone_request.reset(); }
@@ -314,45 +331,13 @@ struct Host
         }
         else if (v.section == "@app")
         {
-            if (v.key == "save")
-                save(true);
-            else if (v.key == "load")
-            {
-                std::string warning;
-                auto c = Config::load(a.root / L"config.json", warning);
-                std::lock_guard lock(a.mutex);
-                a.config = c;
-                a.warning = warning;
-            }
-            else if (v.key == "diagnostics")
-            {
-                Json report;
-                {
-                    std::lock_guard lock(a.mutex);
-                    report = diagnostic(*a.snapshot);
-                    report["bridge"] = a.bridge;
-                    report["renderer"] = a.renderer;
-                    report["application_pid"] = GetCurrentProcessId();
-                    report["settings"] = a.config.json();
-                    report["components"] = a.components;
-                    report["menu_input"] = window.input_state();
-                }
-                std::ofstream file(a.root / L"diagnostic-report.json");file<<report.dump(2);file.close();
-                if(!file)throw std::runtime_error("diagnostic_report_write_failed");
-                a.log.write("diagnostic_report_saved");
-            }
-            else if (v.key == "exit")
+            if (v.key == "exit")
             {
                 std::lock_guard lock(a.mutex);
                 a.closing = true;
                 want_close = true;
             }
-            else if (v.key == "graphics_apply" || v.key == "graphics_restore")
-            {
-                graphics_action = v.key == "graphics_apply" ? GraphicsAction::apply : GraphicsAction::restore;
-                graphics_retry_at = {};
-                update_graphics();
-            }
+
         }
         else
         {
@@ -382,7 +367,7 @@ struct Host
         if (e.kind == Kind::key || e.kind == Kind::key_up)
         {
             const auto c = config();
-            if (e.value == c.menu_key || e.value == c.fly_key || e.value == c.speed_key || e.value == c.aim_key)
+            if (!menu.wants_keyboard() && !menu.blocks_shortcut(e.value) && (e.value == c.menu_key || e.value == c.fly_key || e.value == c.speed_key || e.value == c.aim_key))
                 return;
         }
         POINT point = e.point, origin{};
@@ -510,7 +495,7 @@ struct Host
     {
         if (window.callback_failed())
             throw std::runtime_error(window.error());
-        update_graphics();
+        poll_configs();
         const auto c = config();
         const bool has_game_view = game && !IsIconic(game);
         const bool game_foreground = has_game_view && GetForegroundWindow() == game;
@@ -526,7 +511,7 @@ struct Host
             bool down = (GetAsyncKeyState(key) & 0x8000) != 0;
             bool edge = down && !keys[key];
             keys[key] = down;
-            if (!edge || !foreground || closing)
+            if (!edge || !foreground || closing || (menu_focused && (menu.wants_keyboard() || menu.blocks_shortcut(key))))
                 continue;
             if (key == VK_F9) { std::lock_guard lock(a.mutex); a.drone_request.reset(); }
             if (key == c.menu_key || key == VK_RSHIFT)
@@ -563,7 +548,9 @@ struct Host
             cw = client.right;
             ch = client.bottom;
             last_status = status();
-            auto frame = menu.render(settings(c), cw, ch, graphics_status, last_status);
+            // Restart before the first submitted frame so opening has no opaque flash.
+            menu.focus(true);
+            auto frame = menu.render(settings(c), cw, ch, "", last_status);
             if (window.open(game, frame.pixels, [this](const auto &e) { event(e); }))
             {
                 menu.focus(true);
@@ -604,7 +591,7 @@ struct Host
         if (dirty || menu.frame_due())
         {
             const auto begin = Clock::now();
-            auto frame = menu.render(settings(c), cw, ch, graphics_status, last_status);
+            auto frame = menu.render(settings(c), cw, ch, "", last_status);
             max_render = std::max(max_render, std::chrono::duration<double, std::milli>(Clock::now() - begin).count());
             window.update(frame.pixels);
             max_submit = std::max(max_submit, std::chrono::duration<double, std::milli>(Clock::now() - begin).count());
@@ -774,6 +761,31 @@ int renderer_check(const std::filesystem::path &root)
         if (!LauncherWindow::licenses_link_test()) throw std::runtime_error("launcher_licenses_link_fixture");
         report["licenses_window"]=true;
         {
+            Application fixture(root/L"named-config-menu");
+            Host host(fixture);
+            const auto finish=[&] {
+                const auto deadline=Clock::now()+std::chrono::seconds(5);
+                while(host.config_task.valid() && Clock::now()<deadline)
+                { host.poll_configs(); std::this_thread::sleep_for(std::chrono::milliseconds(2)); }
+                if(host.config_task.valid()) throw std::runtime_error("named_config_background_timeout");
+            };
+            finish();
+            fixture.config.appearance["language"]="en";
+            fixture.config.fly_key='G'; fixture.config.aim_distance=135;
+            host.change({"@configs","save","Menu fixture"}); finish();
+            fixture.config.aim_distance=55; fixture.config.fly=true;
+            host.change({"@configs","load","Menu fixture"}); finish();
+            if(fixture.config.aim_distance!=135 || fixture.config.fly_key!='G' || fixture.config.fly ||
+               host.config_state["message"]!="loaded") throw std::runtime_error("named_config_host_roundtrip");
+            host.change({"@configs","save","../invalid"}); finish();
+            if(host.config_state["message"]!="invalid_name" || fixture.config.aim_distance!=135)
+                throw std::runtime_error("named_config_invalid_name_changed_state");
+            host.change({"@configs","delete","Menu fixture"}); finish();
+            if(!host.config_state["names"].empty()) throw std::runtime_error("named_config_delete");
+            report["named_configurations"]={{"background_io",true},{"save_load_delete",true},{"load_disarmed",true},{"failure_preserves_state",true}};
+        }
+
+        {
             Application fixture(root / L"drone-menu-start");
             Host host(fixture);
             auto snapshot = std::make_shared<Snapshot>();
@@ -821,9 +833,9 @@ int renderer_check(const std::filesystem::path &root)
             Config c;
             c.appearance["ui_scale"] = 1.;
             c.appearance["animations"] = "off";
-            const auto settings = aeris_settings(c);
+            auto settings = aeris_settings(c);
             const std::array names{"aim", "visuals", "colors", "autopilot", "movement",
-                "teleport", "profile", "appearance", "keys", "game"};
+                "teleport", "configs", "appearance", "keys", "capture"};
             if (nebula.view_count() != int(names.size()))
                 throw std::runtime_error("nebula_view_count");
             const Json *view_settings = &settings;
@@ -840,6 +852,17 @@ int renderer_check(const std::filesystem::path &root)
                     throw std::runtime_error("nebula_idle_frame");
                 png(root / (std::string("nebula-") + names[i] + ".png"), frame.pixels);
             }
+            auto english=settings;
+            english["appearance"]["language"]="en";
+            view_settings=&english;
+            for(int i=0;i<nebula.view_count();++i)
+            {
+                nebula.select_view(i); draw();
+                const auto frame=draw();
+                if(!frame.changes.empty()) throw std::runtime_error("english_idle_actions");
+                png(root/(std::string("nebula-en-")+names[i]+".png"),frame.pixels);
+            }
+            view_settings=&settings;
             auto drone_settings = settings;
             drone_settings["drone"]["ready"] = true;
             view_settings = &drone_settings;
@@ -864,6 +887,34 @@ int renderer_check(const std::filesystem::path &root)
                 const auto point=controls.center(key);
                 return click(point.x,point.y);
             };
+            nebula.select_view(8); draw(); draw();
+            if(!click_control("fly").empty() || !nebula.capture_escape()) throw std::runtime_error("key_capture_start");
+            png(root/"nebula-key-capture.png",draw().pixels);
+            nebula.input(Kind::key,0,0,'G');
+            const auto assigned=draw().changes;
+            if(assigned.size()!=1 || assigned[0].section!="keys" || assigned[0].key!="fly" || assigned[0].value!='G' || !nebula.blocks_shortcut('G'))
+                throw std::runtime_error("key_capture_assignment");
+            nebula.input(Kind::key_up,0,0,'G'); draw();
+            if(nebula.blocks_shortcut('G')) throw std::runtime_error("key_capture_release");
+            click_control("fly"); nebula.input(Kind::key,0,0,VK_INSERT);
+            if(!draw().changes.empty() || !nebula.capture_escape()) throw std::runtime_error("key_capture_duplicate");
+            nebula.input(Kind::key_up,0,0,VK_INSERT); draw();
+            nebula.input(Kind::key,0,0,VK_ESCAPE); draw();
+            nebula.input(Kind::key_up,0,0,VK_ESCAPE); draw();
+            if(nebula.capture_escape()) throw std::runtime_error("key_capture_escape");
+            nebula.select_view(6); draw(); draw();
+            click_control("config_name");
+            if(!nebula.wants_keyboard()) throw std::runtime_error("config_name_typing");
+            for(const wchar_t character:std::wstring(L"SaveOne")) nebula.input(Kind::character,0,0,character);
+            draw();
+            const auto save_config=click_control("config_save");
+            if(save_config.size()!=1 || save_config[0].section!="@configs" || save_config[0].key!="save" || save_config[0].value!="SaveOne")
+                throw std::runtime_error("config_save_binding");
+            settings["configs"]["names"]=Json::array({"SaveOne"}); draw(); draw();
+            const auto load_config=click_control("config_load");
+            if(load_config.size()!=1 || load_config[0].section!="@configs" || load_config[0].key!="load" || load_config[0].value!="SaveOne")
+                throw std::runtime_error("config_load_binding");
+            png(root/"nebula-configs-populated.png",draw().pixels);
             nebula.select_view(2);
             draw();
             draw();
@@ -900,16 +951,16 @@ int renderer_check(const std::filesystem::path &root)
             draw();
             if (!nebula.capture_escape())
                 throw std::runtime_error("nebula_search_popup");
-            for (const wchar_t character : std::wstring(L"120"))
+            for (const wchar_t character : std::wstring(L"Скрытие"))
                 nebula.input(Kind::character, 0, 0, character);
             draw();
             nebula.input(Kind::key, 0, 0, VK_RETURN);
             draw();
             nebula.input(Kind::key_up, 0, 0, VK_RETURN);
             draw();
-            const auto fps = click_control("graphics_apply");
-            if (fps.size() != 1 || fps.front().section != "@app" || fps.front().key != "graphics_apply")
-                throw std::runtime_error("nebula_fps_binding");
+            const auto privacy = click_control("recording_mode");
+            if (privacy.size() != 1 || privacy.front().section != "appearance" || privacy.front().key != "recording_mode")
+                throw std::runtime_error("nebula_capture_privacy_binding");
             const int settings_page = nebula.page();
             nebula.select_view(0);
             draw();
@@ -924,6 +975,18 @@ int renderer_check(const std::filesystem::path &root)
             draw();
             if (nebula.capture_escape())
                 throw std::runtime_error("nebula_theme_picker_close");
+            auto animated=settings;
+            animated["appearance"]["animations"]="full";
+            view_settings=&animated;
+            nebula.select_view(0); nebula.focus(true);
+            const auto opening=draw().pixels.rgba;
+            for(int i=0;i<14;++i) {std::this_thread::sleep_for(std::chrono::milliseconds(20));draw();}
+            if(draw().pixels.rgba==opening) throw std::runtime_error("menu_open_animation_missing");
+            animated["aim"]["silent_enabled"]=true;
+            const auto switch_begin=draw().pixels.rgba;
+            for(int i=0;i<14;++i) {std::this_thread::sleep_for(std::chrono::milliseconds(20));draw();}
+            if(draw().pixels.rgba==switch_begin) throw std::runtime_error("switch_animation_missing");
+            report["menu_animations"]={{"opening_and_page_fade",true},{"toggle_transition",true}};
             auto compact = settings;
             compact["appearance"]["layout"] = "nebula_compact";
             view_settings = &compact;
@@ -941,7 +1004,7 @@ int renderer_check(const std::filesystem::path &root)
             if (!nebula.device_recovery_test(settings))
                 throw std::runtime_error("nebula_software_device_recovery");
             report["nebula_menu"] = {{"views", names.size()}, {"config_binding", true},
-                {"keyboard_navigation", true}, {"search", true}, {"fps_binding", true},
+                {"keyboard_navigation", true}, {"key_capture",true}, {"key_conflict_and_escape",true}, {"bilingual_views",true}, {"named_config_actions",true}, {"search", true}, {"capture_privacy_binding", true},
                 {"settings_shortcut_expanded_and_compact", true}, {"color_picker", true},
                 {"drone_status_hidden", true}, {"theme_picker", true}, {"composition_fixture", true},
                 {"software_device_recovery", true}, {"layered_presentation_fallback", true}};

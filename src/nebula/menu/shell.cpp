@@ -5,6 +5,7 @@
 #include "imgui_internal.h"
 #include <windows.h>
 #include <algorithm>
+#include <cmath>
 #include <string>
 #include <vector>
 
@@ -14,6 +15,7 @@ State S;
 namespace
 {
 bool russian{}, indexing{}, index_ready{}, search_requested{};
+float transition_elapsed{1.f};
 char query[128]{};
 int indexed_page{}, indexed_sub{};
 struct Entry
@@ -28,15 +30,15 @@ const NavItem navigation[] = {{ui::icon::Gauge, "Aim", {}, 0},
                               {ui::icon::Game, "Drone", {}, 0},
                               {ui::icon::Zap, "Movement", {}, 0},
                               {ui::icon::Flag, "Teleport", {}, 0},
-                              {ui::icon::Folder, "Profile", {}, 0},
-                              {ui::icon::Sliders, "Settings", {"Appearance", "Keys", "Game"}, 3}};
+                              {ui::icon::Folder, "Config", {}, 0},
+                              {ui::icon::Sliders, "Settings", {"Appearance", "Keys", "Capture privacy"}, 3}};
 const NavItem translated[] = {{ui::icon::Gauge, "Сайлент", {}, 0},
                               {ui::icon::Eye, "ВХ", {"Элементы", "Цвета"}, 2},
                               {ui::icon::Game, "Дрон", {}, 0},
                               {ui::icon::Zap, "Движение", {}, 0},
                               {ui::icon::Flag, "Телепорт", {}, 0},
-                              {ui::icon::Folder, "Профиль", {}, 0},
-                              {ui::icon::Sliders, "Настройки", {"Вид", "Клавиши", "Игра"}, 3}};
+                              {ui::icon::Folder, "Конфиг", {}, 0},
+                              {ui::icon::Sliders, "Настройки", {"Вид", "Клавиши", "Скрытие при записи"}, 3}};
 const NavItem &item(int page)
 {
     return russian ? translated[page] : navigation[page];
@@ -149,13 +151,12 @@ void sidebar(float width, bool compact)
             SetPage(page, page == Page_Settings ? 0 : -1);
         const auto a = ImGui::GetItemRectMin(), b = ImGui::GetItemRectMax();
         const float hover = ui::Anim(ImGui::GetItemID(), ImGui::IsItemHovered() ? 1.f : 0.f);
-        if (selected || hover > .01f)
+        const float active = ui::Anim(ImGui::GetItemID() ^ 0x55AA, selected ? 1.f : 0.f, 18.f);
+        if (active > .01f || hover > .01f)
             draw->AddRectFilled(
                 a, b,
-                Col(selected ? Mix(P.sidebar, P.accent, .06f + .05f * glow_strength) : P.hover, selected ? 1.f : hover),
+                Col(Mix(P.sidebar, Mix(P.sidebar, P.accent, .06f + .05f * glow_strength), active + hover * .12f)),
                 dp(5));
-        if (selected)
-            draw->AddRectFilled({a.x, a.y + dp(9)}, {a.x + dp(2), b.y - dp(9)}, Col(P.accent), dp(1));
         ui::DrawIcon(draw, item(page).icon, {a.x + dp(18), a.y + dp(17.5f)}, dp(14),
                      Col(selected ? P.accent : P.textMute));
         if (!compact)
@@ -198,7 +199,6 @@ void header(float height)
     if (ui::IconButton("exit", ui::icon::Close, Tr("Exit AerisFPV", "Закрыть AerisFPV"), 0, true))
         app::Close();
     search_popup(origin + ImVec2(width - dp(15), height));
-    draw->AddLine(origin + ImVec2(dp(20), height), origin + ImVec2(width - dp(20), height), Col(P.border));
     ImGui::SetCursorScreenPos(origin);
     ImGui::Dummy({width, height});
 }
@@ -224,6 +224,8 @@ void SetPage(int page, int sub)
         S.sub[page] = std::clamp(sub, 0, std::max(0, item(page).subCount - 1));
     if (changed)
     {
+        CancelKeyCapture();
+        RestartTransition();
         S.changedAt = ImGui::GetTime();
         S.resetScroll = true;
     }
@@ -265,8 +267,11 @@ void SetView(int view)
         view -= count;
     }
 }
+void RestartTransition() { transition_elapsed = 0.f; }
 void Init()
 {
+    CancelKeyCapture();
+    RestartTransition();
     S = {};
     index_ready = false;
     search_requested = false;
@@ -278,7 +283,7 @@ bool Indexing()
 }
 float IdleDelay()
 {
-    if (ui::IsAnimating() || theme::IsAnimating() || ImGui::IsAnyItemActive())
+    if ((theme::animations && transition_elapsed < .22f) || CapturingKey() || ui::IsAnimating() || theme::IsAnimating() || ImGui::IsAnyItemActive())
         return 0;
     return ImGui::GetIO().WantTextInput || ImGui::IsAnyItemHovered() ? .1f : 1.f;
 }
@@ -289,7 +294,7 @@ void Render()
     Tick(ImGui::GetIO().DeltaTime);
     if (!index_ready)
         build_index();
-    if (!ImGui::GetIO().WantTextInput)
+    if (!ImGui::GetIO().WantTextInput && !CapturingKey())
     {
         if (ImGui::IsKeyChordPressed(ImGuiMod_Ctrl | ImGuiKey_K))
             search_requested = true;
@@ -317,7 +322,13 @@ void Render()
         ImGui::SetScrollY(0);
         S.resetScroll = false;
     }
+    transition_elapsed = std::min(.22f, transition_elapsed + ImGui::GetIO().DeltaTime);
+    const float progress = animations ? std::clamp(transition_elapsed / .22f, 0.f, 1.f) : 1.f;
+    const float ease = 1.f - std::pow(1.f - progress, 3.f);
+    ImGui::SetCursorPosY(ImGui::GetCursorPosY() + dp(8.f * (1.f - ease)));
+    ImGui::PushStyleVar(ImGuiStyleVar_Alpha, ImGui::GetStyle().Alpha * (.35f + .65f * ease));
     DrawAerisPage(S.page, S.sub[S.page]);
+    ImGui::PopStyleVar();
     ImGui::EndChild();
     ImGui::PopStyleVar();
     ImGui::EndChild();

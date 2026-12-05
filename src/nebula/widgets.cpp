@@ -204,8 +204,6 @@ bool Checkbox(const char *label, bool *value)
     const ImVec2 start(origin.x + width - dp(32), origin.y + dp(7));
     draw->AddRectFilled(start, start + ImVec2(dp(32), dp(17)), Col(Mix(P.borderStrong, P.accent, t)), dp(8.5f));
     draw->AddCircleFilled(start + ImVec2(dp(8.5f + 15 * t), dp(8.5f)), dp(5.5f), Col(Mix(P.text, P.bg, t)), 16);
-    if (ImGui::IsItemFocused())
-        draw->AddRect(origin, origin + ImVec2(width, height), Col(P.accent), dp(4));
     return clicked;
 }
 bool Slider(const char *label, float *value, float low, float high, const char *format)
@@ -228,7 +226,7 @@ bool Slider(const char *label, float *value, float low, float high, const char *
     ImGui::PopStyleColor(5);
     const auto a = ImGui::GetItemRectMin(), b = ImGui::GetItemRectMax();
     const float y = (a.y + b.y) * .5f;
-    const float fraction = std::clamp((*value - low) / (high - low), 0.f, 1.f);
+    const float fraction = Anim(ImGui::GetID("##thumb_animation"), std::clamp((*value - low) / (high - low), 0.f, 1.f), 24.f);
     const float x = std::lerp(a.x + dp(4), b.x - dp(4), fraction);
     auto *drawing = ImGui::GetWindowDrawList();
     drawing->AddLine({a.x + dp(4), y}, {b.x - dp(4), y}, Col(P.borderStrong), dp(3));

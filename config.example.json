@@ -28,7 +28,7 @@
   "show_allies": true,
   "show_fov": true,
   "skeleton": true,
-  "speed_multiplier": 1.5,
+  "speed_multiplier": 2.0,
   "visuals": {
     "box": true,
     "box_color_mode": "team",

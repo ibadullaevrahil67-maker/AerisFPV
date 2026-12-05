@@ -210,6 +210,7 @@ void NebulaRenderer::focus(bool active)
     auto& io = ImGui::GetIO();
     if (!active)
     {
+        menu::CancelKeyCapture();
         io.ClearEventsQueue();
         io.ClearInputKeys();
         io.ClearInputMouse();
@@ -217,6 +218,7 @@ void NebulaRenderer::focus(bool active)
         if (ImGui::IsPopupOpen(nullptr, ImGuiPopupFlags_AnyPopupId | ImGuiPopupFlags_AnyPopupLevel))
             ImGui::ClosePopupToLevel(0, false);
     }
+    else menu::RestartTransition();
     io.AddFocusEvent(active);
     impl_->input_frames = 2;
     impl_->next = {};
@@ -227,9 +229,16 @@ bool NebulaRenderer::capture_escape() const
     if (!impl_->ui)
         return false;
     impl_->activate();
-    return ImGui::GetIO().WantTextInput ||
+    return menu::CapturingKey() || ImGui::GetIO().WantTextInput ||
         ImGui::IsPopupOpen(nullptr, ImGuiPopupFlags_AnyPopupId | ImGuiPopupFlags_AnyPopupLevel);
 }
+bool NebulaRenderer::wants_keyboard() const
+{
+    if (!impl_->ui) return false;
+    impl_->activate();
+    return menu::CapturingKey() || ImGui::GetIO().WantTextInput;
+}
+bool NebulaRenderer::blocks_shortcut(int key) const { return menu::BindingKeyBlocked(key); }
 
 bool NebulaRenderer::frame_due() const { return impl_->ui && Clock::now() >= impl_->next; }
 
@@ -239,6 +248,13 @@ void NebulaRenderer::input(Kind kind, int x, int y, int value)
         return;
     impl_->activate();
     auto& io = ImGui::GetIO();
+    if ((kind == Kind::key || kind == Kind::key_up) && menu::CaptureKeyInput(value, kind == Kind::key))
+    {
+        impl_->input_frames = 2;
+        impl_->next = {};
+        return;
+    }
+    if (kind == Kind::character && menu::CapturingKey()) return;
     switch (kind)
     {
     case Kind::move:
