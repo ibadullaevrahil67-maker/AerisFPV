@@ -1,0 +1,129 @@
+{
+  "sha256": "b9ccb018c5685fd35b31caa819cfc74e6264ed8cce9b63c4179cdaa71120f38e",
+  "method": "ReadProcessMemory only; no injection/API/input",
+  "size": 256,
+  "fields": [
+    {
+      "name": "FaceIndex",
+      "kind": "IntProperty",
+      "offset": 0,
+      "size": 4
+    },
+    {
+      "name": "Time",
+      "kind": "FloatProperty",
+      "offset": 4,
+      "size": 4
+    },
+    {
+      "name": "Distance",
+      "kind": "FloatProperty",
+      "offset": 8,
+      "size": 4
+    },
+    {
+      "name": "Location",
+      "kind": "StructProperty",
+      "offset": 16,
+      "size": 24
+    },
+    {
+      "name": "ImpactPoint",
+      "kind": "StructProperty",
+      "offset": 40,
+      "size": 24
+    },
+    {
+      "name": "Normal",
+      "kind": "StructProperty",
+      "offset": 64,
+      "size": 24
+    },
+    {
+      "name": "ImpactNormal",
+      "kind": "StructProperty",
+      "offset": 88,
+      "size": 24
+    },
+    {
+      "name": "TraceStart",
+      "kind": "StructProperty",
+      "offset": 112,
+      "size": 24
+    },
+    {
+      "name": "TraceEnd",
+      "kind": "StructProperty",
+      "offset": 136,
+      "size": 24
+    },
+    {
+      "name": "PenetrationDepth",
+      "kind": "FloatProperty",
+      "offset": 160,
+      "size": 4
+    },
+    {
+      "name": "MyItem",
+      "kind": "IntProperty",
+      "offset": 164,
+      "size": 4
+    },
+    {
+      "name": "Item",
+      "kind": "IntProperty",
+      "offset": 168,
+      "size": 4
+    },
+    {
+      "name": "ElementIndex",
+      "kind": "ByteProperty",
+      "offset": 172,
+      "size": 1
+    },
+    {
+      "name": "bBlockingHit",
+      "kind": "BoolProperty",
+      "offset": 173,
+      "size": 1,
+      "mask": 1
+    },
+    {
+      "name": "bStartPenetrating",
+      "kind": "BoolProperty",
+      "offset": 173,
+      "size": 1,
+      "mask": 2
+    },
+    {
+      "name": "PhysMaterial",
+      "kind": "WeakObjectProperty",
+      "offset": 176,
+      "size": 8
+    },
+    {
+      "name": "HitObjectHandle",
+      "kind": "StructProperty",
+      "offset": 184,
+      "size": 32
+    },
+    {
+      "name": "Component",
+      "kind": "WeakObjectProperty",
+      "offset": 216,
+      "size": 8
+    },
+    {
+      "name": "BoneName",
+      "kind": "NameProperty",
+      "offset": 240,
+      "size": 8
+    },
+    {
+      "name": "MyBoneName",
+      "kind": "NameProperty",
+      "offset": 248,
+      "size": 8
+    }
+  ]
+}

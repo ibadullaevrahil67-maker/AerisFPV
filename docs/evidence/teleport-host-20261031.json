@@ -1,0 +1,136 @@
+{
+  "game_build_id": "23452483",
+  "game_pid": 4888,
+  "scope": "Existing user actions on their own listen host; passive saved-log analysis only",
+  "source": "build/host-teleport-user-failures.json; selected entries originally read from runtime.jsonl.1 and runtime.jsonl",
+  "events": [
+    {
+      "utc": "2026-10-31T13:44:54.116Z",
+      "build": "0.2.9-7af71d6e83eb",
+      "event": "teleport_requested",
+      "data": {
+        "id": 35,
+        "kind": "point",
+        "label": "B"
+      }
+    },
+    {
+      "utc": "2026-10-31T13:44:54.236Z",
+      "build": "0.2.9-7af71d6e83eb",
+      "event": "teleport_cancelled",
+      "data": {
+        "id": 35,
+        "reason": "game_focus_or_context_unavailable"
+      }
+    },
+    {
+      "utc": "2026-10-31T13:44:55.252Z",
+      "build": "0.2.9-7af71d6e83eb",
+      "event": "teleport_requested",
+      "data": {
+        "id": 36,
+        "kind": "point",
+        "label": "C"
+      }
+    },
+    {
+      "utc": "2026-10-31T13:44:55.358Z",
+      "build": "0.2.9-7af71d6e83eb",
+      "event": "teleport_cancelled",
+      "data": {
+        "id": 36,
+        "reason": "game_focus_or_context_unavailable"
+      }
+    },
+    {
+      "utc": "2026-10-31T13:45:16.809Z",
+      "build": "0.2.9-7af71d6e83eb",
+      "event": "teleport_requested",
+      "data": {
+        "id": 40,
+        "kind": "player"
+      }
+    },
+    {
+      "utc": "2026-10-31T13:45:16.905Z",
+      "build": "0.2.9-7af71d6e83eb",
+      "event": "teleport_released_after_focus",
+      "data": {
+        "id": 40
+      }
+    },
+    {
+      "utc": "2026-10-31T13:45:16.921Z",
+      "build": "0.2.9-7af71d6e83eb",
+      "event": "teleport_result",
+      "data": {
+        "id": 40,
+        "state": "applied_local",
+        "reason": "engine_placement_succeeded",
+        "engine_return": true,
+        "displacement_m": 150.8420140411608,
+        "root_unchanged": false
+      }
+    },
+    {
+      "utc": "2026-10-31T13:45:17.930Z",
+      "build": "0.2.9-7af71d6e83eb",
+      "event": "teleport_followup",
+      "data": {
+        "id": 40,
+        "elapsed_ms": 1009,
+        "distance_from_landing_m": 0.4237604645407201,
+        "movement_responses": 0,
+        "last_response": null
+      }
+    },
+    {
+      "utc": "2026-10-31T13:45:21.930Z",
+      "build": "0.2.9-7af71d6e83eb",
+      "event": "teleport_followup",
+      "data": {
+        "id": 40,
+        "elapsed_ms": 5009,
+        "distance_from_landing_m": 3.158457981113296,
+        "movement_responses": 0,
+        "last_response": null
+      }
+    },
+    {
+      "utc": "2026-10-31T13:45:28.730Z",
+      "build": "0.2.9-7af71d6e83eb",
+      "event": "teleport_requested",
+      "data": {
+        "id": 41,
+        "kind": "player"
+      }
+    },
+    {
+      "utc": "2026-10-31T13:45:28.799Z",
+      "build": "0.2.9-7af71d6e83eb",
+      "event": "teleport_released_after_focus",
+      "data": {
+        "id": 41
+      }
+    },
+    {
+      "utc": "2026-10-31T13:45:28.816Z",
+      "build": "0.2.9-7af71d6e83eb",
+      "event": "teleport_result",
+      "data": {
+        "id": 41,
+        "state": "rejected",
+        "reason": "engine_placement_rejected",
+        "engine_return": false,
+        "displacement_m": 0,
+        "root_unchanged": true
+      }
+    }
+  ],
+  "user_reports": [
+    "Player teleport sometimes works without returning; point teleport and some player requests fail",
+    "Fly works on own server",
+    "Speed works on own server"
+  ],
+  "limits": "User reports refer to still-running0.2.9-7af71d6e83eb; no new-build gameplay claim or remote-client generalization"
+}

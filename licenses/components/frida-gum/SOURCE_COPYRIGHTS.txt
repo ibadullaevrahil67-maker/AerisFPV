@@ -1,0 +1,1821 @@
+Source: gum/gum-init.h
+/*
+ * Copyright (C) 2014-2021 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: gum/gum.c
+/*
+ * Copyright (C) 2008-2026 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ * Copyright (C) 2023 Stefano Moioli <smxdev4@gmail.com>
+ * Copyright (C) 2024 Yannis Juglaret <yjuglaret@mozilla.com>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: gum/gum.h, gum/guminvocationlistener.c, libs/gum/heap/gumboundschecker.c, libs/gum/heap/gumcobjecttracker.c, libs/gum/heap/guminstancetracker.c, libs/gum/heap/gumpagepool.c
+/*
+ * Copyright (C) 2008-2026 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: gum/gumapiresolver.c
+/*
+ * Copyright (C) 2016-2023 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ * Copyright (C) 2023 Håvard Sørbø <havard@hsorbo.no>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: gum/gumapiresolver.h
+/*
+ * Copyright (C) 2016-2023 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: gum/gumbacktracer.c, gum/backend-dbghelp/gumdbghelpbacktracer.c
+/*
+ * Copyright (C) 2008-2024 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ * Copyright (C) 2021 Francesco Tamagni <mrmacete@protonmail.ch>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: gum/gumbacktracer.h, gum/arch-x86/gumx86backtracer.c
+/*
+ * Copyright (C) 2008-2022 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ * Copyright (C) 2021 Francesco Tamagni <mrmacete@protonmail.ch>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: gum/gumcloak-priv.h, bindings/gumjs/gummemoryvfs.c
+/*
+ * Copyright (C) 2017 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: gum/gumcloak.c
+/*
+ * Copyright (C) 2017-2026 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ * Copyright (C) 2024 Francesco Tamagni <mrmacete@protonmail.ch>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: gum/gumcloak.h
+/*
+ * Copyright (C) 2017-2023 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ * Copyright (C) 2024 Francesco Tamagni <mrmacete@protonmail.ch>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: gum/gumcmodule.c
+/*
+ * Copyright (C) 2019-2025 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ * Copyright (C) 2025 Francesco Tamagni <mrmacete@protonmail.ch>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: gum/gumcmodule.h
+/*
+ * Copyright (C) 2019-2021 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: gum/gumcodeallocator.c
+/*
+ * Copyright (C) 2010-2026 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ * Copyright (C) 2025 Francesco Tamagni <mrmacete@protonmail.ch>
+ * Copyright (C) 2026 inforcqb <fanjiawei080615@qq.com>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: gum/gumcodeallocator.h
+/*
+ * Copyright (C) 2010-2021 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ * Copyright (C) 2025 Francesco Tamagni <mrmacete@protonmail.ch>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: gum/gumcodesegment.c, gum/gummoduleapiresolver.h, gum/backend-darwin/gumobjcapiresolver.h, bindings/gumjs/gumv8object.cpp, bindings/gumjs/gumv8object.h, bindings/gumjs/gumv8stream.cpp
+/*
+ * Copyright (C) 2016-2022 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: gum/gumcodesegment.h
+/*
+ * Copyright (C) 2016-2019 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: gum/gumcontrolflowgraph.c, gum/gumcontrolflowgraph.h, gum/gumsymbolutil.c, gum/backend-posix/gumexceptor-arm64e.S, bindings/gumjs/gumquickapi.c, bindings/gumjs/gumquickapi.h
+/*
+ * Copyright (C) 2026 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: gum/gumdarwingrafter-priv.h, gum/gumdarwingrafter.h, tools/gumgraft.c
+/*
+ * Copyright (C) 2021-2022 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: gum/gumdarwingrafter.c
+/*
+ * Copyright (C) 2021-2026 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ * Copyright (C) 2021-2023 Francesco Tamagni <mrmacete@protonmail.ch>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: gum/gumdarwinmodule-priv.h
+/*
+ * Copyright (C) 2015-2025 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ * Copyright (C) 2022 Francesco Tamagni <mrmacete@protonmail.ch>
+ * Copyright (C) 2023 Fabian Freyer <fabian.freyer@physik.tu-berlin.de>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: gum/gumdarwinmodule.c
+/*
+ * Copyright (C) 2015-2026 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ * Copyright (C) 2022 Francesco Tamagni <mrmacete@protonmail.ch>
+ * Copyright (C) 2023 Fabian Freyer <fabian.freyer@physik.tu-berlin.de>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: gum/gumdarwinmodule.h
+/*
+ * Copyright (C) 2015-2025 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ * Copyright (C) 2023 Fabian Freyer <fabian.freyer@physik.tu-berlin.de>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: gum/gumdefs.h
+/*
+ * Copyright (C) 2008-2026 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ * Copyright (C) 2023-2026 Håvard Sørbø <havard@hsorbo.no>
+ * Copyright (C) 2024 Yannis Juglaret <yjuglaret@mozilla.com>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: gum/gumelfmodule-priv.h
+/*
+ * Copyright (C) 2023 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: gum/gumelfmodule.c
+/*
+ * Copyright (C) 2010-2026 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ * Copyright (C)      2019 Jon Wilson <jonwilson@zepler.net>
+ * Copyright (C)      2021 Paul Schmidt <p.schmidt@tu-bs.de>
+ * Copyright (C)      2026 Daniel Baier <admin@remoteshell-security.com>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: gum/gumelfmodule.h, gum/gummemoryaccessmonitor.c, gum/backend-arm/gumcpucontext-arm.c, gum/backend-linux/gumandroid.c, bindings/gumjs/gumscriptbackend.h, bindings/gumjs/gumv8interceptor.cpp
+/*
+ * Copyright (C) 2010-2026 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: gum/gumevent.h, gum/gumeventsink.c, gum/gumeventsink.h
+/*
+ * Copyright (C) 2009-2022 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: gum/gumexceptor.c, gum/gumexceptor.h, bindings/gumjs/gumv8scriptbackend.h
+/*
+ * Copyright (C) 2015-2026 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ * Copyright (C) 2020 Francesco Tamagni <mrmacete@protonmail.ch>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: gum/gumexceptorbackend.h, bindings/gumjs/gumv8value.h
+/*
+ * Copyright (C) 2016-2026 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: gum/gumfunction.h, gum/arch-x86/gumx86reader.h
+/*
+ * Copyright (C) 2009 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: gum/gumheapapi.c, gum/arch-arm/gumarmrelocator.c, gum/backend-linux/gummodule-linux.c, gum/backend-linux/include/gum/gumandroid.h, bindings/gumjs/gumv8module.h
+/*
+ * Copyright (C) 2010-2024 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: gum/gumheapapi.h, gum/gummemory-priv.h
+/*
+ * Copyright (C) 2010-2021 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: gum/guminterceptor-priv.h
+/*
+ * Copyright (C) 2008-2026 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ * Copyright (C) 2008 Christian Berentsen <jc.berentsen@gmail.com>
+ * Copyright (C) 2024 Yannis Juglaret <yjuglaret@mozilla.com>
+ * Copyright (C) 2026 Sam Sun <samsun@nvidia.com>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: gum/guminterceptor.c
+/*
+ * Copyright (C) 2008-2026 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ * Copyright (C) 2008 Christian Berentsen <jc.berentsen@gmail.com>
+ * Copyright (C) 2024-2025 Francesco Tamagni <mrmacete@protonmail.ch>
+ * Copyright (C) 2024 Yannis Juglaret <yjuglaret@mozilla.com>
+ * Copyright (C) 2026 Sam Sun <samsun@nvidia.com>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: gum/guminterceptor.h
+/*
+ * Copyright (C) 2008-2026 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ * Copyright (C) 2008 Christian Berentsen <jc.berentsen@gmail.com>
+ * Copyright (C) 2024 Francesco Tamagni <mrmacete@protonmail.ch>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: gum/gumintrospect.c, gum/gumthreadregistry-priv.h, gum/gumthreadregistry.h, libs/gum/prof/gumbusycyclesampler-barebone.c, libs/gum/prof/gumcyclesampler-barebone.c, libs/gum/prof/gumusertimesampler-barebone.c
+/*
+ * Copyright (C) 2025 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: gum/guminvocationcontext.c, libs/gum/gum-heap.h, libs/gum/heap/gumboundschecker.h
+/*
+ * Copyright (C) 2008-2019 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: gum/guminvocationcontext.h, gum/guminvocationlistener.h, gum/arch-x86/gumx86backtracer.h, gum/backend-dbghelp/include/gum/gumdbghelpbacktracer.h
+/*
+ * Copyright (C) 2008-2022 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: gum/gumkernel.c, gum/gumkernel.h, gum/gumlibc.c, gum/gummodulemap.h, gum/backend-darwin/include/gum/gumdarwinmoduleresolver.h
+/*
+ * Copyright (C) 2015-2024 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: gum/gumleb.c, gum/gumleb.h, gum/gumlibc.h, bindings/gumjs/gumscriptscheduler.c
+/*
+ * Copyright (C) 2015-2021 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: gum/gummemory.c
+/*
+ * Copyright (C) 2010-2026 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ * Copyright (C) 2021 Abdelrahman Eid <hot3eed@gmail.com>
+ * Copyright (C) 2025 Francesco Tamagni <mrmacete@protonmail.ch>
+ * Copyright (C) 2026 Håvard Sørbø <havard@hsorbo.no>
+ * Copyright (C) 2026 Ricardo Marques <marquessricardo@gmail.com>
+ * Copyright (C) 2026 IPMegladon <ipmegladon@gmail.com>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: gum/gummemory.h, gum/backend-windows/gummemory-windows.c
+/*
+ * Copyright (C) 2008-2026 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ * Copyright (C) 2008 Christian Berentsen <jc.berentsen@gmail.com>
+ * Copyright (C) 2025 Francesco Tamagni <mrmacete@protonmail.ch>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: gum/gummemoryaccessmonitor.h, gum/arch-arm/gumarmwriter.h, gum/arch-arm/gumthumbwriter.h, bindings/gumjs/gumv8interceptor.h, bindings/gumjs/gumv8memory.h, bindings/gumjs/gumv8socket.cpp
+/*
+ * Copyright (C) 2010-2022 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: gum/gummemorymap.c, gum/gummemorymap.h, gum/arch-arm/gumarmbacktracer.h
+/*
+ * Copyright (C) 2013-2022 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: gum/gummetalarray.c, gum/gumstalker.c
+/*
+ * Copyright (C) 2017-2026 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: gum/gummetalarray.h
+/*
+ * Copyright (C) 2017-2019 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: gum/gummetalhash.c, gum/gummetalhash.h
+/* GLIB - Library of useful routines for C programming
+ * Copyright (C) 1995-1997  Peter Mattis, Spencer Kimball and Josh MacDonald
+ *
+ * This library is free software; you can redistribute it and/or
+ * modify it under the terms of the GNU Lesser General Public
+ * License as published by the Free Software Foundation; either
+ * version 2 of the License, or (at your option) any later version.
+ *
+ * This library is distributed in the hope that it will be useful,
+ * but WITHOUT ANY WARRANTY; without even the implied warranty of
+ * MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU
+ * Lesser General Public License for more details.
+ *
+ * You should have received a copy of the GNU Lesser General Public
+ * License along with this library; if not, see <http://www.gnu.org/licenses/>.
+ */
+
+Source: gum/gummodule.c, gum/gummoduleregistry-priv.h, gum/gummoduleregistry.h, gum/gumthreadregistry.c, gum/backend-barebone/gumexceptor-barebone.c, gum/backend-barebone/gummoduleregistry-barebone.c
+/*
+ * Copyright (C) 2025-2026 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: gum/gummodule.h
+/*
+ * Copyright (C) 2008-2025 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: gum/gummoduleapiresolver.c
+/*
+ * Copyright (C) 2016-2024 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ * Copyright (C)      2020 Grant Douglas <grant@reconditorium.uk>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: gum/gummodulefacade.c, gum/gummodulefacade.h, gum/gumstalker-priv.h, libs/gum/prof/gumcyclesampler-windows.c, gum/backend-darwin/gummodule-darwin.h, gum/backend-windows/gummodule-windows.h
+/*
+ * Copyright (C) 2024 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: gum/gummodulemap.c, gum/backend-darwin/gumdarwinmoduleresolver.c, gum/backend-posix/gumexceptor-posix.c, gum/backend-windows/gumexceptor-windows.c, bindings/gumjs/gumv8platform.cpp
+/*
+ * Copyright (C) 2015-2026 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: gum/gummoduleregistry.c
+/*
+ * Copyright (C) 2025-2026 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ * Copyright (C) 2026 Sam Sun <samsun@nvidia.com>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: gum/gumprintf.c
+/*
+ * Copyright (c) 1995 Patrick Powell.
+ *
+ * This code is based on code written by Patrick Powell <papowell@astart.com>.
+ * It may be used for any purpose as long as this notice remains intact on all
+ * source code distributions.
+ */
+
+Source: gum/gumprintf.c
+/*
+ * Copyright (c) 2008 Holger Weiss.
+ *
+ * This version of the code is maintained by Holger Weiss <holger@jhweiss.de>.
+ * My changes to the code may freely be used, modified and/or redistributed for
+ * any purpose.  It would be nice if additions and fixes to this file (including
+ * trivial code cleanups) would be sent back in order to let me include them in
+ * the version available at <http://www.jhweiss.de/software/snprintf.html>.
+ * However, this is not a requirement for using or redistributing (possibly
+ * modified) versions of this file, nor is leaving this notice intact mandatory.
+ */
+
+Source: gum/gumprintf.h
+/*
+ * Copyright (C) 2014 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: gum/gumprocess-priv.h
+/*
+ * Copyright (C) 2017-2025 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ * Copyright (C) 2023 Francesco Tamagni <mrmacete@protonmail.ch>
+ * Copyright (C) 2024 Håvard Sørbø <havard@hsorbo.no>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: gum/gumprocess.c
+/*
+ * Copyright (C) 2015-2026 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ * Copyright (C) 2023-2024 Francesco Tamagni <mrmacete@protonmail.ch>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: gum/gumprocess.h
+/*
+ * Copyright (C) 2008-2026 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ * Copyright (C) 2020-2024 Francesco Tamagni <mrmacete@protonmail.ch>
+ * Copyright (C) 2023 Grant Douglas <me@hexplo.it>
+ * Copyright (C) 2024 Håvard Sørbø <havard@hsorbo.no>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: gum/gumreturnaddress.c, gum/gumreturnaddress.h
+/*
+ * Copyright (C) 2008-2010 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: gum/gumspinlock.c
+/*
+ * Copyright (C) 2010-2019 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ * Copyright (C) 2024 Francesco Tamagni <mrmacete@protonmail.ch>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: gum/gumspinlock.h
+/*
+ * Copyright (C) 2010-2024 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ * Copyright (C) 2024 Francesco Tamagni <mrmacete@protonmail.ch>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: gum/gumstalker.h
+/*
+ * Copyright (C) 2009-2024 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ * Copyright (C)      2010 Karl Trygve Kalleberg <karltk@boblycat.org>
+ * Copyright (C)      2023 Håvard Sørbø <havard@hsorbo.no>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: gum/gumswiftapiresolver.c
+/*
+ * Copyright (C) 2024 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ * Copyright (C) 2023 Håvard Sørbø <havard@hsorbo.no>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: gum/gumswiftapiresolver.h
+/*
+ * Copyright (C) 2023 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ * Copyright (C) 2023 Håvard Sørbø <havard@hsorbo.no>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: gum/gumsymbolutil.h
+/*
+ * Copyright (C) 2008-2010 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ * Copyright (C) 2008 Christian Berentsen <jc.berentsen@gmail.com>
+ * Copyright (C) 2020 Matt Oh <oh.jeongwook@gmail.com>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: gum/gumsysinternals.h
+/*
+ * Copyright (C) 2010-2014 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: gum/gumtls-priv.h
+/*
+* Copyright (C) 2015 Eloi Vanderbeken <eloi.vanderbeken@synacktiv.com>
+*
+* Licence: wxWindows Library Licence, Version 3.1
+*/
+
+Source: gum/gumtls.h, gum/arch-arm/gumarmrelocator.h, gum/arch-arm/gumthumbrelocator.h
+/*
+ * Copyright (C) 2010-2017 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: gum/gumunwindbroker-priv.h, gum/gumunwindbroker.c, gum/gumunwindbroker.h, gum/backend-darwin/gumunwindbroker-darwin.c, gum/backend-linux/gumunwindbroker-linux.c
+/*
+ * Copyright (C) 2024-2025 Francesco Tamagni <mrmacete@protonmail.ch>
+ * Copyright (C) 2024-2026 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: gum/valgrind.h
+/* -*- c -*-
+   ----------------------------------------------------------------
+
+   Notice that the following BSD-style license applies to this one
+   file (valgrind.h) only.  The rest of Valgrind is licensed under the
+   terms of the GNU General Public License, version 2, unless
+   otherwise indicated.  See the COPYING file in the source
+   distribution for details.
+
+   ----------------------------------------------------------------
+
+   This file is part of Valgrind, a dynamic binary instrumentation
+   framework.
+
+   Copyright (C) 2000-2013 Julian Seward.  All rights reserved.
+
+   Redistribution and use in source and binary forms, with or without
+   modification, are permitted provided that the following conditions
+   are met:
+
+   1. Redistributions of source code must retain the above copyright
+      notice, this list of conditions and the following disclaimer.
+
+   2. The origin of this software must not be misrepresented; you must 
+      not claim that you wrote the original software.  If you use this 
+      software in a product, an acknowledgment in the product 
+      documentation would be appreciated but is not required.
+
+   3. Altered source versions must be plainly marked as such, and must
+      not be misrepresented as being the original software.
+
+   4. The name of the author may not be used to endorse or promote 
+      products derived from this software without specific prior written 
+      permission.
+
+   THIS SOFTWARE IS PROVIDED BY THE AUTHOR ``AS IS'' AND ANY EXPRESS
+   OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED
+   WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE
+   ARE DISCLAIMED.  IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY
+   DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL
+   DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE
+   GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS
+   INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY,
+   WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING
+   NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
+   SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+   ----------------------------------------------------------------
+
+   Notice that the above BSD-style license applies to this one file
+   (valgrind.h) only.  The entire rest of Valgrind is licensed under
+   the terms of the GNU General Public License, version 2.  See the
+   COPYING file in the source distribution for details.
+
+   ---------------------------------------------------------------- 
+*/
+
+Source: libs/gum/gum-prof.h, libs/gum/heap/gumallocationblock.c, libs/gum/heap/gumallocationblock.h, libs/gum/heap/gumallocationgroup.c, libs/gum/heap/gumallocationgroup.h, libs/gum/heap/gumcobject.c
+/*
+ * Copyright (C) 2008 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: libs/gum/heap/gumallocationtracker.c, libs/gum/heap/gumallocationtracker.h, libs/gum/heap/gumcobjecttracker.h, libs/gum/heap/gumpagepool.h
+/*
+ * Copyright (C) 2008-2018 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: libs/gum/heap/gumallocatorprobe.c, libs/gum/prof/gumcallcountsampler.c, libs/gum/prof/gumcyclesampler-x86.c, libs/gum/prof/gumprofiler.c
+/*
+ * Copyright (C) 2008-2026 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ * Copyright (C) 2008 Christian Berentsen <jc.berentsen@gmail.com>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: libs/gum/heap/gumallocatorprobe.h, libs/gum/prof/gummalloccountsampler.c, libs/gum/prof/gummalloccountsampler.h
+/*
+ * Copyright (C) 2008-2019 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ * Copyright (C) 2008 Christian Berentsen <jc.berentsen@gmail.com>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: libs/gum/heap/guminstancetracker.h
+/*
+ * Copyright (C) 2008-2021 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: libs/gum/heap/gumsanitychecker.c
+/*
+ * Copyright (C) 2010 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: libs/gum/heap/gumsanitychecker.h
+/*
+ * Copyright (C) 2010-2019 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: libs/gum/prof/gumbusycyclesampler-darwin.c
+/*
+ * Copyright (C) 2011-2022 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: libs/gum/prof/gumbusycyclesampler-freebsd.c, libs/gum/prof/gumcyclesampler-freebsd.c, gum/backend-qnx/include/gum/gumqnx.h, gum/backend-freebsd/include/gum/gumfreebsd.h, gum/backend-darwin/helpers/threadedbindprocessor.c, gum/backend-darwin/helpers/threadedbindprocessor.h
+/*
+ * Copyright (C) 2022 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: libs/gum/prof/gumbusycyclesampler-linux.c, libs/gum/prof/gumbusycyclesampler-qnx.c, libs/gum/prof/gumcyclesampler-darwin.c, libs/gum/prof/gumcyclesampler-qnx.c, bindings/gumjs/gumscripttask.c, bindings/gumjs/gumscripttask.h
+/*
+ * Copyright (C) 2015-2018 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: libs/gum/prof/gumbusycyclesampler-windows.c
+/*
+ * Copyright (C) 2008-2024 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ * Copyright (C) 2008 Christian Berentsen <jc.berentsen@gmail.com>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: libs/gum/prof/gumbusycyclesampler.h, libs/gum/prof/gumcyclesampler.h, libs/gum/prof/gumprofilereport.h, libs/gum/prof/gumsampler.c, libs/gum/prof/gumsampler.h
+/*
+ * Copyright (C) 2008-2018 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ * Copyright (C) 2008 Christian Berentsen <jc.berentsen@gmail.com>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: libs/gum/prof/gumcallcountsampler.h, libs/gum/prof/gumprofiler.h, libs/gum/prof/gumprofilereport.c
+/*
+ * Copyright (C) 2008-2025 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ * Copyright (C) 2008 Christian Berentsen <jc.berentsen@gmail.com>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: libs/gum/prof/gumcyclesampler-linux.c, gum/arch-arm/gumarmreg.c, gum/arch-arm/gumarmreg.h, gum/arch-arm64/gumarm64backtracer.h, gum/arch-mips/gummipsbacktracer.h, gum/backend-darwin/gumtls-darwin.c
+/*
+ * Copyright (C) 2015-2022 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: libs/gum/prof/gumwallclocksampler.c
+/*
+ * Copyright (C) 2009-2018 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ * Copyright (C) 2009 Christian Berentsen <jc.berentsen@gmail.com>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: libs/gum/prof/gumwallclocksampler.h
+/*
+ * Copyright (C) 2009-2025 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ * Copyright (C) 2009 Christian Berentsen <jc.berentsen@gmail.com>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: gum/arch-arm/gumarmbacktracer.c
+/*
+ * Copyright (C) 2013-2022 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ * Copyright (C) 2021 Francesco Tamagni <mrmacete@protonmail.ch>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: gum/arch-arm/gumarmwriter.c, gum/arch-arm/gumthumbwriter.c
+/*
+ * Copyright (C) 2010-2022 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ * Copyright (C)      2019 Jon Wilson <jonwilson@zepler.net>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: gum/arch-arm/gumthumbreader.c
+/*
+ * Copyright (C) 2015-2023 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: gum/arch-arm/gumthumbreader.h, gum/arch-mips/gummipsreader.c, gum/arch-mips/gummipsreader.h, bindings/gumjs/gumquicksymbol.h
+/*
+ * Copyright (C) 2015 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: gum/arch-arm/gumthumbrelocator.c, gum/backend-windows/include/gum/gumwindows.h, bindings/gumjs/gumansi.c, bindings/gumjs/gumansi.h
+/*
+ * Copyright (C) 2010-2025 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: gum/arch-arm64/gumarm64backtracer.c, gum/backend-darwin/gumdarwinbacktracer.c, gum/backend-libunwind/gumunwbacktracer.c
+/*
+ * Copyright (C) 2015-2024 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ * Copyright (C) 2021 Francesco Tamagni <mrmacete@protonmail.ch>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: gum/arch-arm64/gumarm64reader.c, gum/arch-arm64/gumarm64reader.h, gum/backend-qnx/gummodule-qnx.c, bindings/gumjs/gumv8platform.h
+/*
+ * Copyright (C) 2015-2025 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: gum/arch-arm64/gumarm64relocator.c
+/*
+ * Copyright (C) 2014-2026 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ * Copyright (C) 2026 Haiwei Wang <haiwei.wang1109@gmail.com>
+ * Copyright (C) 2026 inforcqb <fanjiawei080615@qq.com>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: gum/arch-arm64/gumarm64relocator.h, gum/arch-mips/gummipsrelocator.h, gum/backend-arm64/gumcpucontext-arm64.c
+/*
+ * Copyright (C) 2014-2026 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: gum/arch-arm64/gumarm64writer.c
+/*
+ * Copyright (C) 2014-2023 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ * Copyright (C) 2017 Antonio Ken Iannillo <ak.iannillo@gmail.com>
+ * Copyright (C) 2019 Jon Wilson <jonwilson@zepler.net>
+ * Copyright (C) 2023-2026 Håvard Sørbø <havard@hsorbo.no>
+ * Copyright (C) 2023 Fabian Freyer <fabian.freyer@physik.tu-berlin.de>
+ * Copyright (C) 2026 inforcqb <fanjiawei080615@qq.com>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: gum/arch-arm64/gumarm64writer.h
+/*
+ * Copyright (C) 2014-2023 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ * Copyright (C) 2017 Antonio Ken Iannillo <ak.iannillo@gmail.com>
+ * Copyright (C) 2023-2026 Håvard Sørbø <havard@hsorbo.no>
+ * Copyright (C) 2023 Fabian Freyer <fabian.freyer@physik.tu-berlin.de>
+ * Copyright (C) 2026 inforcqb <fanjiawei080615@qq.com>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: gum/arch-mips/gummipsbacktracer.c
+/*
+ * Copyright (C) 2015-2021 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ * Copyright (C) 2021 Francesco Tamagni <mrmacete@protonmail.ch>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: gum/arch-mips/gummipsrelocator.c, gum/backend-mips/gumcpucontext-mips.c
+/*
+ * Copyright (C) 2014-2026 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ * Copyright (C)      2019 Jon Wilson <jonwilson@zepler.net>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: gum/arch-mips/gummipswriter.c, gum/arch-mips/gummipswriter.h
+/*
+ * Copyright (C) 2014-2022 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ * Copyright (C)      2019 Jon Wilson <jonwilson@zepler.net>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: gum/arch-x86/gumx86reader.c
+/*
+ * Copyright (C) 2009-2023 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: gum/arch-x86/gumx86relocator.c, gum/arch-x86/gumx86relocator.h
+/*
+ * Copyright (C) 2009-2026 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: gum/arch-x86/gumx86writer.c, gum/arch-x86/gumx86writer.h
+/*
+ * Copyright (C) 2009-2026 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ * Copyright (C) 2023 Fabian Freyer <fabian.freyer@physik.tu-berlin.de>
+ * Copyright (C) 2024 Yannis Juglaret <yjuglaret@mozilla.com>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: gum/backend-arm/guminterceptor-arm.c
+/*
+ * Copyright (C) 2010-2026 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ * Copyright (C) 2025 Francesco Tamagni <mrmacete@protonmail.ch>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: gum/backend-arm/gumprocess-arm.c, gum/backend-arm64/gumprocess-arm64.c, gum/backend-mips/gumprocess-mips.c
+/*
+ * Copyright (C) 2024 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ * Copyright (C) 2024 Håvard Sørbø <havard@hsorbo.no>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: gum/backend-arm/gumstalker-arm.c
+/*
+ * Copyright (C) 2009-2024 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ * Copyright (C) 2023 Håvard Sørbø <havard@hsorbo.no>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: gum/backend-arm64/asmdefs.h
+/*
+ * Macros for asm code.
+ *
+ * Copyright (c) 2019-2020, Arm Limited.
+ * Copyright (c) 2022, Ole André Vadla Ravnås.
+ * SPDX-License-Identifier: MIT OR Apache-2.0 WITH LLVM-exception
+ */
+
+Source: gum/backend-arm64/guminterceptor-arm64.c
+/*
+ * Copyright (C) 2014-2026 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ * Copyright (C) 2022-2025 Francesco Tamagni <mrmacete@protonmail.ch>
+ * Copyright (C) 2026 inforcqb <fanjiawei080615@qq.com>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: gum/backend-arm64/gumstalker-arm64.c
+/*
+ * Copyright (C) 2014-2026 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ * Copyright (C) 2017 Antonio Ken Iannillo <ak.iannillo@gmail.com>
+ * Copyright (C) 2019 John Coates <john@johncoates.dev>
+ * Copyright (C) 2023 Håvard Sørbø <havard@hsorbo.no>
+ * Copyright (C) 2024 Francesco Tamagni <mrmacete@protonmail.ch>
+ * Copyright (C) 2024 Alex Soler <asoler@nowsecure.com>
+ * Copyright (C) 2024 Sai Cao <1665673333@qq.com>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: gum/backend-arm64/memcpy-advsimd.S
+/*
+ * memcpy - copy memory area
+ *
+ * Copyright (c) 2019-2020, Arm Limited.
+ * Copyright (c) 2022, Ole André Vadla Ravnås.
+ * SPDX-License-Identifier: MIT OR Apache-2.0 WITH LLVM-exception
+ */
+
+Source: gum/backend-barebone/gummemory-barebone.c
+/*
+ * Copyright (C) 2025-2026 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ * Copyright (C) 2025 Francesco Tamagni <mrmacete@protonmail.ch>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: gum/backend-barebone/gumtls-barebone.c
+/*
+* Copyright (C) 2025 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+*
+* Licence: wxWindows Library Licence, Version 3.1
+*/
+
+Source: gum/backend-darwin/gumcodesegment-darwin.c
+/*
+ * Copyright (C) 2016-2026 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ * Copyright (C) 2026 Håvard Sørbø <havard@hsorbo.no>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: gum/backend-darwin/gumdarwin-priv.h
+/*
+ * Copyright (C) 2021-2025 Francesco Tamagni <mrmacete@protonmail.ch>
+ * Copyright (C) 2010-2024 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: gum/backend-darwin/gumdarwinmapper.c
+/*
+ * Copyright (C) 2015-2025 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ * Copyright (C) 2023 Fabian Freyer <fabian.freyer@physik.tu-berlin.de>
+ * Copyright (C) 2026 Håvard Sørbø <havard@hsorbo.no>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: gum/backend-darwin/gumdarwinsymbolicator.c
+/*
+ * Copyright (C) 2018-2024 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ * Copyright (C)      2021 Abdelrahman Eid <hot3eed@gmail.com>
+ * Copyright (C)      2025 Francesco Tamagni <mrmacete@protonmail.ch>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: gum/backend-darwin/gumkernel-darwin.c
+/*
+ * Copyright (C) 2015-2024 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ * Copyright (C) 2023 Alex Soler <asoler@nowsecure.com>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: gum/backend-darwin/gummemory-darwin.c
+/*
+ * Copyright (C) 2010-2026 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ * Copyright (C) 2025-2026 Francesco Tamagni <mrmacete@protonmail.ch>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: gum/backend-darwin/gummodule-darwin.c
+/*
+ * Copyright (C) 2010-2025 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ * Copyright (C) 2022-2023 Francesco Tamagni <mrmacete@protonmail.ch>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: gum/backend-darwin/gumobjcapiresolver-priv.h
+/*
+ * Copyright (C) 2021 Abdelrahman Eid <hot3eed@gmail.com>
+ * Copyright (C) 2025 Francesco Tamagni <mrmacete@protonmail.ch>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: gum/backend-darwin/gumobjcapiresolver.c
+/*
+ * Copyright (C) 2016-2024 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ * Copyright (C)      2020 Grant Douglas <grant@reconditorium.uk>
+ * Copyright (C)      2021 Abdelrahman Eid <hot3eed@gmail.com>
+ * Copyright (C) 2021-2025 Francesco Tamagni <mrmacete@protonmail.ch>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: gum/backend-darwin/gumobjcdisposeclasspairmonitor.c
+/*
+ * Copyright (C) 2021 Francesco Tamagni <mrmacete@protonmail.ch>
+ * Copyright (C) 2024-2026 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: gum/backend-darwin/gumobjcdisposeclasspairmonitor.h
+/*
+ * Copyright (C) 2021 Francesco Tamagni <mrmacete@protonmail.ch>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: gum/backend-darwin/gumprocess-darwin.c
+/*
+ * Copyright (C) 2010-2026 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ * Copyright (C) 2015 Asger Hautop Drewsen <asgerdrewsen@gmail.com>
+ * Copyright (C) 2022-2025 Francesco Tamagni <mrmacete@protonmail.ch>
+ * Copyright (C) 2022-2025 Håvard Sørbø <havard@hsorbo.no>
+ * Copyright (C) 2023 Alex Soler <asoler@nowsecure.com>
+ * Copyright (C) 2023 Grant Douglas <me@hexplo.it>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: gum/backend-darwin/gumsymbolutil-darwin.c
+/*
+ * Copyright (C) 2010-2025 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ * Copyright (C) 2020 Matt Oh <oh.jeongwook@gmail.com>
+ * Copyright (C) 2024 Francesco Tamagni <mrmacete@protonmail.ch>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: gum/backend-darwin/gumthreadregistry-darwin.c
+/*
+ * Copyright (C) 2025-2026 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ * Copyright (C) 2025 Håvard Sørbø <havard@hsorbo.no>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: gum/backend-dbghelp/gumdbghelp.c, gum/backend-dbghelp/gumsymbolutil-dbghelp.c
+/*
+ * Copyright (C) 2008-2024 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ * Copyright (C) 2020 Matt Oh <oh.jeongwook@gmail.com>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: gum/backend-elf/gummodule-elf.c
+/*
+ * Copyright (C) 2010-2026 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ * Copyright (C) 2026 Daniel Baier <admin@remoteshell-security.com>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: gum/backend-elf/gummodule-elf.h
+/*
+ * Copyright (C) 2022-2024 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: gum/backend-freebsd/gummemory-freebsd.c
+/*
+ * Copyright (C) 2022 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ * Copyright (C) 2025 Francesco Tamagni <mrmacete@protonmail.ch>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: gum/backend-freebsd/gummodule-freebsd.c
+/*
+ * Copyright (C) 2022-2025 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: gum/backend-freebsd/gummoduleregistry-freebsd.c, gum/backend-qnx/gummoduleregistry-qnx.c
+/*
+ * Copyright (C) 2025 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ * Copyright (C) 2025 Håvard Sørbø <havard@hsorbo.no>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: gum/backend-freebsd/gumprocess-freebsd.c
+/*
+ * Copyright (C) 2022-2026 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ * Copyright (C) 2023 Francesco Tamagni <mrmacete@protonmail.ch>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: gum/backend-libdwarf/gumsymbolutil-libdwarf.c
+/*
+ * Copyright (C) 2017-2024 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ * Copyright (C) 2020 Matt Oh <oh.jeongwook@gmail.com>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: gum/backend-linux/gumlinux-priv.h
+/*
+ * Copyright (C) 2022-2026 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: gum/backend-linux/gummemory-linux.c
+/*
+ * Copyright (C) 2008-2026 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ * Copyright (C) 2025 Kenjiro Ichise <ichise@doranekosystems.com>
+ * Copyright (C) 2025 Francesco Tamagni <mrmacete@protonmail.ch>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: gum/backend-linux/gumprocess-linux.c
+/*
+ * Copyright (C) 2010-2026 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ * Copyright (C) 2023-2024 Håvard Sørbø <havard@hsorbo.no>
+ * Copyright (C) 2023 Francesco Tamagni <mrmacete@protonmail.ch>
+ * Copyright (C) 2023 Grant Douglas <me@hexplo.it>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: gum/backend-mips/guminterceptor-mips.c
+/*
+ * Copyright (C) 2014-2026 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ * Copyright (C) 2025 Francesco Tamagni <mrmacete@protonmail.ch>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: gum/backend-mips/gumstalker-mips.c
+/*
+ * Copyright (C) 2009-2024 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: gum/backend-posix/gummemoryaccessmonitor-posix.c
+/*
+ * Copyright (C) 2010-2022 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ * Copyright (C) 2019 Álvaro Felipe Melchor <alvaro.felipe91@gmail.com>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: gum/backend-posix/gumtls-posix.c
+/*
+ * Copyright (C) 2015-2019 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: gum/backend-qnx/gummemory-qnx.c
+/*
+ * Copyright (C) 2015-2022 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ * Copyright (C) 2025 Francesco Tamagni <mrmacete@protonmail.ch>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: gum/backend-qnx/gumprocess-qnx.c
+/*
+ * Copyright (C) 2015-2026 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ * Copyright (C) 2023 Francesco Tamagni <mrmacete@protonmail.ch>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: gum/backend-windows/gummemoryaccessmonitor-windows.c
+/*
+ * Copyright (C) 2010-2024 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ * Copyright (C) 2015 Eloi Vanderbeken <eloi.vanderbeken@synacktiv.com>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: gum/backend-windows/gummodule-windows.c
+/*
+ * Copyright (C) 2009-2026 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ * Copyright (C) 2023 Francesco Tamagni <mrmacete@protonmail.ch>
+ * Copyright (C) 2025 William Tan <1284324+Ninja3047@users.noreply.github.com>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: gum/backend-windows/gumprocess-windows.c
+/*
+ * Copyright (C) 2009-2026 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ * Copyright (C) 2023 Francesco Tamagni <mrmacete@protonmail.ch>
+ * Copyright (C) 2024 Håvard Sørbø <havard@hsorbo.no>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: gum/backend-windows/gumtls-windows.c
+/*
+* Copyright (C) 2015-2023 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+* Copyright (C) 2015 Eloi Vanderbeken <eloi.vanderbeken@synacktiv.com>
+*
+* Licence: wxWindows Library Licence, Version 3.1
+*/
+
+Source: gum/backend-x86/guminterceptor-x86.c
+/*
+ * Copyright (C) 2008-2026 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ * Copyright (C) 2008 Christian Berentsen <jc.berentsen@gmail.com>
+ * Copyright (C) 2024 Yannis Juglaret <yjuglaret@mozilla.com>
+ * Copyright (C) 2025 Francesco Tamagni <mrmacete@protonmail.ch>
+ * Copyright (C) 2026 Håvard Sørbø <havard@hsorbo.no>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: gum/backend-x86/gumprocess-x86.c
+/*
+ * Copyright (C) 2024-2026 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ * Copyright (C) 2024 Håvard Sørbø <havard@hsorbo.no>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: gum/backend-x86/gumstalker-x86.c
+/*
+ * Copyright (C) 2009-2026 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ * Copyright (C) 2010-2013 Karl Trygve Kalleberg <karltk@boblycat.org>
+ * Copyright (C) 2020      Duy Phan Thanh <phanthanhduypr@gmail.com>
+ * Copyright (C) 2026 Håvard Sørbø <havard@hsorbo.no>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: gum/backend-linux/include/gum/gumlinux.h
+/*
+ * Copyright (C) 2012-2025 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: gum/backend-dbghelp/include/gum/gumdbghelp.h
+/*
+ * Copyright (C) 2008-2018 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ * Copyright (C) 2020 Matt Oh <oh.jeongwook@gmail.com>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: gum/backend-darwin/helpers/fixupchainprocessor.c, gum/backend-darwin/helpers/fixupchainprocessor.h, bindings/gumjs/gumquickinstruction.h
+/*
+ * Copyright (C) 2020-2022 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: gum/backend-darwin/include/gum/gumdarwin.h
+/*
+ * Copyright (C) 2010-2026 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ * Copyright (C) 2022 Håvard Sørbø <havard@hsorbo.no>
+ * Copyright (C) 2022-2025 Francesco Tamagni <mrmacete@protonmail.ch>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: gum/backend-darwin/include/gum/gumdarwinsymbolicator.h, bindings/gumjs/guminspectorserver.h
+/*
+ * Copyright (C) 2018-2022 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: ext/dbghelp/dbghelp.h
+/*++ BUILD Version: 0000     Increment this if a change has global effects
+
+Copyright (c) Microsoft Corporation. All rights reserved.
+
+Module Name:
+
+    dbghelp.h
+
+Abstract:
+
+    This module defines the prototypes and constants required for the image
+    help routines.
+
+    Contains debugging support routines that are redistributable.
+
+Revision History:
+
+--*/
+
+Source: bindings/gumjs/gumffi.c
+/*
+ * Copyright (C) 2015-2026 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ * Copyright (C) 2020 Marcus Mengs <mame8282@googlemail.com>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: bindings/gumjs/gumffi.h
+/*
+ * Copyright (C) 2015-2026 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ * Copyright (C) 2019 Jon Wilson <jonwilson@zepler.net>
+ * Copyright (C) 2020 Marcus Mengs <mame8282@googlemail.com>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: bindings/gumjs/guminspectorserver.c
+/*
+ * Copyright (C) 2018-2024 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: bindings/gumjs/gumjs.c
+/*
+ * Copyright (C) 2018-2019 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: bindings/gumjs/gumjs.h
+/*
+ * Copyright (C) 2018 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: bindings/gumjs/gummemoryvfs.h
+/*
+ * Copyright (C) 2017-2021 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: bindings/gumjs/gumquickapiresolver.c, bindings/gumjs/gumquickinterceptor.h, bindings/gumjs/gumquickmacros.h
+/*
+ * Copyright (C) 2020-2025 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: bindings/gumjs/gumquickapiresolver.h, bindings/gumjs/gumquickcmodule.h, bindings/gumjs/gumquickcoderelocator.c, bindings/gumjs/gumquickcoderelocator.h, bindings/gumjs/gumquickcodewriter.c, bindings/gumjs/gumquickcodewriter.h
+/*
+ * Copyright (C) 2020 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: bindings/gumjs/gumquickcloak.c, bindings/gumjs/gumquickcloak.h, bindings/gumjs/gumv8cloak.cpp, bindings/gumjs/gumv8cloak.h
+/*
+ * Copyright (C) 2024 Francesco Tamagni <mrmacete@protonmail.ch>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: bindings/gumjs/gumquickcmodule.c, bindings/gumjs/gumquickdatabase.c
+/*
+ * Copyright (C) 2020-2021 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: bindings/gumjs/gumquickcore.c
+/*
+ * Copyright (C) 2020-2026 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ * Copyright (C) 2020-2022 Francesco Tamagni <mrmacete@protonmail.ch>
+ * Copyright (C) 2020 Marcus Mengs <mame8282@googlemail.com>
+ * Copyright (C) 2021 Abdelrahman Eid <hot3eed@gmail.com>
+ * Copyright (C) 2024 Simon Zuckerbraun <Simon_Zuckerbraun@trendmicro.com>
+ * Copyright (C) 2026 Thanos Petsas <thanpetsas@gmail.com>
+ * Copyright (C) 2026 Håvard Sørbø <havard@hsorbo.no>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: bindings/gumjs/gumquickcore.h
+/*
+ * Copyright (C) 2020-2026 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ * Copyright (C) 2020-2021 Francesco Tamagni <mrmacete@protonmail.ch>
+ * Copyright (C) 2021 Abdelrahman Eid <hot3eed@gmail.com>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: bindings/gumjs/gumquickeventsink.c
+/*
+ * Copyright (C) 2020-2024 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ * Copyright (C) 2024 Alex Soler <asoler@nowsecure.com>
+ * Copyright (C) 2024 Francesco Tamagni <mrmacete@protonmail.ch>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: bindings/gumjs/gumquickfile.c
+/*
+ * Copyright (C) 2020-2023 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: bindings/gumjs/gumquickinstruction.c
+/*
+ * Copyright (C) 2020-2023 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ * Copyright (C) 2021 EvilWind <evilwind@protonmail.com>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: bindings/gumjs/gumquickinterceptor.c, bindings/gumjs/gumquickmodule.c, bindings/gumjs/gumquickvalue.h
+/*
+ * Copyright (C) 2020-2026 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: bindings/gumjs/gumquickkernel.c
+/*
+ * Copyright (C) 2016-2025 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ * Copyright (C) 2018-2019 Francesco Tamagni <mrmacete@protonmail.ch>
+ * Copyright (C) 2021 Abdelrahman Eid <hot3eed@gmail.com>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: bindings/gumjs/gumquickmemory.c
+/*
+ * Copyright (C) 2020-2026 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ * Copyright (C) 2021 Abdelrahman Eid <hot3eed@gmail.com>
+ * Copyright (C) 2023 Håvard Sørbø <havard@hsorbo.no>
+ * Copyright (C) 2025 Kenjiro Ichise <ichise@doranekosystems.com>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: bindings/gumjs/gumquickmodule.h, bindings/gumjs/gumquickstalker.c
+/*
+ * Copyright (C) 2020-2024 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: bindings/gumjs/gumquickprocess.c
+/*
+ * Copyright (C) 2020-2026 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ * Copyright (C) 2020-2023 Francesco Tamagni <mrmacete@protonmail.ch>
+ * Copyright (C) 2023 Grant Douglas <me@hexplo.it>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: bindings/gumjs/gumquickprocess.h
+/*
+ * Copyright (C) 2020-2025 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ * Copyright (C) 2023 Francesco Tamagni <mrmacete@protonmail.ch>
+ * Copyright (C) 2024 Håvard Sørbø <havard@hsorbo.no>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: bindings/gumjs/gumquickscript-priv.h, bindings/gumjs/gumquickscript.c
+/*
+ * Copyright (C) 2020-2026 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ * Copyright (C) 2026 Thanos Petsas <thanpetsas@gmail.com>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: bindings/gumjs/gumquickscriptbackend-priv.h, bindings/gumjs/gumquickscriptbackend.c
+/*
+ * Copyright (C) 2020-2026 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ * Copyright (C) 2020 Francesco Tamagni <mrmacete@protonmail.ch>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: bindings/gumjs/gumquicksymbol.c
+/*
+ * Copyright (C) 2020 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ * Copyright (C) 2020 Matt Oh <oh.jeongwook@gmail.com>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: bindings/gumjs/gumquickthread.c
+/*
+ * Copyright (C) 2020-2025 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ * Copyright (C) 2024 DaVinci <nstefanclaudel13@gmail.com>
+ * Copyright (C) 2024 Håvard Sørbø <havard@hsorbo.no>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: bindings/gumjs/gumquickthread.h
+/*
+ * Copyright (C) 2020-2024 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ * Copyright (C) 2024 Håvard Sørbø <havard@hsorbo.no>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: bindings/gumjs/gumquickvalue.c
+/*
+ * Copyright (C) 2020-2026 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ * Copyright (C) 2021 Abdelrahman Eid <hot3eed@gmail.com>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: bindings/gumjs/gumscript.c
+/*
+ * Copyright (C) 2015-2026 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ * Copyright (C) 2026 Thanos Petsas <thanpetsas@gmail.com>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: bindings/gumjs/gumscript.h
+/*
+ * Copyright (C) 2010-2026 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ * Copyright (C) 2026 Thanos Petsas <thanpetsas@gmail.com>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: bindings/gumjs/gumscriptscheduler.h
+/*
+ * Copyright (C) 2015-2017 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: bindings/gumjs/gumsourcemap.c, bindings/gumjs/gumsourcemap.h, bindings/gumjs/gumv8apiresolver.cpp
+/*
+ * Copyright (C) 2016-2025 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: bindings/gumjs/gumv8apiresolver.h
+/*
+ * Copyright (C) 2016-2020 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: bindings/gumjs/gumv8cmodule.cpp, bindings/gumjs/gumv8cmodule.h
+/*
+ * Copyright (C) 2019-2022 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: bindings/gumjs/gumv8coderelocator.cpp, bindings/gumjs/gumv8coderelocator.h, bindings/gumjs/gumv8codewriter.cpp, bindings/gumjs/gumv8codewriter.h
+/*
+ * Copyright (C) 2017-2020 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: bindings/gumjs/gumv8core.cpp
+/*
+ * Copyright (C) 2010-2026 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ * Copyright (C) 2015 Asger Hautop Drewsen <asgerdrewsen@gmail.com>
+ * Copyright (C) 2015 Marc Hartmayer <hello@hartmayer.com>
+ * Copyright (C) 2020-2022 Francesco Tamagni <mrmacete@protonmail.ch>
+ * Copyright (C) 2020 Marcus Mengs <mame8282@googlemail.com>
+ * Copyright (C) 2021 Abdelrahman Eid <hot3eed@gmail.com>
+ * Copyright (C) 2024 Simon Zuckerbraun <Simon_Zuckerbraun@trendmicro.com>
+ * Copyright (C) 2026 Håvard Sørbø <havard@hsorbo.no>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: bindings/gumjs/gumv8core.h
+/*
+ * Copyright (C) 2010-2026 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ * Copyright (C) 2020-2021 Francesco Tamagni <mrmacete@protonmail.ch>
+ * Copyright (C) 2021 Abdelrahman Eid <hot3eed@gmail.com>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: bindings/gumjs/gumv8database.cpp
+/*
+ * Copyright (C) 2017-2024 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: bindings/gumjs/gumv8database.h
+/*
+ * Copyright (C) 2017-2022 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: bindings/gumjs/gumv8eventsink.cpp
+/*
+ * Copyright (C) 2012-2024 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ * Copyright (C) 2024 Alex Soler <asoler@nowsecure.com>
+ * Copyright (C) 2024 Francesco Tamagni <mrmacete@protonmail.ch>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: bindings/gumjs/gumv8eventsink.h
+/*
+ * Copyright (C) 2012-2020 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: bindings/gumjs/gumv8file.cpp
+/*
+ * Copyright (C) 2013-2023 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: bindings/gumjs/gumv8file.h
+/*
+ * Copyright (C) 2013-2020 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: bindings/gumjs/gumv8instruction.cpp
+/*
+ * Copyright (C) 2014-2023 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ * Copyright (C) 2021 EvilWind <evilwind@protonmail.com>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: bindings/gumjs/gumv8instruction.h
+/*
+ * Copyright (C) 2014-2022 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: bindings/gumjs/gumv8kernel.cpp
+/*
+ * Copyright (C) 2015-2025 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ * Copyright (C) 2021 Abdelrahman Eid <hot3eed@gmail.com>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: bindings/gumjs/gumv8kernel.h
+/*
+ * Copyright (C) 2015-2020 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: bindings/gumjs/gumv8macros.h
+/*
+ * Copyright (C) 2016 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: bindings/gumjs/gumv8memory.cpp
+/*
+ * Copyright (C) 2010-2026 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ * Copyright (C) 2021 Abdelrahman Eid <hot3eed@gmail.com>
+ * Copyright (C) 2023 Håvard Sørbø <havard@hsorbo.no>
+ * Copyright (C) 2025 Kenjiro Ichise <ichise@doranekosystems.com>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: bindings/gumjs/gumv8process.cpp
+/*
+ * Copyright (C) 2010-2026 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ * Copyright (C) 2020-2023 Francesco Tamagni <mrmacete@protonmail.ch>
+ * Copyright (C) 2023 Grant Douglas <me@hexplo.it>
+ * Copyright (C) 2024 Håvard Sørbø <havard@hsorbo.no>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: bindings/gumjs/gumv8process.h
+/*
+ * Copyright (C) 2010-2025 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ * Copyright (C) 2023 Francesco Tamagni <mrmacete@protonmail.ch>
+ * Copyright (C) 2024 Håvard Sørbø <havard@hsorbo.no>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: bindings/gumjs/gumv8scope.cpp
+/*
+ * Copyright (C) 2015-2026 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ * Copyright (C) 2020 Francesco Tamagni <mrmacete@protonmail.ch>
+ * Copyright (C) 2026 Thanos Petsas <thanpetsas@gmail.com>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: bindings/gumjs/gumv8scope.h
+/*
+ * Copyright (C) 2010-2020 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ * Copyright (C) 2020 Francesco Tamagni <mrmacete@protonmail.ch>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: bindings/gumjs/gumv8script-priv.h
+/*
+ * Copyright (C) 2015-2026 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ * Copyright (C) 2024 Håvard Sørbø <havard@hsorbo.no>
+ * Copyright (C) 2026 Thanos Petsas <thanpetsas@gmail.com>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: bindings/gumjs/gumv8script.cpp
+/*
+ * Copyright (C) 2010-2026 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ * Copyright (C) 2013 Karl Trygve Kalleberg <karltk@boblycat.org>
+ * Copyright (C) 2024 Håvard Sørbø <havard@hsorbo.no>
+ * Copyright (C) 2026 Thanos Petsas <thanpetsas@gmail.com>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: bindings/gumjs/gumv8scriptbackend.cpp
+/*
+ * Copyright (C) 2010-2026 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ * Copyright (C) 2013 Karl Trygve Kalleberg <karltk@boblycat.org>
+ * Copyright (C) 2020 Francesco Tamagni <mrmacete@protonmail.ch>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: bindings/gumjs/gumv8stalker.cpp
+/*
+ * Copyright (C) 2010-2023 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: bindings/gumjs/gumv8symbol.cpp
+/*
+ * Copyright (C) 2015-2022 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ * Copyright (C) 2020 Matt Oh <oh.jeongwook@gmail.com>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: bindings/gumjs/gumv8thread.cpp
+/*
+ * Copyright (C) 2010-2025 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ * Copyright (C) 2024 DaVinci <nstefanclaudel13@gmail.com>
+ * Copyright (C) 2024 Håvard Sørbø <havard@hsorbo.no>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: bindings/gumjs/gumv8thread.h
+/*
+ * Copyright (C) 2010-2024 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ * Copyright (C) 2024 Håvard Sørbø <havard@hsorbo.no>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */
+
+Source: bindings/gumjs/gumv8value.cpp
+/*
+ * Copyright (C) 2016-2026 Ole André Vadla Ravnås <oleavr@nowsecure.com>
+ * Copyright (C) 2021 Abdelrahman Eid <hot3eed@gmail.com>
+ *
+ * Licence: wxWindows Library Licence, Version 3.1
+ */

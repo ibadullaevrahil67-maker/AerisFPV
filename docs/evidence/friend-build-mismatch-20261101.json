@@ -1,0 +1,33 @@
+{
+  "archive_sha256": "85cbdb0306be184866d6e04249b82c1719245c0c5d2fdf321e53ec58dae54b3f",
+  "note": "All supplied sessions are c77b; no 72eb session. Raw nicknames/addresses/logs excluded.",
+  "sessions": [
+    {
+      "build": "0.2.9-c77b7e89e12b",
+      "application_pid": 9744,
+      "capacity_timeouts": 10502,
+      "presented": 8687,
+      "device_errors": 0,
+      "agent_error_count": 1,
+      "agent_error_kind": "access_violation"
+    },
+    {
+      "build": "0.2.9-c77b7e89e12b",
+      "application_pid": 11544,
+      "capacity_timeouts": 3432,
+      "presented": 4412,
+      "device_errors": 0,
+      "agent_error_count": 1,
+      "agent_error_kind": "access_violation"
+    },
+    {
+      "build": "0.2.9-c77b7e89e12b",
+      "application_pid": 24184,
+      "capacity_timeouts": 1910,
+      "presented": 251,
+      "device_errors": 0,
+      "agent_error_count": 0,
+      "agent_error_kind": null
+    }
+  ]
+}

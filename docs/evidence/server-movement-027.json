@@ -1,0 +1,222 @@
+{
+  "game_build_id": "23452483",
+  "exe_sha256": "b9ccb018c5685fd35b31caa819cfc74e6264ed8cce9b63c4179cdaa71120f38e",
+  "pid": 27208,
+  "objects": 79918,
+  "method": "read_only_process.Reader (OpenProcess query/read only), exact EXE SHA256, reflected object indices and UFunction fields; no RPC invocation",
+  "scope": "Reflected functions of Pawn/Controller/MovementComponent descendants and SmoothSync; metadata only, not a proof of server permissions or exhaustive native code coverage",
+  "server_function_count": 67,
+  "functions": [
+    {
+      "name": "SmoothSyncTeleportClientToServer",
+      "owner": "SmoothSync",
+      "flags": "0x80a20cc0",
+      "parms": 4,
+      "size": 40,
+      "fields": [
+        {
+          "name": "Position",
+          "kind": "StructProperty",
+          "offset": 0,
+          "size": 12
+        },
+        {
+          "name": "Rotation",
+          "kind": "StructProperty",
+          "offset": 12,
+          "size": 12
+        },
+        {
+          "name": "Scale",
+          "kind": "StructProperty",
+          "offset": 24,
+          "size": 12
+        },
+        {
+          "name": "tempOwnerTime",
+          "kind": "FloatProperty",
+          "offset": 36,
+          "size": 4
+        }
+      ]
+    },
+    {
+      "name": "ServerSpawnSpectator",
+      "owner": "BP_Character_Base_C",
+      "flags": "0xc2000c0",
+      "parms": 0,
+      "size": 0,
+      "fields": []
+    },
+    {
+      "name": "ServerSuicide",
+      "owner": "BP_Character_Base_C",
+      "flags": "0xc2000c0",
+      "parms": 0,
+      "size": 0,
+      "fields": []
+    },
+    {
+      "name": "ServerVehicleImpact",
+      "owner": "BP_Character_Base_C",
+      "flags": "0xc2000c0",
+      "parms": 1,
+      "size": 8,
+      "fields": [
+        {
+          "name": "Instigator",
+          "kind": "ObjectProperty",
+          "offset": 0,
+          "size": 8
+        }
+      ]
+    },
+    {
+      "name": "ServerSetAimRotation",
+      "owner": "BP_Character_Base_C",
+      "flags": "0xc2000c0",
+      "parms": 1,
+      "size": 24,
+      "fields": [
+        {
+          "name": "Rotation",
+          "kind": "StructProperty",
+          "offset": 0,
+          "size": 24
+        }
+      ]
+    },
+    {
+      "name": "ServerEndRagdoll",
+      "owner": "BP_Character_Base_C",
+      "flags": "0xc2000c0",
+      "parms": 0,
+      "size": 0,
+      "fields": []
+    },
+    {
+      "name": "ServerSetRootTransform",
+      "owner": "BP_Character_Base_C",
+      "flags": "0xc200040",
+      "parms": 2,
+      "size": 48,
+      "fields": [
+        {
+          "name": "PelvisLocation",
+          "kind": "StructProperty",
+          "offset": 0,
+          "size": 24
+        },
+        {
+          "name": "PelvisRotation",
+          "kind": "StructProperty",
+          "offset": 24,
+          "size": 24
+        }
+      ]
+    },
+    {
+      "name": "ServerStartFallen",
+      "owner": "BP_Character_Base_C",
+      "flags": "0xc200040",
+      "parms": 0,
+      "size": 0,
+      "fields": []
+    },
+    {
+      "name": "ServerCheckHealth",
+      "owner": "BP_Character_Base_C",
+      "flags": "0xc2000c0",
+      "parms": 0,
+      "size": 0,
+      "fields": []
+    },
+    {
+      "name": "ServerSetParent",
+      "owner": "BP_Character_Base_C",
+      "flags": "0xc2000c0",
+      "parms": 1,
+      "size": 8,
+      "fields": [
+        {
+          "name": "Parent",
+          "kind": "ObjectProperty",
+          "offset": 0,
+          "size": 8
+        }
+      ]
+    },
+    {
+      "name": "ServerSkipRevive",
+      "owner": "BP_Character_Base_C",
+      "flags": "0xc2000c0",
+      "parms": 1,
+      "size": 1,
+      "fields": [
+        {
+          "name": "bEnable",
+          "kind": "BoolProperty",
+          "offset": 0,
+          "size": 1
+        }
+      ]
+    }
+  ],
+  "root_transform_scripts": [
+    {
+      "function": "ServerEndRagdoll",
+      "script_bytes": 18,
+      "fields": [],
+      "embedded_function_references": [
+        {
+          "function": "BP_Character_Base_C.ExecuteUbergraph_BP_Character_Base",
+          "byte_offset": 1
+        }
+      ],
+      "reference_limit": "Raw validated UFunction pointer matches in script bytes; not a full bytecode control-flow proof"
+    },
+    {
+      "function": "ServerSetRootTransform",
+      "script_bytes": 54,
+      "fields": [
+        {
+          "name": "PelvisLocation",
+          "kind": "StructProperty",
+          "offset": 0,
+          "size": 24
+        },
+        {
+          "name": "PelvisRotation",
+          "kind": "StructProperty",
+          "offset": 24,
+          "size": 24
+        }
+      ],
+      "embedded_function_references": [
+        {
+          "function": "BP_Character_Base_C.ExecuteUbergraph_BP_Character_Base",
+          "byte_offset": 37
+        }
+      ],
+      "reference_limit": "Raw validated UFunction pointer matches in script bytes; not a full bytecode control-flow proof"
+    },
+    {
+      "function": "ServerStartFallen",
+      "script_bytes": 18,
+      "fields": [],
+      "embedded_function_references": [
+        {
+          "function": "BP_Character_Base_C.ExecuteUbergraph_BP_Character_Base",
+          "byte_offset": 1
+        }
+      ],
+      "reference_limit": "Raw validated UFunction pointer matches in script bytes; not a full bytecode control-flow proof"
+    }
+  ],
+  "smoothsync_owner_classes": {},
+  "limits": [
+    "Empty SmoothSync ownership snapshot during user server switching does not prove absence in an active match.",
+    "ServerSetRootTransform(PelvisLocation, PelvisRotation) exists; name and reflected script references do not establish its effect on living soldier capsule or server permissions.",
+    "No candidate RPC was invoked; no authoritative teleport claim."
+  ]
+}

@@ -1,0 +1,4713 @@
+{
+  "steam_app_id": 2707940,
+  "build_id": "23452483",
+  "sha256": "b9ccb018c5685fd35b31caa819cfc74e6264ed8cce9b63c4179cdaa71120f38e",
+  "engine": "5.6.1",
+  "name_pool_rva": 167318208,
+  "object_array_rva": 165250272,
+  "world_rvas": [
+    169868680,
+    165474720
+  ],
+  "units_per_metre": 100,
+  "types": {
+    "World": {
+      "size": 2536,
+      "fields": {
+        "PersistentLevel": {
+          "offset": 48,
+          "size": 8,
+          "kind": "ObjectProperty"
+        },
+        "NetDriver": {
+          "offset": 56,
+          "size": 8,
+          "kind": "ObjectProperty"
+        },
+        "LineBatcher": {
+          "offset": 64,
+          "size": 8,
+          "kind": "ObjectProperty"
+        },
+        "PersistentLineBatcher": {
+          "offset": 72,
+          "size": 8,
+          "kind": "ObjectProperty"
+        },
+        "ForegroundLineBatcher": {
+          "offset": 80,
+          "size": 8,
+          "kind": "ObjectProperty"
+        },
+        "NetworkManager": {
+          "offset": 88,
+          "size": 8,
+          "kind": "ObjectProperty"
+        },
+        "PhysicsCollisionHandler": {
+          "offset": 96,
+          "size": 8,
+          "kind": "ObjectProperty"
+        },
+        "PhysicsQueryHandler": {
+          "offset": 104,
+          "size": 8,
+          "kind": "ObjectProperty"
+        },
+        "ExtraReferencedObjects": {
+          "offset": 112,
+          "size": 16,
+          "kind": "ArrayProperty"
+        },
+        "PerModuleDataObjects": {
+          "offset": 128,
+          "size": 16,
+          "kind": "ArrayProperty"
+        },
+        "StreamingLevels": {
+          "offset": 144,
+          "size": 16,
+          "kind": "ArrayProperty"
+        },
+        "StreamingLevelsToConsider": {
+          "offset": 160,
+          "size": 40,
+          "kind": "StructProperty"
+        },
+        "ServerStreamingLevelsVisibility": {
+          "offset": 200,
+          "size": 8,
+          "kind": "ObjectProperty"
+        },
+        "StreamingLevelsPrefix": {
+          "offset": 208,
+          "size": 16,
+          "kind": "StrProperty"
+        },
+        "LineBatchers": {
+          "offset": 240,
+          "size": 8,
+          "kind": "ObjectProperty"
+        },
+        "MakingVisibleLevels": {
+          "offset": 288,
+          "size": 16,
+          "kind": "ArrayProperty"
+        },
+        "MakingInvisibleLevels": {
+          "offset": 304,
+          "size": 16,
+          "kind": "ArrayProperty"
+        },
+        "DemoNetDriver": {
+          "offset": 320,
+          "size": 8,
+          "kind": "ObjectProperty"
+        },
+        "MyParticleEventManager": {
+          "offset": 328,
+          "size": 8,
+          "kind": "ObjectProperty"
+        },
+        "DefaultPhysicsVolume": {
+          "offset": 336,
+          "size": 8,
+          "kind": "ObjectProperty"
+        },
+        "bAreConstraintsDirty": {
+          "offset": 398,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 4
+        },
+        "NavigationSystem": {
+          "offset": 416,
+          "size": 8,
+          "kind": "ObjectProperty"
+        },
+        "AuthorityGameMode": {
+          "offset": 424,
+          "size": 8,
+          "kind": "ObjectProperty"
+        },
+        "GameState": {
+          "offset": 432,
+          "size": 8,
+          "kind": "ObjectProperty"
+        },
+        "AISystem": {
+          "offset": 440,
+          "size": 8,
+          "kind": "ObjectProperty"
+        },
+        "AvoidanceManager": {
+          "offset": 448,
+          "size": 8,
+          "kind": "ObjectProperty"
+        },
+        "Levels": {
+          "offset": 456,
+          "size": 16,
+          "kind": "ArrayProperty"
+        },
+        "LevelCollections": {
+          "offset": 472,
+          "size": 16,
+          "kind": "ArrayProperty"
+        },
+        "OwningGameInstance": {
+          "offset": 552,
+          "size": 8,
+          "kind": "ObjectProperty"
+        },
+        "ParameterCollectionInstances": {
+          "offset": 560,
+          "size": 16,
+          "kind": "ArrayProperty"
+        },
+        "CanvasForRenderingToTarget": {
+          "offset": 576,
+          "size": 8,
+          "kind": "ObjectProperty"
+        },
+        "CanvasForDrawMaterialToRenderTarget": {
+          "offset": 584,
+          "size": 8,
+          "kind": "ObjectProperty"
+        },
+        "PhysicsField": {
+          "offset": 704,
+          "size": 8,
+          "kind": "ObjectProperty"
+        },
+        "ComponentsThatNeedPreEndOfFrameSync": {
+          "offset": 712,
+          "size": 80,
+          "kind": "SetProperty"
+        },
+        "ComponentsThatNeedEndOfFrameUpdate": {
+          "offset": 792,
+          "size": 16,
+          "kind": "ArrayProperty"
+        },
+        "ComponentsThatNeedEndOfFrameUpdate_OnGameThread": {
+          "offset": 808,
+          "size": 16,
+          "kind": "ArrayProperty"
+        },
+        "WorldComposition": {
+          "offset": 2048,
+          "size": 8,
+          "kind": "ObjectProperty"
+        },
+        "ContentBundleManager": {
+          "offset": 2056,
+          "size": 8,
+          "kind": "ObjectProperty"
+        },
+        "PSCPool": {
+          "offset": 2256,
+          "size": 88,
+          "kind": "StructProperty"
+        }
+      }
+    },
+    "Player": {
+      "size": 72,
+      "fields": {
+        "PlayerController": {
+          "offset": 48,
+          "size": 8,
+          "kind": "ObjectProperty"
+        },
+        "CurrentNetSpeed": {
+          "offset": 56,
+          "size": 4,
+          "kind": "IntProperty"
+        },
+        "ConfiguredInternetSpeed": {
+          "offset": 60,
+          "size": 4,
+          "kind": "IntProperty"
+        },
+        "ConfiguredLanSpeed": {
+          "offset": 64,
+          "size": 4,
+          "kind": "IntProperty"
+        }
+      }
+    },
+    "PlayerController": {
+      "size": 1848,
+      "fields": {
+        "Player": {
+          "offset": 840,
+          "size": 8,
+          "kind": "ObjectProperty"
+        },
+        "AcknowledgedPawn": {
+          "offset": 848,
+          "size": 8,
+          "kind": "ObjectProperty"
+        },
+        "MyHUD": {
+          "offset": 856,
+          "size": 8,
+          "kind": "ObjectProperty"
+        },
+        "PlayerCameraManager": {
+          "offset": 864,
+          "size": 8,
+          "kind": "ObjectProperty"
+        },
+        "PlayerCameraManagerClass": {
+          "offset": 872,
+          "size": 8,
+          "kind": "ClassProperty"
+        },
+        "bAutoManageActiveCameraTarget": {
+          "offset": 880,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 255
+        },
+        "TargetViewRotation": {
+          "offset": 888,
+          "size": 24,
+          "kind": "StructProperty"
+        },
+        "SmoothTargetViewRotationSpeed": {
+          "offset": 936,
+          "size": 4,
+          "kind": "FloatProperty"
+        },
+        "HiddenActors": {
+          "offset": 944,
+          "size": 16,
+          "kind": "ArrayProperty"
+        },
+        "HiddenPrimitiveComponents": {
+          "offset": 960,
+          "size": 16,
+          "kind": "ArrayProperty"
+        },
+        "LastSpectatorStateSynchTime": {
+          "offset": 980,
+          "size": 4,
+          "kind": "FloatProperty"
+        },
+        "LastSpectatorSyncLocation": {
+          "offset": 984,
+          "size": 24,
+          "kind": "StructProperty"
+        },
+        "LastSpectatorSyncRotation": {
+          "offset": 1008,
+          "size": 24,
+          "kind": "StructProperty"
+        },
+        "ClientCap": {
+          "offset": 1032,
+          "size": 4,
+          "kind": "IntProperty"
+        },
+        "CheatManager": {
+          "offset": 1040,
+          "size": 8,
+          "kind": "ObjectProperty"
+        },
+        "CheatClass": {
+          "offset": 1048,
+          "size": 8,
+          "kind": "ClassProperty"
+        },
+        "PlayerInput": {
+          "offset": 1056,
+          "size": 8,
+          "kind": "ObjectProperty"
+        },
+        "ActiveForceFeedbackEffects": {
+          "offset": 1064,
+          "size": 16,
+          "kind": "ArrayProperty"
+        },
+        "bPlayerIsWaiting": {
+          "offset": 1208,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 16
+        },
+        "NetPlayerIndex": {
+          "offset": 1212,
+          "size": 1,
+          "kind": "ByteProperty"
+        },
+        "PendingSwapConnection": {
+          "offset": 1304,
+          "size": 8,
+          "kind": "ObjectProperty"
+        },
+        "NetConnection": {
+          "offset": 1312,
+          "size": 8,
+          "kind": "ObjectProperty"
+        },
+        "InputYawScale": {
+          "offset": 1344,
+          "size": 4,
+          "kind": "FloatProperty"
+        },
+        "InputPitchScale": {
+          "offset": 1348,
+          "size": 4,
+          "kind": "FloatProperty"
+        },
+        "InputRollScale": {
+          "offset": 1352,
+          "size": 4,
+          "kind": "FloatProperty"
+        },
+        "bShowMouseCursor": {
+          "offset": 1356,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 1
+        },
+        "bEnableClickEvents": {
+          "offset": 1356,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 2
+        },
+        "bEnableTouchEvents": {
+          "offset": 1356,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 4
+        },
+        "bEnableMouseOverEvents": {
+          "offset": 1356,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 8
+        },
+        "bEnableTouchOverEvents": {
+          "offset": 1356,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 16
+        },
+        "bForceFeedbackEnabled": {
+          "offset": 1356,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 32
+        },
+        "bEnableMotionControls": {
+          "offset": 1356,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 64
+        },
+        "bEnableStreamingSource": {
+          "offset": 1356,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 128
+        },
+        "bStreamingSourceShouldActivate": {
+          "offset": 1357,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 1
+        },
+        "bStreamingSourceShouldBlockOnSlowStreaming": {
+          "offset": 1357,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 2
+        },
+        "StreamingSourcePriority": {
+          "offset": 1360,
+          "size": 1,
+          "kind": "EnumProperty"
+        },
+        "StreamingSourceDebugColor": {
+          "offset": 1364,
+          "size": 4,
+          "kind": "StructProperty"
+        },
+        "StreamingSourceShapes": {
+          "offset": 1368,
+          "size": 16,
+          "kind": "ArrayProperty"
+        },
+        "ForceFeedbackScale": {
+          "offset": 1384,
+          "size": 4,
+          "kind": "FloatProperty"
+        },
+        "ClickEventKeys": {
+          "offset": 1392,
+          "size": 16,
+          "kind": "ArrayProperty"
+        },
+        "DefaultMouseCursor": {
+          "offset": 1408,
+          "size": 1,
+          "kind": "ByteProperty"
+        },
+        "CurrentMouseCursor": {
+          "offset": 1409,
+          "size": 1,
+          "kind": "ByteProperty"
+        },
+        "DefaultClickTraceChannel": {
+          "offset": 1410,
+          "size": 1,
+          "kind": "ByteProperty"
+        },
+        "CurrentClickTraceChannel": {
+          "offset": 1411,
+          "size": 1,
+          "kind": "ByteProperty"
+        },
+        "HitResultTraceDistance": {
+          "offset": 1412,
+          "size": 4,
+          "kind": "FloatProperty"
+        },
+        "SeamlessTravelCount": {
+          "offset": 1416,
+          "size": 2,
+          "kind": "UInt16Property"
+        },
+        "LastCompletedSeamlessTravelCount": {
+          "offset": 1418,
+          "size": 2,
+          "kind": "UInt16Property"
+        },
+        "InactiveStateInputComponent": {
+          "offset": 1552,
+          "size": 8,
+          "kind": "ObjectProperty"
+        },
+        "bShouldPerformFullTickWhenPaused": {
+          "offset": 1560,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 4
+        },
+        "CurrentTouchInterface": {
+          "offset": 1584,
+          "size": 8,
+          "kind": "ObjectProperty"
+        },
+        "OverridePlayerInputClass": {
+          "offset": 1592,
+          "size": 8,
+          "kind": "ClassProperty"
+        },
+        "SpectatorPawn": {
+          "offset": 1720,
+          "size": 8,
+          "kind": "ObjectProperty"
+        },
+        "bIsLocalPlayerController": {
+          "offset": 1732,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 255
+        },
+        "SpawnLocation": {
+          "offset": 1736,
+          "size": 24,
+          "kind": "StructProperty"
+        },
+        "CachedConnectionPlayerId": {
+          "offset": 1792,
+          "size": 48,
+          "kind": "StructProperty"
+        },
+        "ClientHandshakeId": {
+          "offset": 1840,
+          "size": 4,
+          "kind": "UInt32Property"
+        }
+      }
+    },
+    "Character": {
+      "size": 1616,
+      "fields": {
+        "Mesh": {
+          "offset": 808,
+          "size": 8,
+          "kind": "ObjectProperty"
+        },
+        "CharacterMovement": {
+          "offset": 816,
+          "size": 8,
+          "kind": "ObjectProperty"
+        },
+        "CapsuleComponent": {
+          "offset": 824,
+          "size": 8,
+          "kind": "ObjectProperty"
+        },
+        "BasedMovement": {
+          "offset": 832,
+          "size": 72,
+          "kind": "StructProperty"
+        },
+        "ReplicatedBasedMovement": {
+          "offset": 904,
+          "size": 72,
+          "kind": "StructProperty"
+        },
+        "ReplicatedServerLastTransformUpdateTimeStamp": {
+          "offset": 976,
+          "size": 4,
+          "kind": "FloatProperty"
+        },
+        "ReplayLastTransformUpdateTimeStamp": {
+          "offset": 980,
+          "size": 4,
+          "kind": "FloatProperty"
+        },
+        "BaseRotationOffset": {
+          "offset": 992,
+          "size": 32,
+          "kind": "StructProperty"
+        },
+        "BaseTranslationOffset": {
+          "offset": 1024,
+          "size": 24,
+          "kind": "StructProperty"
+        },
+        "ReplicatedGravityDirection": {
+          "offset": 1048,
+          "size": 24,
+          "kind": "StructProperty"
+        },
+        "AnimRootMotionTranslationScale": {
+          "offset": 1096,
+          "size": 4,
+          "kind": "FloatProperty"
+        },
+        "CrouchedEyeHeight": {
+          "offset": 1100,
+          "size": 4,
+          "kind": "FloatProperty"
+        },
+        "bInBaseReplication": {
+          "offset": 1104,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 1
+        },
+        "bIsCrouched": {
+          "offset": 1104,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 2
+        },
+        "bProxyIsJumpForceApplied": {
+          "offset": 1104,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 4
+        },
+        "bPressedJump": {
+          "offset": 1104,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 8
+        },
+        "bClientUpdating": {
+          "offset": 1104,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 16
+        },
+        "bClientWasFalling": {
+          "offset": 1104,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 32
+        },
+        "bClientResimulateRootMotion": {
+          "offset": 1104,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 64
+        },
+        "bClientResimulateRootMotionSources": {
+          "offset": 1104,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 128
+        },
+        "bSimGravityDisabled": {
+          "offset": 1105,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 1
+        },
+        "bClientCheckEncroachmentOnNetUpdate": {
+          "offset": 1105,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 2
+        },
+        "bServerMoveIgnoreRootMotion": {
+          "offset": 1105,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 4
+        },
+        "bWasJumping": {
+          "offset": 1105,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 8
+        },
+        "ReplicatedMovementMode": {
+          "offset": 1106,
+          "size": 1,
+          "kind": "ByteProperty"
+        },
+        "JumpKeyHoldTime": {
+          "offset": 1108,
+          "size": 4,
+          "kind": "FloatProperty"
+        },
+        "JumpForceTimeRemaining": {
+          "offset": 1112,
+          "size": 4,
+          "kind": "FloatProperty"
+        },
+        "ProxyJumpForceStartedTime": {
+          "offset": 1116,
+          "size": 4,
+          "kind": "FloatProperty"
+        },
+        "JumpMaxHoldTime": {
+          "offset": 1120,
+          "size": 4,
+          "kind": "FloatProperty"
+        },
+        "JumpMaxCount": {
+          "offset": 1124,
+          "size": 4,
+          "kind": "IntProperty"
+        },
+        "JumpCurrentCount": {
+          "offset": 1128,
+          "size": 4,
+          "kind": "IntProperty"
+        },
+        "JumpCurrentCountPreJump": {
+          "offset": 1132,
+          "size": 4,
+          "kind": "IntProperty"
+        },
+        "OnReachedJumpApex": {
+          "offset": 1144,
+          "size": 16,
+          "kind": "MulticastInlineDelegateProperty"
+        },
+        "LandedDelegate": {
+          "offset": 1160,
+          "size": 16,
+          "kind": "MulticastInlineDelegateProperty"
+        },
+        "MovementModeChangedDelegate": {
+          "offset": 1176,
+          "size": 16,
+          "kind": "MulticastInlineDelegateProperty"
+        },
+        "OnCharacterMovementUpdated": {
+          "offset": 1192,
+          "size": 16,
+          "kind": "MulticastInlineDelegateProperty"
+        },
+        "SavedRootMotion": {
+          "offset": 1208,
+          "size": 72,
+          "kind": "StructProperty"
+        },
+        "ClientRootMotionParams": {
+          "offset": 1280,
+          "size": 112,
+          "kind": "StructProperty"
+        },
+        "RootMotionRepMoves": {
+          "offset": 1392,
+          "size": 16,
+          "kind": "ArrayProperty"
+        },
+        "RepRootMotion": {
+          "offset": 1408,
+          "size": 200,
+          "kind": "StructProperty"
+        }
+      }
+    },
+    "MinimalViewInfo": {
+      "size": 2240,
+      "fields": {
+        "Location": {
+          "offset": 0,
+          "size": 24,
+          "kind": "StructProperty"
+        },
+        "Rotation": {
+          "offset": 24,
+          "size": 24,
+          "kind": "StructProperty"
+        },
+        "FOV": {
+          "offset": 48,
+          "size": 4,
+          "kind": "FloatProperty"
+        },
+        "DesiredFOV": {
+          "offset": 52,
+          "size": 4,
+          "kind": "FloatProperty"
+        },
+        "FirstPersonFOV": {
+          "offset": 56,
+          "size": 4,
+          "kind": "FloatProperty"
+        },
+        "FirstPersonScale": {
+          "offset": 60,
+          "size": 4,
+          "kind": "FloatProperty"
+        },
+        "OrthoWidth": {
+          "offset": 64,
+          "size": 4,
+          "kind": "FloatProperty"
+        },
+        "bAutoCalculateOrthoPlanes": {
+          "offset": 68,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 255
+        },
+        "AutoPlaneShift": {
+          "offset": 72,
+          "size": 4,
+          "kind": "FloatProperty"
+        },
+        "bUpdateOrthoPlanes": {
+          "offset": 76,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 255
+        },
+        "bUseCameraHeightAsViewTarget": {
+          "offset": 77,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 255
+        },
+        "OrthoNearClipPlane": {
+          "offset": 80,
+          "size": 4,
+          "kind": "FloatProperty"
+        },
+        "OrthoFarClipPlane": {
+          "offset": 84,
+          "size": 4,
+          "kind": "FloatProperty"
+        },
+        "PerspectiveNearClipPlane": {
+          "offset": 88,
+          "size": 4,
+          "kind": "FloatProperty"
+        },
+        "AspectRatio": {
+          "offset": 92,
+          "size": 4,
+          "kind": "FloatProperty"
+        },
+        "bConstrainAspectRatio": {
+          "offset": 104,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 1
+        },
+        "bUseFirstPersonParameters": {
+          "offset": 104,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 2
+        },
+        "bUseFieldOfViewForLOD": {
+          "offset": 104,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 4
+        },
+        "ProjectionMode": {
+          "offset": 108,
+          "size": 1,
+          "kind": "ByteProperty"
+        },
+        "PostProcessBlendWeight": {
+          "offset": 112,
+          "size": 4,
+          "kind": "FloatProperty"
+        },
+        "PostProcessSettings": {
+          "offset": 128,
+          "size": 1888,
+          "kind": "StructProperty"
+        },
+        "OffCenterProjectionOffset": {
+          "offset": 2016,
+          "size": 16,
+          "kind": "StructProperty"
+        },
+        "OverscanResolutionFraction": {
+          "offset": 2144,
+          "size": 4,
+          "kind": "FloatProperty"
+        },
+        "CropFraction": {
+          "offset": 2148,
+          "size": 4,
+          "kind": "FloatProperty"
+        },
+        "AsymmetricCropFraction": {
+          "offset": 2160,
+          "size": 16,
+          "kind": "StructProperty"
+        },
+        "AspectRatioAxisConstraint": {
+          "offset": 96,
+          "size": 1,
+          "kind": "NativeOptionalByteValue",
+          "evidence": "GetProjectionData -> CalculateProjectionMatrixGivenViewRectangle 0x3a9cb6f..3a9cb75"
+        },
+        "bOverrideAspectRatioAxisConstraint": {
+          "offset": 100,
+          "size": 1,
+          "kind": "NativeOptionalByteSet",
+          "evidence": "same native branch"
+        }
+      }
+    },
+    "BP_PlayerState_C": {
+      "size": 1040,
+      "fields": {
+        "UberGraphFrame": {
+          "offset": 864,
+          "size": 8,
+          "kind": "StructProperty"
+        },
+        "DefaultSceneRoot": {
+          "offset": 872,
+          "size": 8,
+          "kind": "ObjectProperty"
+        },
+        "DroneCount": {
+          "offset": 880,
+          "size": 4,
+          "kind": "IntProperty"
+        },
+        "Kills": {
+          "offset": 884,
+          "size": 4,
+          "kind": "IntProperty"
+        },
+        "StateChanged": {
+          "offset": 888,
+          "size": 16,
+          "kind": "MulticastInlineDelegateProperty"
+        },
+        "Death": {
+          "offset": 904,
+          "size": 4,
+          "kind": "IntProperty"
+        },
+        "Assists": {
+          "offset": 908,
+          "size": 4,
+          "kind": "IntProperty"
+        },
+        "Scores": {
+          "offset": 912,
+          "size": 4,
+          "kind": "IntProperty"
+        },
+        "TeamID": {
+          "offset": 916,
+          "size": 4,
+          "kind": "IntProperty"
+        },
+        "RoundKills": {
+          "offset": 920,
+          "size": 4,
+          "kind": "IntProperty"
+        },
+        "TeamChanged": {
+          "offset": 928,
+          "size": 16,
+          "kind": "MulticastInlineDelegateProperty"
+        },
+        "CharacterStateChanged": {
+          "offset": 944,
+          "size": 16,
+          "kind": "MulticastInlineDelegateProperty"
+        },
+        "bIsCharacterAlive": {
+          "offset": 960,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 255
+        },
+        "bIsSpeaking": {
+          "offset": 961,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 255
+        },
+        "OnSpeakingStateChanged": {
+          "offset": 968,
+          "size": 16,
+          "kind": "MulticastInlineDelegateProperty"
+        },
+        "bIsAreaSpeaking": {
+          "offset": 984,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 255
+        },
+        "bIsTeamSpeaking": {
+          "offset": 985,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 255
+        },
+        "bLocalVoiceChatMuted": {
+          "offset": 986,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 255
+        },
+        "UserId": {
+          "offset": 992,
+          "size": 16,
+          "kind": "StrProperty"
+        },
+        "GameInstance": {
+          "offset": 1008,
+          "size": 8,
+          "kind": "ObjectProperty"
+        },
+        "ControlPointCapture": {
+          "offset": 1016,
+          "size": 4,
+          "kind": "IntProperty"
+        },
+        "bTeamChangeLocked": {
+          "offset": 1020,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 255
+        },
+        "AdminLevel": {
+          "offset": 1021,
+          "size": 1,
+          "kind": "EnumProperty"
+        },
+        "bTextChatMuted": {
+          "offset": 1022,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 255
+        },
+        "bVoiceChatMuted": {
+          "offset": 1023,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 255
+        },
+        "OnAdminLevelChanged": {
+          "offset": 1024,
+          "size": 16,
+          "kind": "MulticastInlineDelegateProperty"
+        }
+      }
+    },
+    "GameInstance": {
+      "size": 448,
+      "fields": {
+        "LocalPlayers": {
+          "offset": 56,
+          "size": 16,
+          "kind": "ArrayProperty"
+        },
+        "OnlineSession": {
+          "offset": 72,
+          "size": 8,
+          "kind": "ObjectProperty"
+        },
+        "ReferencedObjects": {
+          "offset": 80,
+          "size": 16,
+          "kind": "ArrayProperty"
+        },
+        "OnPawnControllerChangedDelegates": {
+          "offset": 120,
+          "size": 16,
+          "kind": "MulticastInlineDelegateProperty"
+        },
+        "OnInputDeviceConnectionChange": {
+          "offset": 160,
+          "size": 16,
+          "kind": "MulticastInlineDelegateProperty"
+        },
+        "OnUserInputDevicePairingChange": {
+          "offset": 176,
+          "size": 16,
+          "kind": "MulticastInlineDelegateProperty"
+        }
+      }
+    },
+    "Actor": {
+      "size": 680,
+      "fields": {
+        "PrimaryActorTick": {
+          "offset": 40,
+          "size": 48,
+          "kind": "StructProperty"
+        },
+        "bNetTemporary": {
+          "offset": 88,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 1
+        },
+        "bOnlyRelevantToOwner": {
+          "offset": 88,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 4
+        },
+        "bAlwaysRelevant": {
+          "offset": 88,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 8
+        },
+        "bReplicateMovement": {
+          "offset": 88,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 16
+        },
+        "bCallPreReplication": {
+          "offset": 88,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 32
+        },
+        "bCallPreReplicationForReplay": {
+          "offset": 88,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 64
+        },
+        "bHidden": {
+          "offset": 88,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 128
+        },
+        "bTearOff": {
+          "offset": 89,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 1
+        },
+        "bForceNetAddressable": {
+          "offset": 89,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 2
+        },
+        "bExchangedRoles": {
+          "offset": 89,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 4
+        },
+        "bNetLoadOnClient": {
+          "offset": 89,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 8
+        },
+        "bNetUseOwnerRelevancy": {
+          "offset": 89,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 16
+        },
+        "bRelevantForNetworkReplays": {
+          "offset": 89,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 32
+        },
+        "bRelevantForLevelBounds": {
+          "offset": 89,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 64
+        },
+        "bReplayRewindable": {
+          "offset": 89,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 128
+        },
+        "bAllowTickBeforeBeginPlay": {
+          "offset": 90,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 1
+        },
+        "bAutoDestroyWhenFinished": {
+          "offset": 90,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 2
+        },
+        "bCanBeDamaged": {
+          "offset": 90,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 4
+        },
+        "bBlockInput": {
+          "offset": 90,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 8
+        },
+        "bCollideWhenPlacing": {
+          "offset": 90,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 16
+        },
+        "bFindCameraComponentWhenViewTarget": {
+          "offset": 90,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 32
+        },
+        "bGenerateOverlapEventsDuringLevelStreaming": {
+          "offset": 90,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 64
+        },
+        "bIgnoresOriginShifting": {
+          "offset": 90,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 128
+        },
+        "bEnableAutoLODGeneration": {
+          "offset": 91,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 1
+        },
+        "bIsEditorOnlyActor": {
+          "offset": 91,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 2
+        },
+        "bReplicates": {
+          "offset": 91,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 8
+        },
+        "bCanBeInCluster": {
+          "offset": 91,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 16
+        },
+        "bAllowReceiveTickEventOnDedicatedServer": {
+          "offset": 91,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 32
+        },
+        "bReplicateUsingRegisteredSubObjectList": {
+          "offset": 91,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 128
+        },
+        "bActorEnableCollision": {
+          "offset": 93,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 1
+        },
+        "bActorIsBeingDestroyed": {
+          "offset": 93,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 2
+        },
+        "bAsyncPhysicsTickEnabled": {
+          "offset": 93,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 64
+        },
+        "UpdateOverlapsMethodDuringLevelStreaming": {
+          "offset": 94,
+          "size": 1,
+          "kind": "EnumProperty"
+        },
+        "DefaultUpdateOverlapsMethodDuringLevelStreaming": {
+          "offset": 95,
+          "size": 1,
+          "kind": "EnumProperty"
+        },
+        "RemoteRole": {
+          "offset": 96,
+          "size": 1,
+          "kind": "ByteProperty"
+        },
+        "InitialLifeSpan": {
+          "offset": 100,
+          "size": 4,
+          "kind": "FloatProperty"
+        },
+        "CustomTimeDilation": {
+          "offset": 104,
+          "size": 4,
+          "kind": "FloatProperty"
+        },
+        "RayTracingGroupId": {
+          "offset": 108,
+          "size": 4,
+          "kind": "IntProperty"
+        },
+        "AttachmentReplication": {
+          "offset": 112,
+          "size": 96,
+          "kind": "StructProperty"
+        },
+        "ReplicatedMovement": {
+          "offset": 208,
+          "size": 136,
+          "kind": "StructProperty"
+        },
+        "Owner": {
+          "offset": 344,
+          "size": 8,
+          "kind": "ObjectProperty"
+        },
+        "NetDriverName": {
+          "offset": 352,
+          "size": 8,
+          "kind": "NameProperty"
+        },
+        "Role": {
+          "offset": 360,
+          "size": 1,
+          "kind": "ByteProperty"
+        },
+        "NetDormancy": {
+          "offset": 361,
+          "size": 1,
+          "kind": "ByteProperty"
+        },
+        "SpawnCollisionHandlingMethod": {
+          "offset": 362,
+          "size": 1,
+          "kind": "EnumProperty"
+        },
+        "AutoReceiveInput": {
+          "offset": 363,
+          "size": 1,
+          "kind": "ByteProperty"
+        },
+        "InputPriority": {
+          "offset": 364,
+          "size": 4,
+          "kind": "IntProperty"
+        },
+        "InputComponent": {
+          "offset": 376,
+          "size": 8,
+          "kind": "ObjectProperty"
+        },
+        "NetTag": {
+          "offset": 384,
+          "size": 4,
+          "kind": "IntProperty"
+        },
+        "NetCullDistanceSquared": {
+          "offset": 388,
+          "size": 4,
+          "kind": "FloatProperty"
+        },
+        "NetUpdateFrequency": {
+          "offset": 392,
+          "size": 4,
+          "kind": "FloatProperty"
+        },
+        "MinNetUpdateFrequency": {
+          "offset": 396,
+          "size": 4,
+          "kind": "FloatProperty"
+        },
+        "NetPriority": {
+          "offset": 400,
+          "size": 4,
+          "kind": "FloatProperty"
+        },
+        "PhysicsReplicationMode": {
+          "offset": 404,
+          "size": 1,
+          "kind": "EnumProperty"
+        },
+        "Instigator": {
+          "offset": 416,
+          "size": 8,
+          "kind": "ObjectProperty"
+        },
+        "Children": {
+          "offset": 424,
+          "size": 16,
+          "kind": "ArrayProperty"
+        },
+        "RootComponent": {
+          "offset": 440,
+          "size": 8,
+          "kind": "ObjectProperty"
+        },
+        "Layers": {
+          "offset": 456,
+          "size": 16,
+          "kind": "ArrayProperty"
+        },
+        "ParentComponent": {
+          "offset": 472,
+          "size": 8,
+          "kind": "WeakObjectProperty"
+        },
+        "Tags": {
+          "offset": 480,
+          "size": 16,
+          "kind": "ArrayProperty"
+        },
+        "OnTakeAnyDamage": {
+          "offset": 496,
+          "size": 1,
+          "kind": "MulticastSparseDelegateProperty"
+        },
+        "OnTakePointDamage": {
+          "offset": 497,
+          "size": 1,
+          "kind": "MulticastSparseDelegateProperty"
+        },
+        "OnTakeRadialDamage": {
+          "offset": 498,
+          "size": 1,
+          "kind": "MulticastSparseDelegateProperty"
+        },
+        "OnActorBeginOverlap": {
+          "offset": 499,
+          "size": 1,
+          "kind": "MulticastSparseDelegateProperty"
+        },
+        "OnActorEndOverlap": {
+          "offset": 500,
+          "size": 1,
+          "kind": "MulticastSparseDelegateProperty"
+        },
+        "OnBeginCursorOver": {
+          "offset": 501,
+          "size": 1,
+          "kind": "MulticastSparseDelegateProperty"
+        },
+        "OnEndCursorOver": {
+          "offset": 502,
+          "size": 1,
+          "kind": "MulticastSparseDelegateProperty"
+        },
+        "OnClicked": {
+          "offset": 503,
+          "size": 1,
+          "kind": "MulticastSparseDelegateProperty"
+        },
+        "OnReleased": {
+          "offset": 504,
+          "size": 1,
+          "kind": "MulticastSparseDelegateProperty"
+        },
+        "OnInputTouchBegin": {
+          "offset": 505,
+          "size": 1,
+          "kind": "MulticastSparseDelegateProperty"
+        },
+        "OnInputTouchEnd": {
+          "offset": 506,
+          "size": 1,
+          "kind": "MulticastSparseDelegateProperty"
+        },
+        "OnInputTouchEnter": {
+          "offset": 507,
+          "size": 1,
+          "kind": "MulticastSparseDelegateProperty"
+        },
+        "OnInputTouchLeave": {
+          "offset": 508,
+          "size": 1,
+          "kind": "MulticastSparseDelegateProperty"
+        },
+        "OnActorHit": {
+          "offset": 509,
+          "size": 1,
+          "kind": "MulticastSparseDelegateProperty"
+        },
+        "OnDestroyed": {
+          "offset": 510,
+          "size": 1,
+          "kind": "MulticastSparseDelegateProperty"
+        },
+        "OnEndPlay": {
+          "offset": 511,
+          "size": 1,
+          "kind": "MulticastSparseDelegateProperty"
+        },
+        "InstanceComponents": {
+          "offset": 640,
+          "size": 16,
+          "kind": "ArrayProperty"
+        },
+        "BlueprintCreatedComponents": {
+          "offset": 656,
+          "size": 16,
+          "kind": "ArrayProperty"
+        }
+      }
+    },
+    "Controller": {
+      "size": 832,
+      "fields": {
+        "PlayerState": {
+          "offset": 688,
+          "size": 8,
+          "kind": "ObjectProperty"
+        },
+        "OnInstigatedAnyDamage": {
+          "offset": 704,
+          "size": 16,
+          "kind": "MulticastInlineDelegateProperty"
+        },
+        "OnPossessedPawnChanged": {
+          "offset": 720,
+          "size": 16,
+          "kind": "MulticastInlineDelegateProperty"
+        },
+        "StateName": {
+          "offset": 736,
+          "size": 8,
+          "kind": "NameProperty"
+        },
+        "Pawn": {
+          "offset": 744,
+          "size": 8,
+          "kind": "ObjectProperty"
+        },
+        "Character": {
+          "offset": 760,
+          "size": 8,
+          "kind": "ObjectProperty"
+        },
+        "TransformComponent": {
+          "offset": 768,
+          "size": 8,
+          "kind": "ObjectProperty"
+        },
+        "ControlRotation": {
+          "offset": 800,
+          "size": 24,
+          "kind": "StructProperty"
+        },
+        "bAttachToPawn": {
+          "offset": 824,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 1
+        }
+      }
+    },
+    "CharacterMovementComponent": {
+      "size": 4048,
+      "fields": {
+        "CharacterOwner": {
+          "offset": 408,
+          "size": 8,
+          "kind": "ObjectProperty"
+        },
+        "GravityScale": {
+          "offset": 416,
+          "size": 4,
+          "kind": "FloatProperty"
+        },
+        "MaxStepHeight": {
+          "offset": 420,
+          "size": 4,
+          "kind": "FloatProperty"
+        },
+        "JumpZVelocity": {
+          "offset": 424,
+          "size": 4,
+          "kind": "FloatProperty"
+        },
+        "JumpOffJumpZFactor": {
+          "offset": 428,
+          "size": 4,
+          "kind": "FloatProperty"
+        },
+        "WalkableFloorAngle": {
+          "offset": 460,
+          "size": 4,
+          "kind": "FloatProperty"
+        },
+        "WalkableFloorZ": {
+          "offset": 464,
+          "size": 4,
+          "kind": "FloatProperty"
+        },
+        "GravityDirection": {
+          "offset": 472,
+          "size": 24,
+          "kind": "StructProperty"
+        },
+        "WorldToGravityTransform": {
+          "offset": 496,
+          "size": 32,
+          "kind": "StructProperty"
+        },
+        "GravityToWorldTransform": {
+          "offset": 528,
+          "size": 32,
+          "kind": "StructProperty"
+        },
+        "MovementMode": {
+          "offset": 561,
+          "size": 1,
+          "kind": "ByteProperty"
+        },
+        "CustomMovementMode": {
+          "offset": 562,
+          "size": 1,
+          "kind": "ByteProperty"
+        },
+        "NetworkSmoothingMode": {
+          "offset": 563,
+          "size": 1,
+          "kind": "EnumProperty"
+        },
+        "GroundFriction": {
+          "offset": 564,
+          "size": 4,
+          "kind": "FloatProperty"
+        },
+        "MaxWalkSpeed": {
+          "offset": 632,
+          "size": 4,
+          "kind": "FloatProperty"
+        },
+        "MaxWalkSpeedCrouched": {
+          "offset": 636,
+          "size": 4,
+          "kind": "FloatProperty"
+        },
+        "MaxSwimSpeed": {
+          "offset": 640,
+          "size": 4,
+          "kind": "FloatProperty"
+        },
+        "MaxFlySpeed": {
+          "offset": 644,
+          "size": 4,
+          "kind": "FloatProperty"
+        },
+        "MaxCustomMovementSpeed": {
+          "offset": 648,
+          "size": 4,
+          "kind": "FloatProperty"
+        },
+        "MaxAcceleration": {
+          "offset": 652,
+          "size": 4,
+          "kind": "FloatProperty"
+        },
+        "MinAnalogWalkSpeed": {
+          "offset": 656,
+          "size": 4,
+          "kind": "FloatProperty"
+        },
+        "BrakingFrictionFactor": {
+          "offset": 660,
+          "size": 4,
+          "kind": "FloatProperty"
+        },
+        "BrakingFriction": {
+          "offset": 664,
+          "size": 4,
+          "kind": "FloatProperty"
+        },
+        "BrakingSubStepTime": {
+          "offset": 668,
+          "size": 4,
+          "kind": "FloatProperty"
+        },
+        "BrakingDecelerationWalking": {
+          "offset": 672,
+          "size": 4,
+          "kind": "FloatProperty"
+        },
+        "BrakingDecelerationFalling": {
+          "offset": 676,
+          "size": 4,
+          "kind": "FloatProperty"
+        },
+        "BrakingDecelerationSwimming": {
+          "offset": 680,
+          "size": 4,
+          "kind": "FloatProperty"
+        },
+        "BrakingDecelerationFlying": {
+          "offset": 684,
+          "size": 4,
+          "kind": "FloatProperty"
+        },
+        "AirControl": {
+          "offset": 688,
+          "size": 4,
+          "kind": "FloatProperty"
+        },
+        "AirControlBoostMultiplier": {
+          "offset": 692,
+          "size": 4,
+          "kind": "FloatProperty"
+        },
+        "AirControlBoostVelocityThreshold": {
+          "offset": 696,
+          "size": 4,
+          "kind": "FloatProperty"
+        },
+        "FallingLateralFriction": {
+          "offset": 700,
+          "size": 4,
+          "kind": "FloatProperty"
+        },
+        "CrouchedHalfHeight": {
+          "offset": 704,
+          "size": 4,
+          "kind": "FloatProperty"
+        },
+        "Buoyancy": {
+          "offset": 708,
+          "size": 4,
+          "kind": "FloatProperty"
+        },
+        "PerchRadiusThreshold": {
+          "offset": 712,
+          "size": 4,
+          "kind": "FloatProperty"
+        },
+        "PerchAdditionalHeight": {
+          "offset": 716,
+          "size": 4,
+          "kind": "FloatProperty"
+        },
+        "RotationRate": {
+          "offset": 720,
+          "size": 24,
+          "kind": "StructProperty"
+        },
+        "bUseSeparateBrakingFriction": {
+          "offset": 744,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 1
+        },
+        "bDontFallBelowJumpZVelocityDuringJump": {
+          "offset": 744,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 2
+        },
+        "bApplyGravityWhileJumping": {
+          "offset": 744,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 4
+        },
+        "bUseControllerDesiredRotation": {
+          "offset": 744,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 8
+        },
+        "bOrientRotationToMovement": {
+          "offset": 744,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 16
+        },
+        "bSweepWhileNavWalking": {
+          "offset": 744,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 32
+        },
+        "bMovementInProgress": {
+          "offset": 744,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 128
+        },
+        "bEnableScopedMovementUpdates": {
+          "offset": 745,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 1
+        },
+        "bEnableServerDualMoveScopedMovementUpdates": {
+          "offset": 745,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 2
+        },
+        "bForceMaxAccel": {
+          "offset": 745,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 4
+        },
+        "bRunPhysicsWithNoController": {
+          "offset": 745,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 8
+        },
+        "bForceNextFloorCheck": {
+          "offset": 745,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 16
+        },
+        "bShrinkProxyCapsule": {
+          "offset": 745,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 32
+        },
+        "bCanWalkOffLedges": {
+          "offset": 745,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 64
+        },
+        "bCanWalkOffLedgesWhenCrouching": {
+          "offset": 745,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 128
+        },
+        "bNetworkSkipProxyPredictionOnNetUpdate": {
+          "offset": 746,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 4
+        },
+        "bNetworkAlwaysReplicateTransformUpdateTimestamp": {
+          "offset": 746,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 8
+        },
+        "bDeferUpdateMoveComponent": {
+          "offset": 746,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 16
+        },
+        "bEnablePhysicsInteraction": {
+          "offset": 746,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 32
+        },
+        "bTouchForceScaledToMass": {
+          "offset": 746,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 64
+        },
+        "bPushForceScaledToMass": {
+          "offset": 746,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 128
+        },
+        "bPushForceUsingZOffset": {
+          "offset": 747,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 1
+        },
+        "bScalePushForceToVelocity": {
+          "offset": 747,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 2
+        },
+        "DeferredUpdatedMoveComponent": {
+          "offset": 752,
+          "size": 8,
+          "kind": "ObjectProperty"
+        },
+        "MaxOutOfWaterStepHeight": {
+          "offset": 760,
+          "size": 4,
+          "kind": "FloatProperty"
+        },
+        "OutofWaterZ": {
+          "offset": 764,
+          "size": 4,
+          "kind": "FloatProperty"
+        },
+        "Mass": {
+          "offset": 768,
+          "size": 4,
+          "kind": "FloatProperty"
+        },
+        "StandingDownwardForceScale": {
+          "offset": 772,
+          "size": 4,
+          "kind": "FloatProperty"
+        },
+        "InitialPushForceFactor": {
+          "offset": 776,
+          "size": 4,
+          "kind": "FloatProperty"
+        },
+        "PushForceFactor": {
+          "offset": 780,
+          "size": 4,
+          "kind": "FloatProperty"
+        },
+        "PushForcePointZOffsetFactor": {
+          "offset": 784,
+          "size": 4,
+          "kind": "FloatProperty"
+        },
+        "TouchForceFactor": {
+          "offset": 788,
+          "size": 4,
+          "kind": "FloatProperty"
+        },
+        "MinTouchForce": {
+          "offset": 792,
+          "size": 4,
+          "kind": "FloatProperty"
+        },
+        "MaxTouchForce": {
+          "offset": 796,
+          "size": 4,
+          "kind": "FloatProperty"
+        },
+        "RepulsionForce": {
+          "offset": 800,
+          "size": 4,
+          "kind": "FloatProperty"
+        },
+        "Acceleration": {
+          "offset": 808,
+          "size": 24,
+          "kind": "StructProperty"
+        },
+        "LastUpdateRotation": {
+          "offset": 832,
+          "size": 32,
+          "kind": "StructProperty"
+        },
+        "LastUpdateLocation": {
+          "offset": 864,
+          "size": 24,
+          "kind": "StructProperty"
+        },
+        "LastUpdateVelocity": {
+          "offset": 888,
+          "size": 24,
+          "kind": "StructProperty"
+        },
+        "ServerLastTransformUpdateTimeStamp": {
+          "offset": 912,
+          "size": 4,
+          "kind": "FloatProperty"
+        },
+        "ServerLastClientGoodMoveAckTime": {
+          "offset": 916,
+          "size": 4,
+          "kind": "FloatProperty"
+        },
+        "ServerLastClientAdjustmentTime": {
+          "offset": 920,
+          "size": 4,
+          "kind": "FloatProperty"
+        },
+        "PendingImpulseToApply": {
+          "offset": 928,
+          "size": 24,
+          "kind": "StructProperty"
+        },
+        "PendingForceToApply": {
+          "offset": 952,
+          "size": 24,
+          "kind": "StructProperty"
+        },
+        "AnalogInputModifier": {
+          "offset": 976,
+          "size": 4,
+          "kind": "FloatProperty"
+        },
+        "MaxSimulationTimeStep": {
+          "offset": 992,
+          "size": 4,
+          "kind": "FloatProperty"
+        },
+        "MaxSimulationIterations": {
+          "offset": 996,
+          "size": 4,
+          "kind": "IntProperty"
+        },
+        "MaxJumpApexAttemptsPerSimulation": {
+          "offset": 1000,
+          "size": 4,
+          "kind": "IntProperty"
+        },
+        "MaxDepenetrationWithGeometry": {
+          "offset": 1004,
+          "size": 4,
+          "kind": "FloatProperty"
+        },
+        "MaxDepenetrationWithGeometryAsProxy": {
+          "offset": 1008,
+          "size": 4,
+          "kind": "FloatProperty"
+        },
+        "MaxDepenetrationWithPawn": {
+          "offset": 1012,
+          "size": 4,
+          "kind": "FloatProperty"
+        },
+        "MaxDepenetrationWithPawnAsProxy": {
+          "offset": 1016,
+          "size": 4,
+          "kind": "FloatProperty"
+        },
+        "NetworkSimulatedSmoothLocationTime": {
+          "offset": 1020,
+          "size": 4,
+          "kind": "FloatProperty"
+        },
+        "NetworkSimulatedSmoothRotationTime": {
+          "offset": 1024,
+          "size": 4,
+          "kind": "FloatProperty"
+        },
+        "ListenServerNetworkSimulatedSmoothLocationTime": {
+          "offset": 1028,
+          "size": 4,
+          "kind": "FloatProperty"
+        },
+        "ListenServerNetworkSimulatedSmoothRotationTime": {
+          "offset": 1032,
+          "size": 4,
+          "kind": "FloatProperty"
+        },
+        "NetProxyShrinkRadius": {
+          "offset": 1036,
+          "size": 4,
+          "kind": "FloatProperty"
+        },
+        "NetProxyShrinkHalfHeight": {
+          "offset": 1040,
+          "size": 4,
+          "kind": "FloatProperty"
+        },
+        "NetworkMaxSmoothUpdateDistance": {
+          "offset": 1044,
+          "size": 4,
+          "kind": "FloatProperty"
+        },
+        "NetworkNoSmoothUpdateDistance": {
+          "offset": 1048,
+          "size": 4,
+          "kind": "FloatProperty"
+        },
+        "NetworkMinTimeBetweenClientAckGoodMoves": {
+          "offset": 1052,
+          "size": 4,
+          "kind": "FloatProperty"
+        },
+        "NetworkMinTimeBetweenClientAdjustments": {
+          "offset": 1056,
+          "size": 4,
+          "kind": "FloatProperty"
+        },
+        "NetworkMinTimeBetweenClientAdjustmentsLargeCorrection": {
+          "offset": 1060,
+          "size": 4,
+          "kind": "FloatProperty"
+        },
+        "NetworkLargeClientCorrectionDistance": {
+          "offset": 1064,
+          "size": 4,
+          "kind": "FloatProperty"
+        },
+        "LedgeCheckThreshold": {
+          "offset": 1068,
+          "size": 4,
+          "kind": "FloatProperty"
+        },
+        "JumpOutOfWaterPitch": {
+          "offset": 1072,
+          "size": 4,
+          "kind": "FloatProperty"
+        },
+        "CurrentFloor": {
+          "offset": 1080,
+          "size": 272,
+          "kind": "StructProperty"
+        },
+        "DefaultLandMovementMode": {
+          "offset": 1352,
+          "size": 1,
+          "kind": "ByteProperty"
+        },
+        "DefaultWaterMovementMode": {
+          "offset": 1353,
+          "size": 1,
+          "kind": "ByteProperty"
+        },
+        "GroundMovementMode": {
+          "offset": 1354,
+          "size": 1,
+          "kind": "ByteProperty"
+        },
+        "bMaintainHorizontalGroundVelocity": {
+          "offset": 1364,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 1
+        },
+        "bImpartBaseVelocityX": {
+          "offset": 1364,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 2
+        },
+        "bImpartBaseVelocityY": {
+          "offset": 1364,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 4
+        },
+        "bImpartBaseVelocityZ": {
+          "offset": 1364,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 8
+        },
+        "bImpartBaseAngularVelocity": {
+          "offset": 1364,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 16
+        },
+        "bJustTeleported": {
+          "offset": 1364,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 32
+        },
+        "bNetworkUpdateReceived": {
+          "offset": 1364,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 64
+        },
+        "bNetworkMovementModeChanged": {
+          "offset": 1364,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 128
+        },
+        "bNetworkGravityDirectionChanged": {
+          "offset": 1365,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 1
+        },
+        "bIgnoreClientMovementErrorChecksAndCorrection": {
+          "offset": 1365,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 2
+        },
+        "bServerAcceptClientAuthoritativePosition": {
+          "offset": 1365,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 4
+        },
+        "bNotifyApex": {
+          "offset": 1365,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 8
+        },
+        "bCheatFlying": {
+          "offset": 1365,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 16
+        },
+        "bWantsToCrouch": {
+          "offset": 1365,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 32
+        },
+        "bCrouchMaintainsBaseLocation": {
+          "offset": 1365,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 64
+        },
+        "bIgnoreBaseRotation": {
+          "offset": 1365,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 128
+        },
+        "bFastAttachedMove": {
+          "offset": 1366,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 1
+        },
+        "bAlwaysCheckFloor": {
+          "offset": 1366,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 2
+        },
+        "bUseFlatBaseForFloorChecks": {
+          "offset": 1366,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 4
+        },
+        "bPerformingJumpOff": {
+          "offset": 1366,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 8
+        },
+        "bWantsToLeaveNavWalking": {
+          "offset": 1366,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 16
+        },
+        "bUseRVOAvoidance": {
+          "offset": 1366,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 32
+        },
+        "bRequestedMoveUseAcceleration": {
+          "offset": 1366,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 64
+        },
+        "bWasSimulatingRootMotion": {
+          "offset": 1367,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 1
+        },
+        "bAllowPhysicsRotationDuringAnimRootMotion": {
+          "offset": 1367,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 2
+        },
+        "FormerBaseVelocityDecayHalfLife": {
+          "offset": 1368,
+          "size": 4,
+          "kind": "FloatProperty"
+        },
+        "bHasRequestedVelocity": {
+          "offset": 1372,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 1
+        },
+        "bRequestedMoveWithMaxSpeed": {
+          "offset": 1372,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 2
+        },
+        "bWasAvoidanceUpdated": {
+          "offset": 1372,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 4
+        },
+        "bProjectNavMeshWalking": {
+          "offset": 1372,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 32
+        },
+        "bProjectNavMeshOnBothWorldChannels": {
+          "offset": 1372,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 64
+        },
+        "AvoidanceConsiderationRadius": {
+          "offset": 1404,
+          "size": 4,
+          "kind": "FloatProperty"
+        },
+        "RequestedVelocity": {
+          "offset": 1408,
+          "size": 24,
+          "kind": "StructProperty"
+        },
+        "LastUpdateRequestedVelocity": {
+          "offset": 1432,
+          "size": 24,
+          "kind": "StructProperty"
+        },
+        "AvoidanceUID": {
+          "offset": 1456,
+          "size": 4,
+          "kind": "IntProperty"
+        },
+        "AvoidanceGroup": {
+          "offset": 1460,
+          "size": 4,
+          "kind": "StructProperty"
+        },
+        "GroupsToAvoid": {
+          "offset": 1464,
+          "size": 4,
+          "kind": "StructProperty"
+        },
+        "GroupsToIgnore": {
+          "offset": 1468,
+          "size": 4,
+          "kind": "StructProperty"
+        },
+        "AvoidanceWeight": {
+          "offset": 1472,
+          "size": 4,
+          "kind": "FloatProperty"
+        },
+        "PendingLaunchVelocity": {
+          "offset": 1480,
+          "size": 24,
+          "kind": "StructProperty"
+        },
+        "NavMeshProjectionInterval": {
+          "offset": 1840,
+          "size": 4,
+          "kind": "FloatProperty"
+        },
+        "NavMeshProjectionTimer": {
+          "offset": 1844,
+          "size": 4,
+          "kind": "FloatProperty"
+        },
+        "NavMeshProjectionInterpSpeed": {
+          "offset": 1848,
+          "size": 4,
+          "kind": "FloatProperty"
+        },
+        "NavMeshProjectionHeightScaleUp": {
+          "offset": 1852,
+          "size": 4,
+          "kind": "FloatProperty"
+        },
+        "NavMeshProjectionHeightScaleDown": {
+          "offset": 1856,
+          "size": 4,
+          "kind": "FloatProperty"
+        },
+        "NavWalkingFloorDistTolerance": {
+          "offset": 1860,
+          "size": 4,
+          "kind": "FloatProperty"
+        },
+        "bBasedMovementIgnorePhysicsBase": {
+          "offset": 1864,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 255
+        },
+        "bBaseOnAttachmentRoot": {
+          "offset": 1865,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 255
+        },
+        "bStayBasedInAir": {
+          "offset": 1866,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 255
+        },
+        "StayBasedInAirHeight": {
+          "offset": 1868,
+          "size": 4,
+          "kind": "FloatProperty"
+        },
+        "PostPhysicsTickFunction": {
+          "offset": 1920,
+          "size": 48,
+          "kind": "StructProperty"
+        },
+        "MinTimeBetweenTimeStampResets": {
+          "offset": 1992,
+          "size": 4,
+          "kind": "FloatProperty"
+        },
+        "CurrentRootMotion": {
+          "offset": 3368,
+          "size": 72,
+          "kind": "StructProperty"
+        },
+        "ServerCorrectionRootMotion": {
+          "offset": 3440,
+          "size": 72,
+          "kind": "StructProperty"
+        },
+        "RootMotionParams": {
+          "offset": 3872,
+          "size": 112,
+          "kind": "StructProperty"
+        },
+        "AnimRootMotionVelocity": {
+          "offset": 3984,
+          "size": 24,
+          "kind": "StructProperty"
+        }
+      }
+    },
+    "MovementComponent": {
+      "size": 288,
+      "fields": {
+        "UpdatedComponent": {
+          "offset": 184,
+          "size": 8,
+          "kind": "ObjectProperty"
+        },
+        "UpdatedPrimitive": {
+          "offset": 192,
+          "size": 8,
+          "kind": "ObjectProperty"
+        },
+        "Velocity": {
+          "offset": 208,
+          "size": 24,
+          "kind": "StructProperty"
+        },
+        "PlaneConstraintNormal": {
+          "offset": 232,
+          "size": 24,
+          "kind": "StructProperty"
+        },
+        "PlaneConstraintOrigin": {
+          "offset": 256,
+          "size": 24,
+          "kind": "StructProperty"
+        },
+        "bUpdateOnlyIfRendered": {
+          "offset": 280,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 1
+        },
+        "bAutoUpdateTickRegistration": {
+          "offset": 280,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 2
+        },
+        "bTickBeforeOwner": {
+          "offset": 280,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 4
+        },
+        "bAutoRegisterUpdatedComponent": {
+          "offset": 280,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 8
+        },
+        "bConstrainToPlane": {
+          "offset": 280,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 16
+        },
+        "bSnapToPlaneAtStart": {
+          "offset": 280,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 32
+        },
+        "bAutoRegisterPhysicsVolumeUpdates": {
+          "offset": 280,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 64
+        },
+        "bComponentShouldUpdatePhysicsVolume": {
+          "offset": 280,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 128
+        },
+        "PlaneConstraintAxisSetting": {
+          "offset": 283,
+          "size": 1,
+          "kind": "EnumProperty"
+        }
+      }
+    },
+    "CapsuleComponent": {
+      "size": 1360,
+      "fields": {
+        "CapsuleHalfHeight": {
+          "offset": 1344,
+          "size": 4,
+          "kind": "FloatProperty"
+        },
+        "CapsuleRadius": {
+          "offset": 1348,
+          "size": 4,
+          "kind": "FloatProperty"
+        }
+      }
+    },
+    "FPVCharacter": {
+      "size": 1872,
+      "fields": {
+        "AbilitySet": {
+          "offset": 1624,
+          "size": 8,
+          "kind": "ObjectProperty"
+        },
+        "InputConfig": {
+          "offset": 1632,
+          "size": 8,
+          "kind": "ObjectProperty"
+        },
+        "InputMapping": {
+          "offset": 1640,
+          "size": 8,
+          "kind": "ObjectProperty"
+        },
+        "ReplicatedAcceleration": {
+          "offset": 1792,
+          "size": 3,
+          "kind": "StructProperty"
+        },
+        "InventoryManager": {
+          "offset": 1800,
+          "size": 8,
+          "kind": "ObjectProperty"
+        },
+        "EquipmentManager": {
+          "offset": 1808,
+          "size": 8,
+          "kind": "ObjectProperty"
+        },
+        "QuickBar": {
+          "kind": "ObjectProperty",
+          "offset": 1816,
+          "size": 8
+        },
+        "AbilitySystemComponent": {
+          "kind": "ObjectProperty",
+          "offset": 1824,
+          "size": 8
+        },
+        "HealthSet": {
+          "offset": 1832,
+          "size": 8,
+          "kind": "ObjectProperty"
+        },
+        "CombatSet": {
+          "offset": 1840,
+          "size": 8,
+          "kind": "ObjectProperty"
+        },
+        "HealthComponent": {
+          "offset": 1848,
+          "size": 8,
+          "kind": "ObjectProperty"
+        },
+        "bAbilitiesInitialized": {
+          "offset": 1864,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 255
+        }
+      }
+    },
+    "Pawn": {
+      "size": 808,
+      "fields": {
+        "bUseControllerRotationPitch": {
+          "offset": 688,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 1
+        },
+        "bUseControllerRotationYaw": {
+          "offset": 688,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 2
+        },
+        "bUseControllerRotationRoll": {
+          "offset": 688,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 4
+        },
+        "bCanAffectNavigationGeneration": {
+          "offset": 688,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 8
+        },
+        "bIsLocalViewTarget": {
+          "offset": 688,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 64
+        },
+        "BaseEyeHeight": {
+          "offset": 692,
+          "size": 4,
+          "kind": "FloatProperty"
+        },
+        "AutoPossessPlayer": {
+          "offset": 696,
+          "size": 1,
+          "kind": "ByteProperty"
+        },
+        "AutoPossessAI": {
+          "offset": 697,
+          "size": 1,
+          "kind": "EnumProperty"
+        },
+        "RemoteViewPitch16": {
+          "offset": 698,
+          "size": 2,
+          "kind": "UInt16Property"
+        },
+        "RemoteViewPitch": {
+          "offset": 700,
+          "size": 1,
+          "kind": "ByteProperty"
+        },
+        "AIControllerClass": {
+          "offset": 704,
+          "size": 8,
+          "kind": "ClassProperty"
+        },
+        "PlayerState": {
+          "offset": 712,
+          "size": 8,
+          "kind": "ObjectProperty"
+        },
+        "LastHitBy": {
+          "offset": 720,
+          "size": 8,
+          "kind": "ObjectProperty"
+        },
+        "Controller": {
+          "offset": 728,
+          "size": 8,
+          "kind": "ObjectProperty"
+        },
+        "PreviousController": {
+          "offset": 736,
+          "size": 8,
+          "kind": "ObjectProperty"
+        },
+        "ReceiveControllerChangedDelegate": {
+          "offset": 748,
+          "size": 1,
+          "kind": "MulticastSparseDelegateProperty"
+        },
+        "ReceiveRestartedDelegate": {
+          "offset": 749,
+          "size": 1,
+          "kind": "MulticastSparseDelegateProperty"
+        },
+        "ControlInputVector": {
+          "offset": 752,
+          "size": 24,
+          "kind": "StructProperty"
+        },
+        "LastControlInputVector": {
+          "offset": 776,
+          "size": 24,
+          "kind": "StructProperty"
+        },
+        "OverrideInputComponentClass": {
+          "offset": 800,
+          "size": 8,
+          "kind": "ClassProperty"
+        }
+      }
+    },
+    "FPVHealthComponent": {
+      "size": 272,
+      "fields": {
+        "OnHealthChanged": {
+          "offset": 184,
+          "size": 16,
+          "kind": "MulticastInlineDelegateProperty"
+        },
+        "OnMaxHealthChanged": {
+          "offset": 200,
+          "size": 16,
+          "kind": "MulticastInlineDelegateProperty"
+        },
+        "OnDeathStarted": {
+          "offset": 216,
+          "size": 16,
+          "kind": "MulticastInlineDelegateProperty"
+        },
+        "OnDeathFinished": {
+          "offset": 232,
+          "size": 16,
+          "kind": "MulticastInlineDelegateProperty"
+        },
+        "AbilitySystemComponent": {
+          "offset": 248,
+          "size": 8,
+          "kind": "ObjectProperty"
+        },
+        "HealthSet": {
+          "offset": 256,
+          "size": 8,
+          "kind": "ObjectProperty"
+        },
+        "DeathState": {
+          "offset": 264,
+          "size": 1,
+          "kind": "EnumProperty"
+        }
+      }
+    },
+    "SkinnedMeshComponent": {
+      "size": 2288,
+      "fields": {
+        "SkeletalMesh": {
+          "offset": 1400,
+          "size": 8,
+          "kind": "ObjectProperty"
+        },
+        "SkinnedAsset": {
+          "offset": 1408,
+          "size": 8,
+          "kind": "ObjectProperty"
+        },
+        "LeaderPoseComponent": {
+          "offset": 1416,
+          "size": 8,
+          "kind": "WeakObjectProperty"
+        },
+        "SkinCacheUsage": {
+          "offset": 1424,
+          "size": 16,
+          "kind": "ArrayProperty"
+        },
+        "bSetMeshDeformer": {
+          "offset": 1440,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 255
+        },
+        "MeshDeformer": {
+          "offset": 1448,
+          "size": 8,
+          "kind": "ObjectProperty"
+        },
+        "bAlwaysUseMeshDeformer": {
+          "offset": 1456,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 255
+        },
+        "MeshDeformerInstanceSettings": {
+          "offset": 1464,
+          "size": 8,
+          "kind": "ObjectProperty"
+        },
+        "MeshDeformerInstances": {
+          "offset": 1472,
+          "size": 32,
+          "kind": "StructProperty"
+        },
+        "PhysicsAssetOverride": {
+          "offset": 1888,
+          "size": 8,
+          "kind": "ObjectProperty"
+        },
+        "ForcedLodModel": {
+          "offset": 1896,
+          "size": 4,
+          "kind": "IntProperty"
+        },
+        "MinLodModel": {
+          "offset": 1904,
+          "size": 4,
+          "kind": "IntProperty"
+        },
+        "StreamingDistanceMultiplier": {
+          "offset": 1916,
+          "size": 4,
+          "kind": "FloatProperty"
+        },
+        "LODInfo": {
+          "offset": 1928,
+          "size": 16,
+          "kind": "ArrayProperty"
+        },
+        "VisibilityBasedAnimTickOption": {
+          "offset": 1980,
+          "size": 1,
+          "kind": "EnumProperty"
+        },
+        "bOverrideMinLOD": {
+          "offset": 1983,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 8
+        },
+        "bUseBoundsFromLeaderPoseComponent": {
+          "offset": 1983,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 16
+        },
+        "bIncludeComponentLocationIntoBounds": {
+          "offset": 1983,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 32
+        },
+        "bForceWireframe": {
+          "offset": 1983,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 64
+        },
+        "bDisableMorphTarget": {
+          "offset": 1983,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 128
+        },
+        "bHideSkin": {
+          "offset": 1984,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 1
+        },
+        "bPerBoneMotionBlur": {
+          "offset": 1984,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 2
+        },
+        "bComponentUseFixedSkelBounds": {
+          "offset": 1984,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 4
+        },
+        "bConsiderAllBodiesForBounds": {
+          "offset": 1984,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 8
+        },
+        "bSyncAttachParentLOD": {
+          "offset": 1984,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 16
+        },
+        "bCanHighlightSelectedSections": {
+          "offset": 1984,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 32
+        },
+        "bRecentlyRendered": {
+          "offset": 1984,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 64
+        },
+        "bCastCapsuleDirectShadow": {
+          "offset": 1984,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 128
+        },
+        "bCastCapsuleIndirectShadow": {
+          "offset": 1985,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 1
+        },
+        "bCPUSkinning": {
+          "offset": 1985,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 2
+        },
+        "bUseScreenRenderStateForUpdate": {
+          "offset": 1985,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 4
+        },
+        "bEnableUpdateRateOptimizations": {
+          "offset": 1985,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 8
+        },
+        "bDisplayDebugUpdateRateOptimizations": {
+          "offset": 1985,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 16
+        },
+        "bRenderStatic": {
+          "offset": 1985,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 32
+        },
+        "bIgnoreLeaderPoseComponentLOD": {
+          "offset": 1985,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 64
+        },
+        "bSortTriangles": {
+          "offset": 1985,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 128
+        },
+        "bCachedLocalBoundsUpToDate": {
+          "offset": 1986,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 4
+        },
+        "bCachedWorldSpaceBoundsUpToDate": {
+          "offset": 1986,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 8
+        },
+        "bForceMeshObjectUpdate": {
+          "offset": 1986,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 32
+        },
+        "bFollowerShouldTickPose": {
+          "offset": 1987,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 8
+        },
+        "CapsuleIndirectShadowMinVisibility": {
+          "offset": 1988,
+          "size": 4,
+          "kind": "FloatProperty"
+        },
+        "CachedWorldOrLocalSpaceBounds": {
+          "offset": 2072,
+          "size": 56,
+          "kind": "StructProperty"
+        },
+        "CachedWorldToLocalTransform": {
+          "offset": 2128,
+          "size": 128,
+          "kind": "StructProperty"
+        }
+      }
+    },
+    "CameraCacheEntry": {
+      "size": 2256,
+      "fields": {
+        "Timestamp": {
+          "offset": 0,
+          "size": 4,
+          "kind": "FloatProperty"
+        },
+        "POV": {
+          "offset": 16,
+          "size": 2240,
+          "kind": "StructProperty"
+        }
+      }
+    },
+    "SceneComponent": {
+      "size": 576,
+      "fields": {
+        "PhysicsVolume": {
+          "offset": 192,
+          "size": 8,
+          "kind": "WeakObjectProperty"
+        },
+        "AttachParent": {
+          "offset": 200,
+          "size": 8,
+          "kind": "ObjectProperty"
+        },
+        "AttachSocketName": {
+          "offset": 208,
+          "size": 8,
+          "kind": "NameProperty"
+        },
+        "AttachChildren": {
+          "offset": 224,
+          "size": 16,
+          "kind": "ArrayProperty"
+        },
+        "ClientAttachedChildren": {
+          "offset": 240,
+          "size": 16,
+          "kind": "ArrayProperty"
+        },
+        "RelativeLocation": {
+          "offset": 320,
+          "size": 24,
+          "kind": "StructProperty"
+        },
+        "RelativeRotation": {
+          "offset": 344,
+          "size": 24,
+          "kind": "StructProperty"
+        },
+        "RelativeScale3D": {
+          "offset": 368,
+          "size": 24,
+          "kind": "StructProperty"
+        },
+        "ComponentVelocity": {
+          "offset": 392,
+          "size": 24,
+          "kind": "StructProperty"
+        },
+        "bComponentToWorldUpdated": {
+          "offset": 416,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 1
+        },
+        "bAbsoluteLocation": {
+          "offset": 416,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 4
+        },
+        "bAbsoluteRotation": {
+          "offset": 416,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 8
+        },
+        "bAbsoluteScale": {
+          "offset": 416,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 16
+        },
+        "bVisible": {
+          "offset": 416,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 32
+        },
+        "bShouldBeAttached": {
+          "offset": 416,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 64
+        },
+        "bShouldSnapLocationWhenAttached": {
+          "offset": 416,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 128
+        },
+        "bShouldSnapRotationWhenAttached": {
+          "offset": 417,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 1
+        },
+        "bShouldSnapScaleWhenAttached": {
+          "offset": 417,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 2
+        },
+        "bShouldUpdatePhysicsVolume": {
+          "offset": 417,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 4
+        },
+        "bHiddenInGame": {
+          "offset": 417,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 8
+        },
+        "bBoundsChangeTriggersStreamingDataRebuild": {
+          "offset": 417,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 16
+        },
+        "bUseAttachParentBound": {
+          "offset": 417,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 32
+        },
+        "bComputeFastLocalBounds": {
+          "offset": 417,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 64
+        },
+        "bComputeBoundsOnceForGame": {
+          "offset": 417,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 128
+        },
+        "bComputedBoundsOnceForGame": {
+          "offset": 418,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 1
+        },
+        "bIsNotRenderAttachmentRoot": {
+          "offset": 418,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 2
+        },
+        "Mobility": {
+          "offset": 419,
+          "size": 1,
+          "kind": "ByteProperty"
+        },
+        "DetailMode": {
+          "offset": 420,
+          "size": 1,
+          "kind": "ByteProperty"
+        },
+        "PhysicsVolumeChangedDelegate": {
+          "offset": 421,
+          "size": 1,
+          "kind": "MulticastSparseDelegateProperty"
+        }
+      }
+    },
+    "SkeletalMeshComponent": {
+      "size": 4064,
+      "fields": {
+        "AnimClass": {
+          "offset": 2288,
+          "size": 8,
+          "kind": "ClassProperty"
+        },
+        "AnimScriptInstance": {
+          "offset": 2296,
+          "size": 8,
+          "kind": "ObjectProperty"
+        },
+        "OverridePostProcessAnimBP": {
+          "offset": 2304,
+          "size": 8,
+          "kind": "ClassProperty"
+        },
+        "PostProcessAnimInstance": {
+          "offset": 2312,
+          "size": 8,
+          "kind": "ObjectProperty"
+        },
+        "AnimationData": {
+          "offset": 2320,
+          "size": 24,
+          "kind": "StructProperty"
+        },
+        "RootBoneTranslation": {
+          "offset": 2360,
+          "size": 24,
+          "kind": "StructProperty"
+        },
+        "LineCheckBoundsScale": {
+          "offset": 2384,
+          "size": 24,
+          "kind": "StructProperty"
+        },
+        "LinkedInstances": {
+          "offset": 2440,
+          "size": 16,
+          "kind": "ArrayProperty"
+        },
+        "CachedBoneSpaceTransforms": {
+          "offset": 2472,
+          "size": 16,
+          "kind": "ArrayProperty"
+        },
+        "CachedComponentSpaceTransforms": {
+          "offset": 2488,
+          "size": 16,
+          "kind": "ArrayProperty"
+        },
+        "GlobalAnimRateScale": {
+          "offset": 2664,
+          "size": 4,
+          "kind": "FloatProperty"
+        },
+        "KinematicBonesUpdateType": {
+          "offset": 2668,
+          "size": 1,
+          "kind": "ByteProperty"
+        },
+        "PhysicsTransformUpdateMode": {
+          "offset": 2669,
+          "size": 1,
+          "kind": "ByteProperty"
+        },
+        "ClothTeleportMode": {
+          "offset": 2670,
+          "size": 1,
+          "kind": "EnumProperty"
+        },
+        "AnimationMode": {
+          "offset": 2671,
+          "size": 1,
+          "kind": "ByteProperty"
+        },
+        "bDisablePostProcessBlueprint": {
+          "offset": 2673,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 1
+        },
+        "bUpdateOverlapsOnAnimationFinalize": {
+          "offset": 2673,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 4
+        },
+        "bHasValidBodies": {
+          "offset": 2673,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 16
+        },
+        "bBlendPhysics": {
+          "offset": 2673,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 32
+        },
+        "bEnablePhysicsOnDedicatedServer": {
+          "offset": 2673,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 64
+        },
+        "bUpdateMeshWhenKinematic": {
+          "offset": 2673,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 128
+        },
+        "bUpdateJointsFromAnimation": {
+          "offset": 2674,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 1
+        },
+        "bAllowClothActors": {
+          "offset": 2674,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 2
+        },
+        "bDisableClothSimulation": {
+          "offset": 2674,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 4
+        },
+        "bDisableRigidBodyAnimNode": {
+          "offset": 2680,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 1
+        },
+        "bAllowAnimCurveEvaluation": {
+          "offset": 2680,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 2
+        },
+        "bCollideWithEnvironment": {
+          "offset": 2680,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 32
+        },
+        "bCollideWithAttachedChildren": {
+          "offset": 2680,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 64
+        },
+        "bForceCollisionUpdate": {
+          "offset": 2680,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 128
+        },
+        "ClothVelocityScale": {
+          "offset": 2684,
+          "size": 4,
+          "kind": "FloatProperty"
+        },
+        "bResetAfterTeleport": {
+          "offset": 2688,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 1
+        },
+        "bDeferKinematicBoneUpdate": {
+          "offset": 2688,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 4
+        },
+        "bNoSkeletonUpdate": {
+          "offset": 2688,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 8
+        },
+        "bPauseAnims": {
+          "offset": 2688,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 16
+        },
+        "bEnableAnimation": {
+          "offset": 2688,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 32
+        },
+        "bUseRefPoseOnInitAnim": {
+          "offset": 2688,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 64
+        },
+        "bEnablePerPolyCollision": {
+          "offset": 2688,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 128
+        },
+        "bForceRefpose": {
+          "offset": 2689,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 1
+        },
+        "bOnlyAllowAutonomousTickPose": {
+          "offset": 2689,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 2
+        },
+        "bIsAutonomousTickPose": {
+          "offset": 2689,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 4
+        },
+        "bOldForceRefPose": {
+          "offset": 2689,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 8
+        },
+        "bShowPrePhysBones": {
+          "offset": 2689,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 16
+        },
+        "bRequiredBonesUpToDate": {
+          "offset": 2689,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 32
+        },
+        "bAnimTreeInitialised": {
+          "offset": 2689,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 64
+        },
+        "bEnableLineCheckWithBounds": {
+          "offset": 2689,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 128
+        },
+        "bPropagateCurvesToFollowers": {
+          "offset": 2690,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 1
+        },
+        "bSkipKinematicUpdateWhenInterpolating": {
+          "offset": 2690,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 2
+        },
+        "bSkipBoundsUpdateWhenInterpolating": {
+          "offset": 2690,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 4
+        },
+        "bNeedsQueuedAnimEventsDispatched": {
+          "offset": 2690,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 32
+        },
+        "CachedAnimCurveUidVersion": {
+          "offset": 2692,
+          "size": 2,
+          "kind": "UInt16Property"
+        },
+        "ClothBlendWeight": {
+          "offset": 2696,
+          "size": 4,
+          "kind": "FloatProperty"
+        },
+        "bWaitForParallelClothTask": {
+          "offset": 2700,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 255
+        },
+        "bFilteredAnimCurvesIsAllowList": {
+          "offset": 2701,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 255
+        },
+        "CachedMeshCurveMetaDataVersion": {
+          "offset": 2702,
+          "size": 2,
+          "kind": "UInt16Property"
+        },
+        "FilteredAnimCurves": {
+          "offset": 2704,
+          "size": 16,
+          "kind": "ArrayProperty"
+        },
+        "BodySetup": {
+          "offset": 2720,
+          "size": 8,
+          "kind": "ObjectProperty"
+        },
+        "ClothMaxDistanceScale": {
+          "offset": 2732,
+          "size": 4,
+          "kind": "FloatProperty"
+        },
+        "ClothGeometryScale": {
+          "offset": 2736,
+          "size": 4,
+          "kind": "FloatProperty"
+        },
+        "PostProcessAnimBPLODThreshold": {
+          "offset": 2740,
+          "size": 4,
+          "kind": "IntProperty"
+        },
+        "OnConstraintBroken": {
+          "offset": 2744,
+          "size": 16,
+          "kind": "MulticastInlineDelegateProperty"
+        },
+        "OnPlasticDeformation": {
+          "offset": 2760,
+          "size": 16,
+          "kind": "MulticastInlineDelegateProperty"
+        },
+        "ClothingSimulationFactory": {
+          "offset": 2776,
+          "size": 8,
+          "kind": "ClassProperty"
+        },
+        "TeleportDistanceThreshold": {
+          "offset": 3024,
+          "size": 4,
+          "kind": "FloatProperty"
+        },
+        "TeleportRotationThreshold": {
+          "offset": 3028,
+          "size": 4,
+          "kind": "FloatProperty"
+        },
+        "ClothingInteractor": {
+          "offset": 3200,
+          "size": 8,
+          "kind": "ObjectProperty"
+        },
+        "MorphTargetCurves": {
+          "offset": 3312,
+          "size": 80,
+          "kind": "MapProperty"
+        },
+        "OnAnimInitialized": {
+          "offset": 3392,
+          "size": 16,
+          "kind": "MulticastInlineDelegateProperty"
+        },
+        "LastPoseTickFrame": {
+          "offset": 4048,
+          "size": 4,
+          "kind": "UInt32Property"
+        }
+      }
+    },
+    "PlayerCameraManager": {
+      "size": 10208,
+      "fields": {
+        "PCOwner": {
+          "offset": 680,
+          "size": 8,
+          "kind": "ObjectProperty"
+        },
+        "TransformComponent": {
+          "offset": 688,
+          "size": 8,
+          "kind": "ObjectProperty"
+        },
+        "DefaultFOV": {
+          "offset": 704,
+          "size": 4,
+          "kind": "FloatProperty"
+        },
+        "DefaultOrthoWidth": {
+          "offset": 712,
+          "size": 4,
+          "kind": "FloatProperty"
+        },
+        "DefaultAspectRatio": {
+          "offset": 720,
+          "size": 4,
+          "kind": "FloatProperty"
+        },
+        "ViewTarget": {
+          "offset": 832,
+          "size": 2272,
+          "kind": "StructProperty"
+        },
+        "PendingViewTarget": {
+          "offset": 3104,
+          "size": 2272,
+          "kind": "StructProperty"
+        },
+        "CameraCachePrivate": {
+          "offset": 5424,
+          "size": 2256,
+          "kind": "StructProperty"
+        },
+        "LastFrameCameraCachePrivate": {
+          "offset": 7680,
+          "size": 2256,
+          "kind": "StructProperty"
+        },
+        "ModifierList": {
+          "offset": 9936,
+          "size": 16,
+          "kind": "ArrayProperty"
+        },
+        "DefaultModifiers": {
+          "offset": 9952,
+          "size": 16,
+          "kind": "ArrayProperty"
+        },
+        "FreeCamDistance": {
+          "offset": 9968,
+          "size": 4,
+          "kind": "FloatProperty"
+        },
+        "FreeCamOffset": {
+          "offset": 9976,
+          "size": 24,
+          "kind": "StructProperty"
+        },
+        "ViewTargetOffset": {
+          "offset": 10000,
+          "size": 24,
+          "kind": "StructProperty"
+        },
+        "OnAudioFadeChangeEvent": {
+          "offset": 10024,
+          "size": 16,
+          "kind": "MulticastInlineDelegateProperty"
+        },
+        "CameraLensEffects": {
+          "offset": 10064,
+          "size": 16,
+          "kind": "ArrayProperty"
+        },
+        "CachedCameraShakeMod": {
+          "offset": 10080,
+          "size": 8,
+          "kind": "ObjectProperty"
+        },
+        "PostProcessBlendCache": {
+          "offset": 10088,
+          "size": 16,
+          "kind": "ArrayProperty"
+        },
+        "AnimCameraActor": {
+          "offset": 10136,
+          "size": 8,
+          "kind": "ObjectProperty"
+        },
+        "bIsOrthographic": {
+          "offset": 10144,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 1
+        },
+        "bAutoCalculateOrthoPlanes": {
+          "offset": 10144,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 2
+        },
+        "AutoPlaneShift": {
+          "offset": 10148,
+          "size": 4,
+          "kind": "FloatProperty"
+        },
+        "bUpdateOrthoPlanes": {
+          "offset": 10152,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 1
+        },
+        "bUseCameraHeightAsViewTarget": {
+          "offset": 10152,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 2
+        },
+        "bDefaultConstrainAspectRatio": {
+          "offset": 10152,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 4
+        },
+        "bClientSimulatingViewTarget": {
+          "offset": 10152,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 128
+        },
+        "bUseClientSideCameraUpdates": {
+          "offset": 10153,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 1
+        },
+        "bGameCameraCutThisFrame": {
+          "offset": 10153,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 8
+        },
+        "ViewPitchMin": {
+          "offset": 10156,
+          "size": 4,
+          "kind": "FloatProperty"
+        },
+        "ViewPitchMax": {
+          "offset": 10160,
+          "size": 4,
+          "kind": "FloatProperty"
+        },
+        "ViewYawMin": {
+          "offset": 10164,
+          "size": 4,
+          "kind": "FloatProperty"
+        },
+        "ViewYawMax": {
+          "offset": 10168,
+          "size": 4,
+          "kind": "FloatProperty"
+        },
+        "ViewRollMin": {
+          "offset": 10172,
+          "size": 4,
+          "kind": "FloatProperty"
+        },
+        "ViewRollMax": {
+          "offset": 10176,
+          "size": 4,
+          "kind": "FloatProperty"
+        },
+        "ServerUpdateCameraTimeout": {
+          "offset": 10184,
+          "size": 4,
+          "kind": "FloatProperty"
+        }
+      }
+    },
+    "FPVHealthSet": {
+      "size": 200,
+      "fields": {
+        "Health": {
+          "offset": 120,
+          "size": 16,
+          "kind": "StructProperty"
+        },
+        "MaxHealth": {
+          "offset": 136,
+          "size": 16,
+          "kind": "StructProperty"
+        },
+        "Healing": {
+          "offset": 168,
+          "size": 16,
+          "kind": "StructProperty"
+        },
+        "Damage": {
+          "offset": 184,
+          "size": 16,
+          "kind": "StructProperty"
+        }
+      }
+    },
+    "LocalPlayer": {
+      "size": 688,
+      "fields": {
+        "AspectRatioAxisConstraint": {
+          "offset": 184,
+          "size": 1,
+          "kind": "ByteProperty"
+        }
+      }
+    },
+    "GameStateBase": {
+      "size": 768,
+      "fields": {
+        "bReplicatedHasBegunPlay": {
+          "offset": 720,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 255
+        }
+      }
+    },
+    "BP_Character_Base_C": {
+      "size": 2400,
+      "fields": {
+        "CurPlayerState": {
+          "offset": 2040,
+          "size": 8,
+          "kind": "ObjectProperty"
+        },
+        "Vehicle": {
+          "offset": 2256,
+          "size": 8,
+          "kind": "ObjectProperty"
+        }
+      }
+    },
+    "PlayerState": {
+      "size": 864,
+      "fields": {
+        "PawnPrivate": {
+          "offset": 800,
+          "size": 8,
+          "kind": "ObjectProperty"
+        },
+        "PlayerNamePrivate": {
+          "offset": 832,
+          "size": 16,
+          "kind": "StrProperty"
+        }
+      }
+    },
+    "BP_ControlPointVolume_C": {
+      "size": 992,
+      "fields": {
+        "Name": {
+          "offset": 816,
+          "size": 16,
+          "kind": "TextProperty"
+        },
+        "Index": {
+          "offset": 832,
+          "size": 4,
+          "kind": "IntProperty"
+        }
+      }
+    },
+    "BP_ConquestGameState_C": {
+      "size": 1678,
+      "fields": {
+        "ControlPoints": {
+          "offset": 1560,
+          "size": 16,
+          "kind": "ArrayProperty"
+        }
+      }
+    },
+    "GameplayEffect": {
+      "fields": {
+        "DurationPolicy": {
+          "kind": "EnumProperty",
+          "offset": 48,
+          "size": 1
+        },
+        "GEComponents": {
+          "kind": "ArrayProperty",
+          "offset": 2656,
+          "size": 16
+        },
+        "StackingType": {
+          "offset": 2529,
+          "size": 1,
+          "kind": "EnumProperty"
+        }
+      }
+    },
+    "TargetTagsGameplayEffectComponent": {
+      "fields": {
+        "InheritableGrantedTagsContainer": {
+          "kind": "StructProperty",
+          "offset": 40,
+          "size": 96
+        }
+      }
+    },
+    "QuickBarComponent": {
+      "fields": {
+        "Slots": {
+          "kind": "ArrayProperty",
+          "offset": 192,
+          "size": 16
+        },
+        "ActiveSlotIndex": {
+          "kind": "IntProperty",
+          "offset": 208,
+          "size": 4
+        }
+      }
+    },
+    "InventoryItemInstance": {
+      "fields": {
+        "StatTags": {
+          "kind": "StructProperty",
+          "offset": 40,
+          "size": 360
+        },
+        "ItemDef": {
+          "kind": "ClassProperty",
+          "offset": 400,
+          "size": 8
+        }
+      }
+    },
+    "GameplayTagStack": {
+      "fields": {
+        "Tag": {
+          "kind": "StructProperty",
+          "offset": 12,
+          "size": 8
+        },
+        "StackCount": {
+          "kind": "IntProperty",
+          "offset": 20,
+          "size": 4
+        }
+      }
+    },
+    "GameplayTagStackContainer": {
+      "fields": {
+        "Stacks": {
+          "kind": "ArrayProperty",
+          "offset": 264,
+          "size": 16
+        }
+      }
+    },
+    "FPVDrone": {
+      "fields": {
+        "HealthSet": {
+          "kind": "ObjectProperty",
+          "offset": 832,
+          "size": 8
+        },
+        "HealthComponent": {
+          "kind": "ObjectProperty",
+          "offset": 848,
+          "size": 8
+        }
+      }
+    },
+    "BP_Drone_Base_C": {
+      "fields": {
+        "Body": {
+          "kind": "ObjectProperty",
+          "offset": 928,
+          "size": 8
+        },
+        "bIsBroken": {
+          "kind": "BoolProperty",
+          "offset": 1040,
+          "size": 1,
+          "mask": 255
+        },
+        "SmoothSync": {
+          "offset": 864,
+          "size": 8,
+          "kind": "ObjectProperty"
+        },
+        "bIsControlled": {
+          "offset": 944,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 255
+        },
+        "Ammos": {
+          "offset": 1112,
+          "size": 16,
+          "kind": "ArrayProperty"
+        }
+      }
+    },
+    "GA_WeaponFire_C": {
+      "fields": {
+        "TraceMaxDistance": {
+          "kind": "FloatProperty",
+          "offset": 1168,
+          "size": 4
+        }
+      }
+    },
+    "BP_Drone_FPV_C": {
+      "size": 1352,
+      "fields": {
+        "RotationRate": {
+          "offset": 1192,
+          "size": 24,
+          "kind": "StructProperty"
+        },
+        "Linear  Damping": {
+          "offset": 1256,
+          "size": 4,
+          "kind": "FloatProperty"
+        }
+      }
+    },
+    "WorldSettings": {
+      "size": 1240,
+      "fields": {
+        "bWorldGravitySet": {
+          "offset": 694,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 1
+        },
+        "WorldGravityZ": {
+          "offset": 816,
+          "size": 4,
+          "kind": "FloatProperty"
+        }
+      }
+    },
+    "Level": {
+      "fields": {
+        "WorldSettings": {
+          "offset": 688,
+          "size": 8,
+          "kind": "ObjectProperty"
+        }
+      }
+    },
+    "BP_PlayerController_C": {
+      "size": 1992,
+      "fields": {
+        "Operator": {
+          "offset": 1880,
+          "size": 8,
+          "kind": "ObjectProperty"
+        }
+      }
+    },
+    "BP_Pickup_Drone_C": {
+      "fields": {
+        "Color": {
+          "offset": 1136,
+          "size": 16,
+          "kind": "StructProperty"
+        }
+      }
+    },
+    "BP_Pickup_Base_C": {
+      "fields": {
+        "StaticMesh": {
+          "kind": "ObjectProperty",
+          "offset": 912,
+          "size": 8
+        },
+        "Count": {
+          "kind": "IntProperty",
+          "offset": 944,
+          "size": 4
+        },
+        "MaxCount": {
+          "kind": "IntProperty",
+          "offset": 960,
+          "size": 4
+        },
+        "bCanPickup": {
+          "kind": "BoolProperty",
+          "offset": 964,
+          "size": 1,
+          "mask": 255
+        }
+      }
+    }
+  },
+  "native": {
+    "process_internal_rva": 22894752,
+    "script_body_rva": 22895008,
+    "actor_process_event_rva": 59646304,
+    "get_max_speed_rva": 87933504,
+    "get_max_speed_slot_bytes": 1256,
+    "process_event_slot_bytes": 608,
+    "set_movement_mode_rva": 62157376,
+    "set_movement_mode_slot_bytes": 1592,
+    "legacy_y_fov_storage_ptr_rva": 169638424
+  },
+  "evidence": {
+    "method": "ReadProcessMemory, reflected properties, validated object indices and actual native disassembly",
+    "component_to_world": 480,
+    "bone_buffers": 1520,
+    "bone_buffer_selector": 1592,
+    "asset_final_bone_info": 864,
+    "transform_stride": 96,
+    "bone_info_stride": 12,
+    "scale_status": "UE centimetres; independent in-game metre calibration pending"
+  },
+  "teleport": {
+    "exec_rva": 59724448,
+    "rotation_exec_rva": 59718320,
+    "parameter_size": 49,
+    "location_offset": 0,
+    "rotation_offset": 24,
+    "return_offset": 48,
+    "literal_text_string_offset": 32
+  },
+  "movement_responses": [
+    {
+      "function": "Character.ClientAdjustPosition",
+      "exec_rva": 61597920,
+      "flags": 25300034,
+      "num_parms": 8,
+      "parms_size": 75
+    },
+    {
+      "function": "Character.ClientMoveResponsePacked",
+      "exec_rva": 61600784,
+      "flags": 2164395074,
+      "num_parms": 1,
+      "parms_size": 280
+    },
+    {
+      "function": "Character.ClientVeryShortAdjustPosition",
+      "exec_rva": 61601120,
+      "flags": 25300034,
+      "num_parms": 7,
+      "parms_size": 51
+    }
+  ],
+  "obstacle_trace": {
+    "native_trace_rva": 65253472,
+    "callsite_rva": 65546501,
+    "hit_size": 256,
+    "component_params_size": 369,
+    "component_start": 0,
+    "component_end": 24,
+    "component_complex": 48,
+    "component_location": 56,
+    "component_hit": 112,
+    "component_return": 368,
+    "qualified_functions": [
+      {
+        "function": "KismetSystemLibrary.LineTraceSingleForObjects",
+        "exec_rva": 65545424,
+        "flags": 79832067
+      },
+      {
+        "function": "PrimitiveComponent.K2_LineTraceComponent",
+        "exec_rva": 59460272,
+        "flags": 79823875
+      },
+      {
+        "function": "BFL_Combat_C.ProcessCombatHit",
+        "exec_rva": 22894752,
+        "flags": 214048768,
+        "script_bytes": 6327
+      },
+      {
+        "function": "KismetSystemLibrary.SphereTraceSingleForObjects",
+        "exec_rva": 65689536,
+        "flags": 79832067
+      },
+      {
+        "function": "GA_WeaponFire_C.ExecuteUbergraph_GA_WeaponFire",
+        "exec_rva": 22894752,
+        "flags": 8421377,
+        "script_bytes": 7007
+      }
+    ],
+    "combat": {
+      "function": "BFL_Combat_C.ProcessCombatHit",
+      "frame_out_parms": 128,
+      "hit_offset": 0,
+      "ignore_offset": 296,
+      "world_context_offset": 320,
+      "valid_target_offset": 328,
+      "damage_offset": 592,
+      "blocking_offset": 173,
+      "component_weak_offset": 216,
+      "reference_weak_offset": 184,
+      "bone_offset": 240,
+      "parameter_fields": [
+        [
+          0,
+          256
+        ],
+        [
+          296,
+          1
+        ],
+        [
+          320,
+          8
+        ],
+        [
+          328,
+          1
+        ],
+        [
+          592,
+          8
+        ]
+      ]
+    },
+    "muzzle_trace": {
+      "native_trace_rva": 65301584,
+      "callsite_rva": 65690674,
+      "complex_argument": 5,
+      "ignored_argument": 6,
+      "out_hit_argument": 8
+    }
+  },
+  "survival": {
+    "class_default_object_offset": 272,
+    "immunity_effect_class": "GE_DamageImmunity_C",
+    "immunity_context_vtable_rva": 143527816,
+    "tags": {
+      "immunity": {
+        "index": 69420,
+        "name": "Gameplay.DamageImmunity"
+      },
+      "magazine": {
+        "index": 1899556,
+        "name": "Weapon.MagazineAmmo"
+      },
+      "capacity": {
+        "index": 1899567,
+        "name": "Weapon.MagazineSize"
+      },
+      "spare": {
+        "index": 1899586,
+        "name": "Weapon.SpareAmmo"
+      }
+    },
+    "ammo_guard": {
+      "rva": 88047928,
+      "prefix_hex": "4585c00f8e55010000",
+      "item_register": "r14",
+      "tag_register": "rbx",
+      "count_register": "r8"
+    },
+    "stack_stride": 24,
+    "qualified_functions": [
+      {
+        "function": "AbilitySystemComponent.BP_ApplyGameplayEffectToSelf",
+        "exec_rva": 84600304,
+        "parms": 4,
+        "size": 48,
+        "flags": 67240963
+      },
+      {
+        "function": "AbilitySystemComponent.RemoveActiveGameplayEffect",
+        "exec_rva": 84673360,
+        "parms": 3,
+        "size": 13,
+        "flags": 67240966
+      },
+      {
+        "function": "AbilitySystemComponent.GetGameplayTagCount",
+        "exec_rva": 84644832,
+        "parms": 2,
+        "size": 12,
+        "flags": 1409418243
+      },
+      {
+        "function": "InventoryItemInstance.AddStatTagStack",
+        "exec_rva": 88026176,
+        "parms": 2,
+        "size": 12,
+        "flags": 67240965
+      },
+      {
+        "function": "InventoryItemInstance.RemoveStatTagStack",
+        "exec_rva": 88047696,
+        "parms": 2,
+        "size": 12,
+        "flags": 67240965
+      },
+      {
+        "function": "AbilitySystemBlueprintLibrary.GetActiveGameplayEffectTotalDuration",
+        "exec_rva": 84632896,
+        "flags": 67249155,
+        "parms": 2,
+        "size": 12
+      }
+    ]
+  },
+  "drone": {
+    "component_bounds": {
+      "origin_offset": 264,
+      "extent_offset": 288,
+      "radius_offset": 312,
+      "reader_exec_rva": 65469680,
+      "code_rva": 65470055,
+      "code_hex": "0f1080080100000f114500f20f108818010000f20f114d100f1080200100000f1106f20f108830010000f20f114e10f20f108038010000660f5ac0f30f1101"
+    },
+    "evidence": "profiles/evidence/23452483-drone-geometry.json"
+  },
+  "shot_range": {
+    "graph_bytes": 7007,
+    "graph_flags": 8421377,
+    "field_references": [
+      2430,
+      2934
+    ],
+    "max_m": 500,
+    "evidence": "profiles/evidence/23452483-shot-range.json"
+  },
+  "drone_control": {
+    "qualified_functions": [
+      {
+        "exec_rva": 22894752,
+        "flags": 134350848,
+        "parms": 1,
+        "size": 4,
+        "prefix": "48895c240848896c2410488974241857",
+        "script_bytes": 36,
+        "function": "BP_Drone_FPV_C.ReceiveTick",
+        "parameters": [
+          {
+            "name": "DeltaSeconds",
+            "offset": 0,
+            "size": 4,
+            "kind": "FloatProperty"
+          }
+        ]
+      },
+      {
+        "exec_rva": 22894752,
+        "flags": 8421377,
+        "parms": 1,
+        "size": 4,
+        "prefix": "48895c240848896c2410488974241857",
+        "script_bytes": 6272,
+        "function": "BP_Drone_FPV_C.ExecuteUbergraph_BP_Drone_FPV",
+        "parameters": [
+          {
+            "name": "EntryPoint",
+            "offset": 0,
+            "size": 4,
+            "kind": "IntProperty"
+          }
+        ]
+      },
+      {
+        "exec_rva": 59457152,
+        "flags": 75629571,
+        "parms": 2,
+        "size": 32,
+        "prefix": "48895c240848896c2418488974242057",
+        "script_bytes": 0,
+        "function": "PrimitiveComponent.GetPhysicsLinearVelocity",
+        "parameters": [
+          {
+            "name": "BoneName",
+            "offset": 0,
+            "size": 8,
+            "kind": "NameProperty"
+          },
+          {
+            "name": "ReturnValue",
+            "offset": 8,
+            "size": 24,
+            "kind": "StructProperty"
+          }
+        ]
+      },
+      {
+        "exec_rva": 59473728,
+        "flags": 75629569,
+        "parms": 3,
+        "size": 36,
+        "prefix": "48895c2418565741564883ec60488bda",
+        "script_bytes": 0,
+        "function": "PrimitiveComponent.SetPhysicsAngularVelocityInDegrees",
+        "parameters": [
+          {
+            "name": "NewAngVel",
+            "offset": 0,
+            "size": 24,
+            "kind": "StructProperty"
+          },
+          {
+            "name": "bAddToCurrent",
+            "offset": 24,
+            "size": 1,
+            "kind": "BoolProperty"
+          },
+          {
+            "name": "BoneName",
+            "offset": 28,
+            "size": 8,
+            "kind": "NameProperty"
+          }
+        ]
+      },
+      {
+        "exec_rva": 59458592,
+        "flags": 1409418242,
+        "parms": 1,
+        "size": 1,
+        "prefix": "40534883ec20488b42204533c94885c0",
+        "script_bytes": 0,
+        "function": "PrimitiveComponent.IsGravityEnabled",
+        "parameters": [
+          {
+            "name": "ReturnValue",
+            "offset": 0,
+            "size": 1,
+            "kind": "BoolProperty"
+          }
+        ]
+      },
+      {
+        "exec_rva": 59448288,
+        "flags": 75629570,
+        "parms": 3,
+        "size": 33,
+        "prefix": "48895c24184889742420574883ec6048",
+        "script_bytes": 0,
+        "function": "PrimitiveComponent.AddForce",
+        "parameters": [
+          {
+            "name": "Force",
+            "offset": 0,
+            "size": 24,
+            "kind": "StructProperty"
+          },
+          {
+            "name": "BoneName",
+            "offset": 24,
+            "size": 8,
+            "kind": "NameProperty"
+          },
+          {
+            "name": "bAccelChange",
+            "offset": 32,
+            "size": 1,
+            "kind": "BoolProperty"
+          }
+        ]
+      },
+      {
+        "exec_rva": 65689536,
+        "flags": 79832067,
+        "parms": 14,
+        "size": 409,
+        "prefix": "48895c24084c89442418555657415441",
+        "script_bytes": 0,
+        "function": "KismetSystemLibrary.SphereTraceSingleForObjects",
+        "parameters": [
+          {
+            "name": "WorldContextObject",
+            "offset": 0,
+            "size": 8,
+            "kind": "ObjectProperty"
+          },
+          {
+            "name": "Start",
+            "offset": 8,
+            "size": 24,
+            "kind": "StructProperty"
+          },
+          {
+            "name": "End",
+            "offset": 32,
+            "size": 24,
+            "kind": "StructProperty"
+          },
+          {
+            "name": "Radius",
+            "offset": 56,
+            "size": 4,
+            "kind": "FloatProperty"
+          },
+          {
+            "name": "ObjectTypes",
+            "offset": 64,
+            "size": 16,
+            "kind": "ArrayProperty"
+          },
+          {
+            "name": "bTraceComplex",
+            "offset": 80,
+            "size": 1,
+            "kind": "BoolProperty"
+          },
+          {
+            "name": "ActorsToIgnore",
+            "offset": 88,
+            "size": 16,
+            "kind": "ArrayProperty"
+          },
+          {
+            "name": "DrawDebugType",
+            "offset": 104,
+            "size": 1,
+            "kind": "ByteProperty"
+          },
+          {
+            "name": "OutHit",
+            "offset": 112,
+            "size": 256,
+            "kind": "StructProperty"
+          },
+          {
+            "name": "bIgnoreSelf",
+            "offset": 368,
+            "size": 1,
+            "kind": "BoolProperty"
+          },
+          {
+            "name": "TraceColor",
+            "offset": 372,
+            "size": 16,
+            "kind": "StructProperty"
+          },
+          {
+            "name": "TraceHitColor",
+            "offset": 388,
+            "size": 16,
+            "kind": "StructProperty"
+          },
+          {
+            "name": "DrawTime",
+            "offset": 404,
+            "size": 4,
+            "kind": "FloatProperty"
+          },
+          {
+            "name": "ReturnValue",
+            "offset": 408,
+            "size": 1,
+            "kind": "BoolProperty"
+          }
+        ]
+      },
+      {
+        "exec_rva": 65338032,
+        "flags": 79832067,
+        "parms": 15,
+        "size": 433,
+        "prefix": "48895c24085556574154415541564157",
+        "script_bytes": 0,
+        "function": "KismetSystemLibrary.BoxTraceSingle",
+        "parameters": [
+          {
+            "name": "WorldContextObject",
+            "offset": 0,
+            "size": 8,
+            "kind": "ObjectProperty"
+          },
+          {
+            "name": "Start",
+            "offset": 8,
+            "size": 24,
+            "kind": "StructProperty"
+          },
+          {
+            "name": "End",
+            "offset": 32,
+            "size": 24,
+            "kind": "StructProperty"
+          },
+          {
+            "name": "HalfSize",
+            "offset": 56,
+            "size": 24,
+            "kind": "StructProperty"
+          },
+          {
+            "name": "Orientation",
+            "offset": 80,
+            "size": 24,
+            "kind": "StructProperty"
+          },
+          {
+            "name": "TraceChannel",
+            "offset": 104,
+            "size": 1,
+            "kind": "ByteProperty"
+          },
+          {
+            "name": "bTraceComplex",
+            "offset": 105,
+            "size": 1,
+            "kind": "BoolProperty"
+          },
+          {
+            "name": "ActorsToIgnore",
+            "offset": 112,
+            "size": 16,
+            "kind": "ArrayProperty"
+          },
+          {
+            "name": "DrawDebugType",
+            "offset": 128,
+            "size": 1,
+            "kind": "ByteProperty"
+          },
+          {
+            "name": "OutHit",
+            "offset": 136,
+            "size": 256,
+            "kind": "StructProperty"
+          },
+          {
+            "name": "bIgnoreSelf",
+            "offset": 392,
+            "size": 1,
+            "kind": "BoolProperty"
+          },
+          {
+            "name": "TraceColor",
+            "offset": 396,
+            "size": 16,
+            "kind": "StructProperty"
+          },
+          {
+            "name": "TraceHitColor",
+            "offset": 412,
+            "size": 16,
+            "kind": "StructProperty"
+          },
+          {
+            "name": "DrawTime",
+            "offset": 428,
+            "size": 4,
+            "kind": "FloatProperty"
+          },
+          {
+            "name": "ReturnValue",
+            "offset": 432,
+            "size": 1,
+            "kind": "BoolProperty"
+          }
+        ]
+      }
+    ],
+    "force_vtable_offset": 1816,
+    "force_rva": 68549072,
+    "force_prefix": "48895c241048897424204c8944241855574156488d6c24b94881ecb000000049",
+    "force_thunk_call_rva": 59448560,
+    "force_thunk_call_hex": "ff9018070000",
+    "class_default_object_offset": 272,
+    "max_speed_mps": 40,
+    "hit_distance_offset": 8,
+    "navigation": {
+      "function": "KismetSystemLibrary.BoxTraceSingle",
+      "trace_channel": 0,
+      "trace_channel_name": "TraceTypeQuery1 / Visibility",
+      "parameters": {
+        "WorldContextObject": 0,
+        "Start": 8,
+        "End": 32,
+        "HalfSize": 56,
+        "Orientation": 80,
+        "TraceChannel": 104,
+        "bTraceComplex": 105,
+        "ActorsToIgnore": 112,
+        "DrawDebugType": 128,
+        "OutHit": 136,
+        "bIgnoreSelf": 392,
+        "TraceColor": 396,
+        "TraceHitColor": 412,
+        "DrawTime": 428,
+        "ReturnValue": 432
+      },
+      "size": 433,
+      "contact_fields": {
+        "Distance": {
+          "kind": "FloatProperty",
+          "offset": 8,
+          "size": 4
+        },
+        "Normal": {
+          "kind": "StructProperty",
+          "offset": 64,
+          "size": 24
+        },
+        "PenetrationDepth": {
+          "kind": "FloatProperty",
+          "offset": 160,
+          "size": 4
+        },
+        "bBlockingHit": {
+          "kind": "BoolProperty",
+          "offset": 173,
+          "size": 1,
+          "mask": 1
+        },
+        "bStartPenetrating": {
+          "kind": "BoolProperty",
+          "offset": 173,
+          "size": 1,
+          "mask": 2
+        },
+        "Component": {
+          "kind": "WeakObjectProperty",
+          "offset": 216,
+          "size": 8
+        }
+      },
+      "contact_evidence": "docs/evidence/drone-hit-result-layout-20261101.json"
+    }
+  },
+  "drone_crates": {
+    "actor_class": "BP_Pickup_Drone_C",
+    "combat_foam_colors": {
+      "BP_FPVBox_IEDW1_C": [0.0, 0.205254, 0.573959, 1.0],
+      "BP_Pickup_FPV_PG7VS_C": [0.573959, 0.0, 0.0, 1.0]
+    },
+    "pickup_base_class": "BP_Pickup_Base_C",
+    "mesh_class": "StaticMeshComponent",
+    "evidence": "profiles/evidence/23452483-drone-crates.json",
+    "bounds_contract": "drone.component_bounds",
+    "hide_empty": true
+  }
+}

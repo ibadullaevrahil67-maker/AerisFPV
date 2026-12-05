@@ -1,0 +1,124 @@
+{
+  "build": "0.2.6-0b9bd757ac6f",
+  "game_build_id": "23452483",
+  "conditions": "User manual clicks on a third-party server, game PID3588; read-only response observers",
+  "user_feedback": "теперь телпортует, и к тебе не переносит но обртано тепает",
+  "events": [
+    {
+      "build": "0.2.6-0b9bd757ac6f",
+      "data": {
+        "generation": 4,
+        "id": 3,
+        "kind": "player",
+        "target": "3588:4:2963483805760:78938:104093"
+      },
+      "event": "teleport_requested",
+      "utc": "2026-10-31T11:31:44.217Z"
+    },
+    {
+      "build": "0.2.6-0b9bd757ac6f",
+      "data": {
+        "activation_acknowledged": false,
+        "activation_attempted": true,
+        "direct_activation_accepted": false,
+        "foreground_is_game": true,
+        "game_ready_after_hide": true,
+        "game_ready_before_hide": true,
+        "input_detach_error": 0,
+        "input_link_detached": true,
+        "input_link_error": 0,
+        "input_link_used": true,
+        "keyboard_focus_is_game": true,
+        "menu_owned_focus": true,
+        "mouse_capture_is_game": false,
+        "physical_input_released": true,
+        "restore_requested": true
+      },
+      "event": "menu_focus_return",
+      "utc": "2026-10-31T11:31:44.313Z"
+    },
+    {
+      "build": "0.2.6-0b9bd757ac6f",
+      "data": {
+        "foreground_is_game": true,
+        "id": 3
+      },
+      "event": "teleport_released_after_focus",
+      "utc": "2026-10-31T11:31:44.315Z"
+    },
+    {
+      "build": "0.2.6-0b9bd757ac6f",
+      "data": {
+        "after_cm": [
+          25350.658482549792,
+          -26325.048234044272,
+          -7213.679966525992
+        ],
+        "before_cm": [
+          7776.507706445025,
+          -12502.626560003077,
+          -7383.669804869344
+        ],
+        "displacement_m": 223.59316022217845,
+        "engine_return": true,
+        "event": "teleport_result",
+        "generation": 4,
+        "id": 3,
+        "reason": "engine_placement_succeeded",
+        "requested_cm": [
+          25350.658482549796,
+          -26325.048234044272,
+          -7213.679966525992
+        ],
+        "server_acceptance": "unverified",
+        "state": "applied_local"
+      },
+      "event": "teleport_result",
+      "utc": "2026-10-31T11:31:44.329Z"
+    },
+    {
+      "build": "0.2.6-0b9bd757ac6f",
+      "data": {
+        "after_cm": [
+          7776.507706445027,
+          -12502.626560003077,
+          -7383.669804869344
+        ],
+        "authority": "observed_client_response_handler_not_server_telemetry",
+        "before_cm": [
+          25350.658482549792,
+          -26325.048234044272,
+          -7222.93816463819
+        ],
+        "distance_to_original_m": 1.8189894035458565e-14,
+        "elapsed_ms": 206,
+        "event": "teleport_movement_response",
+        "handler": "Character.ClientMoveResponsePacked",
+        "handler_displacement_m": 223.59247552107806,
+        "id": 3,
+        "returned_to_original": true
+      },
+      "event": "teleport_movement_response",
+      "utc": "2026-10-31T11:31:44.536Z"
+    },
+    {
+      "build": "0.2.6-0b9bd757ac6f",
+      "data": {
+        "authority": "local_return_observed_cause_not_inferred",
+        "elapsed_ms": 209,
+        "event": "teleport_position_returned",
+        "id": 3,
+        "last_response": "Character.ClientMoveResponsePacked",
+        "position_cm": [
+          7776.507706445027,
+          -12502.626560003077,
+          -7383.669804869344
+        ],
+        "response_age_ms": 3
+      },
+      "event": "teleport_position_returned",
+      "utc": "2026-10-31T11:31:44.540Z"
+    }
+  ],
+  "limit": "Observed client response handler changes physical root; authoritative server telemetry unavailable"
+}

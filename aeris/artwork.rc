@@ -1,0 +1,3 @@
+#include "../src/launcher_resources.h"
+
+IDI_AERIS_FPV ICON "assets/aeris-fpv.ico"

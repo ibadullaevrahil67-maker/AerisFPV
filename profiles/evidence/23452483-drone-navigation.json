@@ -1,0 +1,127 @@
+{
+  "sha256": "b9ccb018c5685fd35b31caa819cfc74e6264ed8cce9b63c4179cdaa71120f38e",
+  "method": "ReadProcessMemory reflection + passive native observation; no observer game writes/calls/inputs",
+  "observed_problem": {
+    "records_reported": 256,
+    "displayed_first_four": {
+      "component_type": "SphereComponent",
+      "component_name": "CameraCullCollision",
+      "component_owner_type": "BP_TakeOff_Blackbirds_C",
+      "flags": 3,
+      "distance_cm": 0
+    },
+    "raw_limit": "The raw file was overwritten by a later empty bounded observer; first four records and total count were retained in tool output. Do not claim all 256 had the same component."
+  },
+  "navigation_contract": {
+    "exec_rva": 65338032,
+    "flags": 79832067,
+    "parms": 15,
+    "size": 433,
+    "prefix": "48895c24085556574154415541564157",
+    "script_bytes": 0,
+    "function": "KismetSystemLibrary.BoxTraceSingle",
+    "parameters": [
+      {
+        "name": "WorldContextObject",
+        "offset": 0,
+        "size": 8,
+        "kind": "ObjectProperty"
+      },
+      {
+        "name": "Start",
+        "offset": 8,
+        "size": 24,
+        "kind": "StructProperty"
+      },
+      {
+        "name": "End",
+        "offset": 32,
+        "size": 24,
+        "kind": "StructProperty"
+      },
+      {
+        "name": "HalfSize",
+        "offset": 56,
+        "size": 24,
+        "kind": "StructProperty"
+      },
+      {
+        "name": "Orientation",
+        "offset": 80,
+        "size": 24,
+        "kind": "StructProperty"
+      },
+      {
+        "name": "TraceChannel",
+        "offset": 104,
+        "size": 1,
+        "kind": "ByteProperty"
+      },
+      {
+        "name": "bTraceComplex",
+        "offset": 105,
+        "size": 1,
+        "kind": "BoolProperty"
+      },
+      {
+        "name": "ActorsToIgnore",
+        "offset": 112,
+        "size": 16,
+        "kind": "ArrayProperty"
+      },
+      {
+        "name": "DrawDebugType",
+        "offset": 128,
+        "size": 1,
+        "kind": "ByteProperty"
+      },
+      {
+        "name": "OutHit",
+        "offset": 136,
+        "size": 256,
+        "kind": "StructProperty"
+      },
+      {
+        "name": "bIgnoreSelf",
+        "offset": 392,
+        "size": 1,
+        "kind": "BoolProperty"
+      },
+      {
+        "name": "TraceColor",
+        "offset": 396,
+        "size": 16,
+        "kind": "StructProperty"
+      },
+      {
+        "name": "TraceHitColor",
+        "offset": 412,
+        "size": 16,
+        "kind": "StructProperty"
+      },
+      {
+        "name": "DrawTime",
+        "offset": 428,
+        "size": 4,
+        "kind": "FloatProperty"
+      },
+      {
+        "name": "ReturnValue",
+        "offset": 432,
+        "size": 1,
+        "kind": "BoolProperty"
+      }
+    ]
+  },
+  "operator_field": {
+    "offset": 1880,
+    "size": 8,
+    "kind": "ObjectProperty"
+  },
+  "ammo_field": {
+    "offset": 1112,
+    "size": 16,
+    "kind": "ArrayProperty"
+  },
+  "limit": "New box/channel gameplay result still pending."
+}

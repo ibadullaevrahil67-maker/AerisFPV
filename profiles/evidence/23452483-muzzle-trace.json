@@ -1,0 +1,193 @@
+{
+  "build_id": "23452483",
+  "exe_sha256": "b9ccb018c5685fd35b31caa819cfc74e6264ed8cce9b63c4179cdaa71120f38e",
+  "method": "ReadProcessMemory only; no native calls, injection or writes",
+  "functions": [
+    {
+      "function": "KismetSystemLibrary.SphereTraceSingleForObjects",
+      "exec_rva": "0x3ea57c0",
+      "flags": "0x4c22403",
+      "parms": 14,
+      "size": 409,
+      "fields": [
+        {
+          "name": "WorldContextObject",
+          "offset": 0,
+          "size": 8
+        },
+        {
+          "name": "Start",
+          "offset": 8,
+          "size": 24
+        },
+        {
+          "name": "End",
+          "offset": 32,
+          "size": 24
+        },
+        {
+          "name": "Radius",
+          "offset": 56,
+          "size": 4
+        },
+        {
+          "name": "ObjectTypes",
+          "offset": 64,
+          "size": 16
+        },
+        {
+          "name": "bTraceComplex",
+          "offset": 80,
+          "size": 1
+        },
+        {
+          "name": "ActorsToIgnore",
+          "offset": 88,
+          "size": 16
+        },
+        {
+          "name": "DrawDebugType",
+          "offset": 104,
+          "size": 1
+        },
+        {
+          "name": "OutHit",
+          "offset": 112,
+          "size": 256
+        },
+        {
+          "name": "bIgnoreSelf",
+          "offset": 368,
+          "size": 1
+        },
+        {
+          "name": "TraceColor",
+          "offset": 372,
+          "size": 16
+        },
+        {
+          "name": "TraceHitColor",
+          "offset": 388,
+          "size": 16
+        },
+        {
+          "name": "DrawTime",
+          "offset": 404,
+          "size": 4
+        },
+        {
+          "name": "ReturnValue",
+          "offset": 408,
+          "size": 1
+        }
+      ]
+    }
+  ],
+  "callsites": [
+    {
+      "phase": "aim",
+      "rva": "0x3e82905",
+      "bytes": "e85687fbff",
+      "target_rva": "0x3e3b060",
+      "native_prefix": "40535556574154415641574881ecd000"
+    },
+    {
+      "phase": "muzzle",
+      "rva": "0x3ea5c32",
+      "bytes": "e81910faff",
+      "target_rva": "0x3e46c50",
+      "native_prefix": "40535556574154415641574881ec0001"
+    }
+  ],
+  "native_muzzle_arguments": {
+    "world_context": 0,
+    "start_ref": 1,
+    "end_ref": 2,
+    "radius": "XMM3",
+    "object_types_ref": 4,
+    "complex": 5,
+    "ignored_actors_ref": 6,
+    "out_hit_ref": 8
+  },
+  "assembly_evidence": [
+    "3ea5c32: call 0x3e46c50",
+    "3e46c50..3e46c62: pushes 56 bytes; reserves 0x100 bytes",
+    "3e46c8e: mov r14, rdx (start)",
+    "3e46c99: movaps xmm6, xmm3 (radius)",
+    "3e46c9c: movzx ebx, byte ptr [rsp + 0x168] (argument 5)",
+    "3e46ca4: mov r15, r8 (end)",
+    "3e46ca7: mov rsi, qword ptr [rsp + 0x170] (argument 6)",
+    "3e46cb3: mov r12, qword ptr [rsp + 0x180] (argument 8)",
+    "3e46e04: mov rdx, r12; 3e46e1b: call 0x3b4ec20 (world sweep output)"
+  ],
+  "fire_graph": {
+    "script_bytes": 7007,
+    "fields": [
+      {
+        "name": "K2Node_CustomEvent_Start",
+        "offset": 144,
+        "size": 24
+      },
+      {
+        "name": "K2Node_CustomEvent_End",
+        "offset": 168,
+        "size": 24
+      },
+      {
+        "name": "CallFunc_SphereTraceSingleForObjects_OutHit",
+        "offset": 480,
+        "size": 256
+      },
+      {
+        "name": "CallFunc_LineTraceSingleForObjects_OutHit",
+        "offset": 2632,
+        "size": 256
+      }
+    ],
+    "embedded_function_references": [
+      {
+        "function": "KismetSystemLibrary.LineTraceSingleForObjects",
+        "byte_offset": 3391
+      },
+      {
+        "function": "KismetSystemLibrary.SphereTraceSingleForObjects",
+        "byte_offset": 5177
+      }
+    ],
+    "virtual_name_candidates": [
+      {
+        "byte_offset": 2589,
+        "opcode": "0x45",
+        "name": "ApplySpread"
+      },
+      {
+        "byte_offset": 2750,
+        "opcode": "0x45",
+        "name": "Trace"
+      },
+      {
+        "byte_offset": 3051,
+        "opcode": "0x45",
+        "name": "ApplySpread"
+      },
+      {
+        "byte_offset": 3347,
+        "opcode": "0x45",
+        "name": "Trace"
+      },
+      {
+        "byte_offset": 3931,
+        "opcode": "0x45",
+        "name": "Trace"
+      },
+      {
+        "byte_offset": 4529,
+        "opcode": "0x45",
+        "name": "ProcessCombatHit"
+      }
+    ],
+    "additional_verified_sequence": "At byte 5314: assignment from CallFunc_SphereTraceSingleForObjects_OutHit to ability hit-result field, after sphere query at 5177. Camera path calls Trace at 3931 with muzzle socket/start and camera hit location/end. Direct Trace branches exist at 2750/3347.",
+    "qualification_limit": "Validated pointer/name matches; not a complete bytecode control-flow proof"
+  },
+  "runtime_limit": "No gameplay effect inferred from ABI/bytecode matches"
+}

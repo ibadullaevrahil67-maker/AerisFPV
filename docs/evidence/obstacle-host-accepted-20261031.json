@@ -1,0 +1,589 @@
+{
+  "build": "0.2.9-f508c3986b46",
+  "game_sha256": "b9ccb018c5685fd35b31caa819cfc74e6264ed8cce9b63c4179cdaa71120f38e",
+  "user_result": "User confirmed penetration works; noted low damage at distance",
+  "environment": "own authoritative P2P host; not a remote client acceptance test",
+  "component_trace_events": 188,
+  "combat_processed": 94,
+  "authority_health_observations": 94,
+  "zero_health_observations": 1,
+  "health_decrease_distribution": {
+    "5": 94
+  },
+  "health_observations": [
+    {
+      "utc": "2026-10-31T16:03:15.859Z",
+      "target": "target_1",
+      "before": 83.31641387939453,
+      "after": 78.31641387939453
+    },
+    {
+      "utc": "2026-10-31T16:03:16.847Z",
+      "target": "target_1",
+      "before": 78.31641387939453,
+      "after": 73.31641387939453
+    },
+    {
+      "utc": "2026-10-31T16:03:17.297Z",
+      "target": "target_1",
+      "before": 73.31641387939453,
+      "after": 68.31641387939453
+    },
+    {
+      "utc": "2026-10-31T16:03:19.789Z",
+      "target": "target_2",
+      "before": 100,
+      "after": 95
+    },
+    {
+      "utc": "2026-10-31T16:03:20.123Z",
+      "target": "target_2",
+      "before": 95,
+      "after": 90
+    },
+    {
+      "utc": "2026-10-31T16:03:21.390Z",
+      "target": "target_2",
+      "before": 90,
+      "after": 85
+    },
+    {
+      "utc": "2026-10-31T16:03:21.683Z",
+      "target": "target_2",
+      "before": 85,
+      "after": 80
+    },
+    {
+      "utc": "2026-10-31T16:03:21.920Z",
+      "target": "target_2",
+      "before": 80,
+      "after": 75
+    },
+    {
+      "utc": "2026-10-31T16:03:22.470Z",
+      "target": "target_3",
+      "before": 100,
+      "after": 95
+    },
+    {
+      "utc": "2026-10-31T16:03:22.565Z",
+      "target": "target_3",
+      "before": 95,
+      "after": 90
+    },
+    {
+      "utc": "2026-10-31T16:03:22.797Z",
+      "target": "target_3",
+      "before": 90,
+      "after": 85
+    },
+    {
+      "utc": "2026-10-31T16:03:22.893Z",
+      "target": "target_3",
+      "before": 85,
+      "after": 80
+    },
+    {
+      "utc": "2026-10-31T16:03:23.336Z",
+      "target": "target_3",
+      "before": 80,
+      "after": 75
+    },
+    {
+      "utc": "2026-10-31T16:03:23.601Z",
+      "target": "target_3",
+      "before": 75,
+      "after": 70
+    },
+    {
+      "utc": "2026-10-31T16:03:25.413Z",
+      "target": "target_2",
+      "before": 75,
+      "after": 70
+    },
+    {
+      "utc": "2026-10-31T16:03:25.904Z",
+      "target": "target_2",
+      "before": 70,
+      "after": 65
+    },
+    {
+      "utc": "2026-10-31T16:03:26.078Z",
+      "target": "target_2",
+      "before": 65,
+      "after": 60
+    },
+    {
+      "utc": "2026-10-31T16:03:26.276Z",
+      "target": "target_2",
+      "before": 60,
+      "after": 55
+    },
+    {
+      "utc": "2026-10-31T16:03:26.381Z",
+      "target": "target_2",
+      "before": 55,
+      "after": 50
+    },
+    {
+      "utc": "2026-10-31T16:03:26.486Z",
+      "target": "target_2",
+      "before": 50,
+      "after": 45
+    },
+    {
+      "utc": "2026-10-31T16:03:26.590Z",
+      "target": "target_2",
+      "before": 45,
+      "after": 40
+    },
+    {
+      "utc": "2026-10-31T16:03:27.638Z",
+      "target": "target_3",
+      "before": 70,
+      "after": 65
+    },
+    {
+      "utc": "2026-10-31T16:03:27.786Z",
+      "target": "target_3",
+      "before": 65,
+      "after": 60
+    },
+    {
+      "utc": "2026-10-31T16:03:27.923Z",
+      "target": "target_3",
+      "before": 60,
+      "after": 55
+    },
+    {
+      "utc": "2026-10-31T16:03:28.069Z",
+      "target": "target_3",
+      "before": 55,
+      "after": 50
+    },
+    {
+      "utc": "2026-10-31T16:03:28.174Z",
+      "target": "target_3",
+      "before": 50,
+      "after": 45
+    },
+    {
+      "utc": "2026-10-31T16:03:28.451Z",
+      "target": "target_3",
+      "before": 45,
+      "after": 40
+    },
+    {
+      "utc": "2026-10-31T16:03:28.546Z",
+      "target": "target_3",
+      "before": 40,
+      "after": 35
+    },
+    {
+      "utc": "2026-10-31T16:03:28.652Z",
+      "target": "target_2",
+      "before": 40,
+      "after": 35
+    },
+    {
+      "utc": "2026-10-31T16:03:28.773Z",
+      "target": "target_2",
+      "before": 35,
+      "after": 30
+    },
+    {
+      "utc": "2026-10-31T16:04:16.853Z",
+      "target": "target_4",
+      "before": 100,
+      "after": 95
+    },
+    {
+      "utc": "2026-10-31T16:04:17.801Z",
+      "target": "target_4",
+      "before": 95,
+      "after": 90
+    },
+    {
+      "utc": "2026-10-31T16:04:18.884Z",
+      "target": "target_4",
+      "before": 90,
+      "after": 85
+    },
+    {
+      "utc": "2026-10-31T16:04:21.892Z",
+      "target": "target_4",
+      "before": 85,
+      "after": 80
+    },
+    {
+      "utc": "2026-10-31T16:04:22.368Z",
+      "target": "target_4",
+      "before": 80,
+      "after": 75
+    },
+    {
+      "utc": "2026-10-31T16:04:22.464Z",
+      "target": "target_4",
+      "before": 75,
+      "after": 70
+    },
+    {
+      "utc": "2026-10-31T16:04:22.774Z",
+      "target": "target_4",
+      "before": 70,
+      "after": 65
+    },
+    {
+      "utc": "2026-10-31T16:04:23.189Z",
+      "target": "target_4",
+      "before": 65,
+      "after": 60
+    },
+    {
+      "utc": "2026-10-31T16:04:23.545Z",
+      "target": "target_4",
+      "before": 60,
+      "after": 55
+    },
+    {
+      "utc": "2026-10-31T16:04:23.640Z",
+      "target": "target_4",
+      "before": 55,
+      "after": 50
+    },
+    {
+      "utc": "2026-10-31T16:04:23.939Z",
+      "target": "target_4",
+      "before": 50,
+      "after": 45
+    },
+    {
+      "utc": "2026-10-31T16:04:24.318Z",
+      "target": "target_4",
+      "before": 45,
+      "after": 40
+    },
+    {
+      "utc": "2026-10-31T16:04:24.640Z",
+      "target": "target_4",
+      "before": 40,
+      "after": 35
+    },
+    {
+      "utc": "2026-10-31T16:04:24.972Z",
+      "target": "target_4",
+      "before": 35,
+      "after": 30
+    },
+    {
+      "utc": "2026-10-31T16:04:25.200Z",
+      "target": "target_4",
+      "before": 30,
+      "after": 25
+    },
+    {
+      "utc": "2026-10-31T16:04:25.392Z",
+      "target": "target_4",
+      "before": 25,
+      "after": 20
+    },
+    {
+      "utc": "2026-10-31T16:04:25.537Z",
+      "target": "target_5",
+      "before": 100,
+      "after": 95
+    },
+    {
+      "utc": "2026-10-31T16:04:25.719Z",
+      "target": "target_5",
+      "before": 95,
+      "after": 90
+    },
+    {
+      "utc": "2026-10-31T16:04:25.877Z",
+      "target": "target_5",
+      "before": 90,
+      "after": 85
+    },
+    {
+      "utc": "2026-10-31T16:04:28.625Z",
+      "target": "target_4",
+      "before": 20,
+      "after": 15
+    },
+    {
+      "utc": "2026-10-31T16:04:28.793Z",
+      "target": "target_4",
+      "before": 15,
+      "after": 10
+    },
+    {
+      "utc": "2026-10-31T16:04:28.959Z",
+      "target": "target_5",
+      "before": 85,
+      "after": 80
+    },
+    {
+      "utc": "2026-10-31T16:04:29.054Z",
+      "target": "target_5",
+      "before": 80,
+      "after": 75
+    },
+    {
+      "utc": "2026-10-31T16:04:29.150Z",
+      "target": "target_5",
+      "before": 75,
+      "after": 70
+    },
+    {
+      "utc": "2026-10-31T16:04:29.308Z",
+      "target": "target_5",
+      "before": 70,
+      "after": 65
+    },
+    {
+      "utc": "2026-10-31T16:04:29.476Z",
+      "target": "target_5",
+      "before": 65,
+      "after": 60
+    },
+    {
+      "utc": "2026-10-31T16:04:31.001Z",
+      "target": "target_4",
+      "before": 10,
+      "after": 5
+    },
+    {
+      "utc": "2026-10-31T16:04:31.095Z",
+      "target": "target_4",
+      "before": 5,
+      "after": 0
+    },
+    {
+      "utc": "2026-10-31T16:04:42.106Z",
+      "target": "target_3",
+      "before": 35,
+      "after": 30
+    },
+    {
+      "utc": "2026-10-31T16:04:42.457Z",
+      "target": "target_3",
+      "before": 30,
+      "after": 25
+    },
+    {
+      "utc": "2026-10-31T16:04:42.554Z",
+      "target": "target_3",
+      "before": 25,
+      "after": 20
+    },
+    {
+      "utc": "2026-10-31T16:04:42.918Z",
+      "target": "target_5",
+      "before": 60,
+      "after": 55
+    },
+    {
+      "utc": "2026-10-31T16:04:43.017Z",
+      "target": "target_5",
+      "before": 55,
+      "after": 50
+    },
+    {
+      "utc": "2026-10-31T16:04:43.598Z",
+      "target": "target_5",
+      "before": 50,
+      "after": 45
+    },
+    {
+      "utc": "2026-10-31T16:04:43.694Z",
+      "target": "target_5",
+      "before": 45,
+      "after": 40
+    },
+    {
+      "utc": "2026-10-31T16:04:43.791Z",
+      "target": "target_5",
+      "before": 40,
+      "after": 35
+    },
+    {
+      "utc": "2026-10-31T16:04:43.997Z",
+      "target": "target_5",
+      "before": 35,
+      "after": 30
+    },
+    {
+      "utc": "2026-10-31T16:04:44.095Z",
+      "target": "target_5",
+      "before": 30,
+      "after": 25
+    },
+    {
+      "utc": "2026-10-31T16:04:44.206Z",
+      "target": "target_5",
+      "before": 25,
+      "after": 20
+    },
+    {
+      "utc": "2026-10-31T16:04:44.400Z",
+      "target": "target_6",
+      "before": 100,
+      "after": 95
+    },
+    {
+      "utc": "2026-10-31T16:04:44.704Z",
+      "target": "target_6",
+      "before": 95,
+      "after": 90
+    },
+    {
+      "utc": "2026-10-31T16:04:44.801Z",
+      "target": "target_6",
+      "before": 90,
+      "after": 85
+    },
+    {
+      "utc": "2026-10-31T16:04:46.942Z",
+      "target": "target_3",
+      "before": 20,
+      "after": 15
+    },
+    {
+      "utc": "2026-10-31T16:04:47.041Z",
+      "target": "target_3",
+      "before": 15,
+      "after": 10
+    },
+    {
+      "utc": "2026-10-31T16:04:47.278Z",
+      "target": "target_5",
+      "before": 20,
+      "after": 15
+    },
+    {
+      "utc": "2026-10-31T16:04:47.377Z",
+      "target": "target_5",
+      "before": 15,
+      "after": 10
+    },
+    {
+      "utc": "2026-10-31T16:04:47.551Z",
+      "target": "target_6",
+      "before": 85,
+      "after": 80
+    },
+    {
+      "utc": "2026-10-31T16:04:47.651Z",
+      "target": "target_6",
+      "before": 80,
+      "after": 75
+    },
+    {
+      "utc": "2026-10-31T16:05:03.222Z",
+      "target": "target_6",
+      "before": 75,
+      "after": 70
+    },
+    {
+      "utc": "2026-10-31T16:05:03.798Z",
+      "target": "target_6",
+      "before": 70,
+      "after": 65
+    },
+    {
+      "utc": "2026-10-31T16:05:04.167Z",
+      "target": "target_6",
+      "before": 65,
+      "after": 60
+    },
+    {
+      "utc": "2026-10-31T16:05:04.376Z",
+      "target": "target_6",
+      "before": 60,
+      "after": 55
+    },
+    {
+      "utc": "2026-10-31T16:05:04.598Z",
+      "target": "target_6",
+      "before": 55,
+      "after": 50
+    },
+    {
+      "utc": "2026-10-31T16:05:04.872Z",
+      "target": "target_6",
+      "before": 50,
+      "after": 45
+    },
+    {
+      "utc": "2026-10-31T16:05:05.142Z",
+      "target": "target_6",
+      "before": 45,
+      "after": 40
+    },
+    {
+      "utc": "2026-10-31T16:05:05.691Z",
+      "target": "target_6",
+      "before": 40,
+      "after": 35
+    },
+    {
+      "utc": "2026-10-31T16:05:05.872Z",
+      "target": "target_6",
+      "before": 35,
+      "after": 30
+    },
+    {
+      "utc": "2026-10-31T16:05:06.089Z",
+      "target": "target_6",
+      "before": 30,
+      "after": 25
+    },
+    {
+      "utc": "2026-10-31T16:05:09.226Z",
+      "target": "target_6",
+      "before": 25,
+      "after": 20
+    },
+    {
+      "utc": "2026-10-31T16:05:09.755Z",
+      "target": "target_7",
+      "before": 100,
+      "after": 95
+    },
+    {
+      "utc": "2026-10-31T16:05:10.042Z",
+      "target": "target_7",
+      "before": 95,
+      "after": 90
+    },
+    {
+      "utc": "2026-10-31T16:05:10.305Z",
+      "target": "target_7",
+      "before": 90,
+      "after": 85
+    },
+    {
+      "utc": "2026-10-31T16:05:12.906Z",
+      "target": "target_6",
+      "before": 20,
+      "after": 15
+    },
+    {
+      "utc": "2026-10-31T16:05:13.002Z",
+      "target": "target_6",
+      "before": 15,
+      "after": 10
+    }
+  ],
+  "limit": "Health observed synchronously around own fire graph on host; not a second-client network acknowledgement or proof for every obstacle/map/range",
+  "damage_path": {
+    "condition": "bIgnoreObstacles=true",
+    "assignment": "Damage = AmmoData.Damage",
+    "member_property_kind": "DoubleProperty",
+    "member_offset": 8,
+    "assignment_member_token": 392,
+    "return_jump_offset": 406,
+    "distance_limit": "This early branch does not establish conventional distance falloff; observed 5HP is the game-provided base ammo damage in this path"
+  }
+}

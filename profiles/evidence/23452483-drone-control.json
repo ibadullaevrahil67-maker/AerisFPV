@@ -1,0 +1,483 @@
+{
+  "exe_sha256": "b9ccb018c5685fd35b31caa819cfc74e6264ed8cce9b63c4179cdaa71120f38e",
+  "method": "ReadProcessMemory only; no injection, writes, native calls or input",
+  "local_role_during_audit": 3,
+  "world_settings_observed": {
+    "WorldGravityZ": -980.0,
+    "GlobalGravityZ": 0.0
+  },
+  "level_field": {
+    "offset": 688,
+    "size": 8,
+    "kind": "ObjectProperty"
+  },
+  "class_fields": {
+    "BP_Drone_FPV_C": {
+      "size": 1352,
+      "fields": {
+        "RotationRate": {
+          "offset": 1192,
+          "size": 24,
+          "kind": "StructProperty"
+        },
+        "Linear  Damping": {
+          "offset": 1256,
+          "size": 4,
+          "kind": "FloatProperty"
+        }
+      }
+    },
+    "WorldSettings": {
+      "size": 1240,
+      "fields": {
+        "bWorldGravitySet": {
+          "offset": 694,
+          "size": 1,
+          "kind": "BoolProperty",
+          "mask": 1
+        },
+        "WorldGravityZ": {
+          "offset": 816,
+          "size": 4,
+          "kind": "FloatProperty"
+        }
+      }
+    },
+    "Level": {
+      "fields": {
+        "WorldSettings": {
+          "offset": 688,
+          "size": 8,
+          "kind": "ObjectProperty"
+        }
+      }
+    }
+  },
+  "contract": {
+    "qualified_functions": [
+      {
+        "exec_rva": 22894752,
+        "flags": 134350848,
+        "parms": 1,
+        "size": 4,
+        "prefix": "48895c240848896c2410488974241857",
+        "script_bytes": 36,
+        "function": "BP_Drone_FPV_C.ReceiveTick",
+        "parameters": [
+          {
+            "name": "DeltaSeconds",
+            "offset": 0,
+            "size": 4,
+            "kind": "FloatProperty"
+          }
+        ]
+      },
+      {
+        "exec_rva": 22894752,
+        "flags": 8421377,
+        "parms": 1,
+        "size": 4,
+        "prefix": "48895c240848896c2410488974241857",
+        "script_bytes": 6272,
+        "function": "BP_Drone_FPV_C.ExecuteUbergraph_BP_Drone_FPV",
+        "parameters": [
+          {
+            "name": "EntryPoint",
+            "offset": 0,
+            "size": 4,
+            "kind": "IntProperty"
+          }
+        ]
+      },
+      {
+        "exec_rva": 59457152,
+        "flags": 75629571,
+        "parms": 2,
+        "size": 32,
+        "prefix": "48895c240848896c2418488974242057",
+        "script_bytes": 0,
+        "function": "PrimitiveComponent.GetPhysicsLinearVelocity",
+        "parameters": [
+          {
+            "name": "BoneName",
+            "offset": 0,
+            "size": 8,
+            "kind": "NameProperty"
+          },
+          {
+            "name": "ReturnValue",
+            "offset": 8,
+            "size": 24,
+            "kind": "StructProperty"
+          }
+        ]
+      },
+      {
+        "exec_rva": 59473728,
+        "flags": 75629569,
+        "parms": 3,
+        "size": 36,
+        "prefix": "48895c2418565741564883ec60488bda",
+        "script_bytes": 0,
+        "function": "PrimitiveComponent.SetPhysicsAngularVelocityInDegrees",
+        "parameters": [
+          {
+            "name": "NewAngVel",
+            "offset": 0,
+            "size": 24,
+            "kind": "StructProperty"
+          },
+          {
+            "name": "bAddToCurrent",
+            "offset": 24,
+            "size": 1,
+            "kind": "BoolProperty"
+          },
+          {
+            "name": "BoneName",
+            "offset": 28,
+            "size": 8,
+            "kind": "NameProperty"
+          }
+        ]
+      },
+      {
+        "exec_rva": 59458592,
+        "flags": 1409418242,
+        "parms": 1,
+        "size": 1,
+        "prefix": "40534883ec20488b42204533c94885c0",
+        "script_bytes": 0,
+        "function": "PrimitiveComponent.IsGravityEnabled",
+        "parameters": [
+          {
+            "name": "ReturnValue",
+            "offset": 0,
+            "size": 1,
+            "kind": "BoolProperty"
+          }
+        ]
+      },
+      {
+        "exec_rva": 59448288,
+        "flags": 75629570,
+        "parms": 3,
+        "size": 33,
+        "prefix": "48895c24184889742420574883ec6048",
+        "script_bytes": 0,
+        "function": "PrimitiveComponent.AddForce",
+        "parameters": [
+          {
+            "name": "Force",
+            "offset": 0,
+            "size": 24,
+            "kind": "StructProperty"
+          },
+          {
+            "name": "BoneName",
+            "offset": 24,
+            "size": 8,
+            "kind": "NameProperty"
+          },
+          {
+            "name": "bAccelChange",
+            "offset": 32,
+            "size": 1,
+            "kind": "BoolProperty"
+          }
+        ]
+      },
+      {
+        "exec_rva": 65689536,
+        "flags": 79832067,
+        "parms": 14,
+        "size": 409,
+        "prefix": "48895c24084c89442418555657415441",
+        "script_bytes": 0,
+        "function": "KismetSystemLibrary.SphereTraceSingleForObjects",
+        "parameters": [
+          {
+            "name": "WorldContextObject",
+            "offset": 0,
+            "size": 8,
+            "kind": "ObjectProperty"
+          },
+          {
+            "name": "Start",
+            "offset": 8,
+            "size": 24,
+            "kind": "StructProperty"
+          },
+          {
+            "name": "End",
+            "offset": 32,
+            "size": 24,
+            "kind": "StructProperty"
+          },
+          {
+            "name": "Radius",
+            "offset": 56,
+            "size": 4,
+            "kind": "FloatProperty"
+          },
+          {
+            "name": "ObjectTypes",
+            "offset": 64,
+            "size": 16,
+            "kind": "ArrayProperty"
+          },
+          {
+            "name": "bTraceComplex",
+            "offset": 80,
+            "size": 1,
+            "kind": "BoolProperty"
+          },
+          {
+            "name": "ActorsToIgnore",
+            "offset": 88,
+            "size": 16,
+            "kind": "ArrayProperty"
+          },
+          {
+            "name": "DrawDebugType",
+            "offset": 104,
+            "size": 1,
+            "kind": "ByteProperty"
+          },
+          {
+            "name": "OutHit",
+            "offset": 112,
+            "size": 256,
+            "kind": "StructProperty"
+          },
+          {
+            "name": "bIgnoreSelf",
+            "offset": 368,
+            "size": 1,
+            "kind": "BoolProperty"
+          },
+          {
+            "name": "TraceColor",
+            "offset": 372,
+            "size": 16,
+            "kind": "StructProperty"
+          },
+          {
+            "name": "TraceHitColor",
+            "offset": 388,
+            "size": 16,
+            "kind": "StructProperty"
+          },
+          {
+            "name": "DrawTime",
+            "offset": 404,
+            "size": 4,
+            "kind": "FloatProperty"
+          },
+          {
+            "name": "ReturnValue",
+            "offset": 408,
+            "size": 1,
+            "kind": "BoolProperty"
+          }
+        ]
+      }
+    ],
+    "force_vtable_offset": 1816,
+    "force_rva": 68549072,
+    "force_prefix": "48895c241048897424204c8944241855574156488d6c24b94881ecb000000049",
+    "force_thunk_call_rva": 59448560,
+    "force_thunk_call_hex": "ff9018070000",
+    "class_default_object_offset": 272,
+    "max_speed_mps": 40,
+    "object_queries": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ]
+  },
+  "graph_refs": [
+    {
+      "function": "KismetSystemLibrary.DelayUntilNextTick",
+      "byte": 5573
+    },
+    {
+      "function": "KismetSystemLibrary.IsDedicatedServer",
+      "byte": 3861
+    },
+    {
+      "function": "KismetSystemLibrary.IsValid",
+      "byte": 2363
+    },
+    {
+      "function": "SceneComponent.GetForwardVector",
+      "byte": 3562
+    },
+    {
+      "function": "SceneComponent.GetUpVector",
+      "byte": 4606
+    },
+    {
+      "function": "PrimitiveComponent.SetPhysicsAngularVelocityInDegrees",
+      "byte": 859
+    },
+    {
+      "function": "Actor.FlushNetDormancy",
+      "byte": 423
+    },
+    {
+      "function": "Actor.GetOwner",
+      "byte": 2938
+    },
+    {
+      "function": "Actor.GetTransform",
+      "byte": 1201
+    },
+    {
+      "function": "AudioComponent.SetVolumeMultiplier",
+      "byte": 4182
+    },
+    {
+      "function": "CurveFloat.GetFloatValue",
+      "byte": 4817
+    },
+    {
+      "function": "GameplayStatics.BeginDeferredActorSpawnFromClass",
+      "byte": 5844
+    },
+    {
+      "function": "GameplayStatics.FinishSpawningActor",
+      "byte": 5991
+    },
+    {
+      "function": "GameplayStatics.GetPlayerController",
+      "byte": 2958
+    },
+    {
+      "function": "KismetMathLibrary.Add_IntInt",
+      "byte": 109
+    },
+    {
+      "function": "KismetMathLibrary.BreakVector",
+      "byte": 1211
+    },
+    {
+      "function": "KismetMathLibrary.clamp",
+      "byte": 2805
+    },
+    {
+      "function": "KismetMathLibrary.Conv_ByteToDouble",
+      "byte": 451
+    },
+    {
+      "function": "KismetMathLibrary.Conv_DoubleToVector",
+      "byte": 3503
+    },
+    {
+      "function": "KismetMathLibrary.Conv_IntToByte",
+      "byte": 2852
+    },
+    {
+      "function": "KismetMathLibrary.Divide_DoubleDouble",
+      "byte": 488
+    },
+    {
+      "function": "KismetMathLibrary.Dot_VectorVector",
+      "byte": 4970
+    },
+    {
+      "function": "KismetMathLibrary.EqualEqual_ObjectObject",
+      "byte": 2984
+    },
+    {
+      "function": "KismetMathLibrary.FClamp",
+      "byte": 2514
+    },
+    {
+      "function": "KismetMathLibrary.FInterpTo",
+      "byte": 3763
+    },
+    {
+      "function": "KismetMathLibrary.MakeTransform",
+      "byte": 5749
+    },
+    {
+      "function": "KismetMathLibrary.MakeVector",
+      "byte": 1505
+    },
+    {
+      "function": "KismetMathLibrary.Multiply_DoubleDouble",
+      "byte": 1275
+    },
+    {
+      "function": "KismetMathLibrary.Multiply_VectorVector",
+      "byte": 3590
+    },
+    {
+      "function": "KismetMathLibrary.MultiplyMultiply_FloatFloat",
+      "byte": 3273
+    },
+    {
+      "function": "KismetMathLibrary.round",
+      "byte": 2768
+    },
+    {
+      "function": "KismetMathLibrary.TransformDirection",
+      "byte": 1560
+    },
+    {
+      "function": "NetPushModelHelpers.MarkPropertyDirtyFromRepIndex",
+      "byte": 543
+    },
+    {
+      "function": "EnhancedInputLibrary.Conv_InputActionValueToAxis1D",
+      "byte": 591
+    },
+    {
+      "function": "EnhancedInputLibrary.GetBoundActionValue",
+      "byte": 2439
+    },
+    {
+      "function": "BP_Drone_Base_C.ReceiveDestroyed",
+      "byte": 5543
+    },
+    {
+      "function": "BP_Drone_Base_C.ReceiveBeginPlay",
+      "byte": 3841
+    },
+    {
+      "function": "BP_Drone_Base_C.ReceiveTick",
+      "byte": 2895
+    },
+    {
+      "function": "BP_Drone_Base_C.Disconnect",
+      "byte": 5623
+    },
+    {
+      "function": "BP_Drone_Base_C.ClientPossessed",
+      "byte": 6255
+    },
+    {
+      "function": "BP_Drone_Base_C.SetupCamera",
+      "byte": 5721
+    }
+  ],
+  "limits": "Metadata and native code only. No flight/arrival/network acceptance claimed.",
+  "hit_result_fields": {
+    "Time": {
+      "offset": 4,
+      "size": 4
+    },
+    "Distance": {
+      "offset": 8,
+      "size": 4
+    },
+    "bBlockingHit": {
+      "offset": 173,
+      "size": 1
+    }
+  }
+}

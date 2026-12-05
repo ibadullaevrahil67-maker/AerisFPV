@@ -1,0 +1,158 @@
+{
+  "source_revision": "c75b5aa0f0cde344add790ef3db50cf6e46e743f",
+  "clean_build_command": ".\\build.ps1 -BuildDirectory build\\recovery-release -Package",
+  "build_exit": 0,
+  "ctest_passed": 16,
+  "ctest_total": 16,
+  "ctest_seconds": 10.05,
+  "native_guidance_checks": 11212,
+  "native_abi_passed": true,
+  "native_models": [
+    {
+      "arrival_seconds": 4.6,
+      "collisions": 0,
+      "scene": "building"
+    },
+    {
+      "arrival_seconds": 6.383333333333334,
+      "collisions": 0,
+      "scene": "roof_from_above"
+    },
+    {
+      "arrival_seconds": 2.033333333333333,
+      "collisions": 0,
+      "scene": "terminal"
+    }
+  ],
+  "native_recovery_models": [
+    {
+      "arrival_seconds": 9.616666666666667,
+      "collisions": 0,
+      "final_mode": "direct",
+      "max_probes": 30,
+      "scene": "gate_opens_to_side_route"
+    },
+    {
+      "arrival_seconds": 4.083333333333333,
+      "collisions": 0,
+      "final_mode": "direct",
+      "max_probes": 25,
+      "scene": "wall_contact"
+    },
+    {
+      "arrival_seconds": 2.183333333333333,
+      "collisions": 0,
+      "final_mode": "direct",
+      "max_probes": 6,
+      "scene": "target_near_wall"
+    },
+    {
+      "arrival_seconds": 7.066666666666666,
+      "collisions": 0,
+      "final_mode": "direct",
+      "max_probes": 30,
+      "scene": "building_door"
+    },
+    {
+      "arrival_seconds": 12.433333333333334,
+      "collisions": 0,
+      "final_mode": "direct",
+      "max_probes": 30,
+      "scene": "roofed_dead_end_exit"
+    },
+    {
+      "arrival_seconds": null,
+      "collisions": 0,
+      "final_mode": "unreachable",
+      "max_probes": 24,
+      "scene": "sealed_room"
+    },
+    {
+      "final_distance_cm": 0.02024498998287072,
+      "scene": "shallow_contact_then_resume"
+    }
+  ],
+  "actual_owned_bridge_recovery": {
+    "actual_owned_child_loads": 3,
+    "checks": 20,
+    "scope": "callbacks_and_actual_frida_recovery_owned_child_no_game_access"
+  },
+  "other_checks": {
+    "core": null,
+    "adapter": 72,
+    "agent": null,
+    "drone": 3197,
+    "component": 21
+  },
+  "portable": {
+    "archive": "C:\\Users\\levitant\\Documents\\Codex\\2026-10-30\\c-users-levitant-documents-codex-2026\\outputs\\Aeris-FPV\\dist\\AerisFPV-0.2.9-c75b5aa0f0cd-portable.zip",
+    "bytes": 36775709,
+    "sha256": "6ED2DF67D02630B6EFDCC926870C27447A253951DC479D0029186551FE49709D",
+    "exe_sha256": "91D930BDFEEBACF1619E9ACC4AB28E131DF0A5AF2EF660F88E9E77FD636A8A43",
+    "source_revision": "c75b5aa0f0cde344add790ef3db50cf6e46e743f",
+    "entries": [
+      "AerisFPV.exe",
+      "build-manifest.json",
+      "THIRD_PARTY_NOTICES.md",
+      "frida-COPYING",
+      "nlohmann-LICENSE.MIT",
+      "START_HERE_RU.txt"
+    ],
+    "crc_verified": true
+  },
+  "automatic_probe": {
+    "command": "dist/AerisFPV-0.2.9-c75b5aa0f0cd/AerisFPV.exe --probe 3 --root build/recovery-automatic-probe",
+    "exit": 0,
+    "state": "ready",
+    "game_pid": 30744,
+    "valid_samples": 123,
+    "invalid_samples": 1,
+    "connection": {
+      "candidates": 2,
+      "incompatible": 0,
+      "mode": "automatic",
+      "qualified": 1,
+      "unreadable": 1
+    },
+    "gameplay": false
+  },
+  "desktop_install": {
+    "installed": "C:\\Users\\levitant\\Desktop\\AerisFPV\\AerisFPV.exe",
+    "source_revision": "c75b5aa0f0cde344add790ef3db50cf6e46e743f",
+    "exe_sha256": "91D930BDFEEBACF1619E9ACC4AB28E131DF0A5AF2EF660F88E9E77FD636A8A43",
+    "shortcut": "C:\\Users\\levitant\\Desktop\\Aeris FPV.lnk",
+    "arguments": "--verbose",
+    "backup": "C:\\Users\\levitant\\Documents\\Codex\\2026-10-30\\c-users-levitant-documents-codex-2026\\outputs\\Aeris-FPV\\work\\recovery-delivery\\desktop-before-c75b5aa0f0cd",
+    "portable_smoke_exit": 0
+  },
+  "normal_runtime": {
+    "application_pid": 30192,
+    "arguments": "--verbose",
+    "started_utc": "2026-11-01T18:38:29.6170131Z",
+    "snapshot_utc": "2026-11-01T18:38:31.788Z",
+    "build": "0.2.9-c75b5aa0f0cd",
+    "state": "ready",
+    "reason": "controlled_soldier_unavailable",
+    "game_pid": 30744,
+    "gameplay": false,
+    "connection": {
+      "candidates": 2,
+      "incompatible": 0,
+      "mode": "automatic",
+      "qualified": 1,
+      "unreadable": 1
+    },
+    "qualified_function_count": 28,
+    "intentions": {
+      "fly": false,
+      "god": false,
+      "infinite_ammo": false,
+      "silent": false,
+      "speed": false
+    },
+    "runtime_start_only_not_flight": true
+  },
+  "gameplay_acceptance": "pending_user_and_friend",
+  "gui_automation_used": false,
+  "autonomous_gameplay_input_or_flight": false
+}

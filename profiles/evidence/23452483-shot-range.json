@@ -1,0 +1,19 @@
+{
+  "exe_sha256": "b9ccb018c5685fd35b31caa819cfc74e6264ed8cce9b63c4179cdaa71120f38e",
+  "method": "ReadProcessMemory; live FProperty and graph pointer references; no writes/calls",
+  "field": {
+    "owner": "GA_WeaponFire_C",
+    "name": "TraceMaxDistance",
+    "offset": 1168,
+    "kind": "FloatProperty",
+    "size": 4
+  },
+  "graph": "GA_WeaponFire_C.ExecuteUbergraph_GA_WeaponFire",
+  "script_bytes": 7007,
+  "field_references": [
+    2430,
+    2934
+  ],
+  "observed_owned_AK12_range_cm": 10000,
+  "limit": "Client field and engine trace construction; server acceptance of a longer shot is not established by reflection."
+}

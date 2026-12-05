@@ -1,0 +1,209 @@
+{
+  "initial_head": "5bff2fe79950a687fb25dbb4a32d4bbb0e254b12",
+  "backup": "C:\\Users\\levitant\\Documents\\Codex\\2026-10-30\\c-users-levitant-documents-codex-2026\\outputs\\Aeris-FPV\\work\\install-attack-20261102T174749Z\\desktop-before",
+  "old_hashes": {
+    "AerisFPV.exe": "0B9BF13FE8D6991DE4EE70E381CA10C210BF91D852230D6D8253B8BBCE8A7A42",
+    "build-manifest.json": "9BD7A7369538B03D239D50B604FB9FC30D9E9050B0198DEF83FC0484A77EF701",
+    "frida-COPYING": "5EA1544B51A28BC823B03159190D4108F9FB4F4EF912389F5137C6D295E175B2",
+    "nlohmann-LICENSE.MIT": "C0D068392EA65358B798B8C165103560F06E9E3B38C4AB4E2D8810A7B931AF86",
+    "START_HERE_RU.txt": "960861A047B5B20F6863DA72D72AE9A5DC53A7650C87F1DEA12954EB03E99C34",
+    "THIRD_PARTY_NOTICES.md": "CD6DE64F932858EE1F7652111299CD19854D85847755C9487498210E7EE41DD4"
+  },
+  "config_backed_up": true,
+  "config_unchanged_before_launch": true,
+  "new_build": "0.2.9-a6ba6e5ccf16",
+  "source_revision": "a6ba6e5ccf166ce37bc8974bb6ce67b70bc97671",
+  "installed_exe_sha256": "CBE2A99F325DEE430CCFF5F652AB8D3D8701D55C172FFE8045F2B833DA2FBDA4",
+  "cim_before_install": [
+    {
+      "ProcessId": 30096,
+      "Name": "FPVKamikazeDrone.exe",
+      "ExecutablePath": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\FPVKamikazeDrone\\FPVKamikazeDrone.exe",
+      "CommandLine": "\"C:\\Program Files (x86)\\Steam\\steamapps\\common\\FPVKamikazeDrone\\FPVKamikazeDrone.exe\""
+    },
+    {
+      "ProcessId": 17824,
+      "Name": "FPVKamikazeDrone-Win64-Shipping.exe",
+      "ExecutablePath": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\FPVKamikazeDrone\\FPVKamikazeDrone\\Binaries\\Win64\\FPVKamikazeDrone-Win64-Shipping.exe",
+      "CommandLine": "\"C:\\Program Files (x86)\\Steam\\steamapps\\common\\FPVKamikazeDrone\\FPVKamikazeDrone\\Binaries\\Win64\\FPVKamikazeDrone-Win64-Shipping.exe\" FPVKamikazeDrone "
+    }
+  ],
+  "old_aeris_present": false,
+  "old_process_shutdown_required": false,
+  "game_closed": false,
+  "gui_automation_used": false,
+  "build_or_ctest_rerun": false,
+  "install_verified": true,
+  "utc": "2026-11-02T17:47:50.218170+00:00",
+  "launch_command": "Start-Process -FilePath C:\\Users\\levitant\\Desktop\\AerisFPV\\AerisFPV.exe -ArgumentList --verbose -WorkingDirectory C:\\Users\\levitant\\Desktop\\AerisFPV -WindowStyle Hidden -PassThru",
+  "launch_pid": 27208,
+  "single_interactive_instance_verified": true,
+  "cim_after_launch": [
+    {
+      "ProcessId": 30096,
+      "Name": "FPVKamikazeDrone.exe",
+      "ExecutablePath": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\FPVKamikazeDrone\\FPVKamikazeDrone.exe",
+      "CommandLine": "\"C:\\Program Files (x86)\\Steam\\steamapps\\common\\FPVKamikazeDrone\\FPVKamikazeDrone.exe\""
+    },
+    {
+      "ProcessId": 17824,
+      "Name": "FPVKamikazeDrone-Win64-Shipping.exe",
+      "ExecutablePath": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\FPVKamikazeDrone\\FPVKamikazeDrone\\Binaries\\Win64\\FPVKamikazeDrone-Win64-Shipping.exe",
+      "CommandLine": "\"C:\\Program Files (x86)\\Steam\\steamapps\\common\\FPVKamikazeDrone\\FPVKamikazeDrone\\Binaries\\Win64\\FPVKamikazeDrone-Win64-Shipping.exe\" FPVKamikazeDrone "
+    },
+    {
+      "ProcessId": 27208,
+      "Name": "AerisFPV.exe",
+      "ExecutablePath": "C:\\Users\\levitant\\Desktop\\AerisFPV\\AerisFPV.exe",
+      "CommandLine": "\"C:\\Users\\levitant\\Desktop\\AerisFPV\\AerisFPV.exe\" --verbose"
+    }
+  ],
+  "first_snapshot": {
+    "utc": "2026-11-02T17:47:51.789Z",
+    "state": "data_lost",
+    "reason": "camera_stale_or_acquisition_slow",
+    "game_pid": 17824,
+    "gameplay": false,
+    "gameplay_reason": "game_state_or_local_owner_not_qualified",
+    "server_authority": false,
+    "functions": 28,
+    "connection": {
+      "candidates": 1,
+      "incompatible": 0,
+      "mode": "automatic",
+      "qualified": 1,
+      "unreadable": 0
+    },
+    "requested": {
+      "fly": false,
+      "god": false,
+      "infinite_ammo": false,
+      "silent": false,
+      "speed": false
+    },
+    "local_drone_ready": false
+  },
+  "latest_snapshot": {
+    "utc": "2026-11-02T17:48:15.964Z",
+    "state": "ready",
+    "reason": "",
+    "game_pid": 17824,
+    "gameplay": true,
+    "gameplay_reason": "qualified_FPVGameState_begun_play",
+    "server_authority": false,
+    "functions": 27,
+    "connection": {
+      "candidates": 1,
+      "incompatible": 0,
+      "mode": "automatic",
+      "qualified": 1,
+      "unreadable": 0
+    },
+    "requested": {
+      "fly": false,
+      "god": false,
+      "infinite_ammo": false,
+      "silent": false,
+      "speed": false
+    },
+    "local_drone_ready": false
+  },
+  "runtime_event_counts": {
+    "startup": 1,
+    "renderer": 13,
+    "context_changed_effects_suspended": 8,
+    "snapshot": 25,
+    "menu_opened": 1,
+    "menu_focus_return": 1,
+    "menu_closed": 1,
+    "agent_loaded": 1,
+    "obstacle_trace_capability": 1,
+    "drone_capability": 1,
+    "agent_ready": 1,
+    "movement_mode_changed": 3,
+    "agent_status": 2
+  },
+  "startup_fault_events": [],
+  "observed_builds": [
+    "0.2.9-a6ba6e5ccf16"
+  ],
+  "effects_enabled_by_assistant": false,
+  "gameplay_acceptance": "pending user flight",
+  "runtime_observed_utc": "2026-11-02T17:48:16.439164+00:00",
+  "agent_startup_events": [
+    {
+      "application_pid": 27208,
+      "build": "0.2.9-a6ba6e5ccf16",
+      "data": {
+        "generation": 8,
+        "pid": 17824
+      },
+      "event": "agent_loaded",
+      "utc": "2026-11-02T17:48:14.512Z"
+    },
+    {
+      "application_pid": 27208,
+      "build": "0.2.9-a6ba6e5ccf16",
+      "data": {
+        "event": "drone_capability",
+        "network": "native_SmoothSync_unchanged",
+        "ready": true,
+        "scope": "owned_original_physics_tick"
+      },
+      "event": "drone_capability",
+      "utc": "2026-11-02T17:48:14.536Z"
+    },
+    {
+      "application_pid": 27208,
+      "build": "0.2.9-a6ba6e5ccf16",
+      "data": {
+        "event": "agent_ready",
+        "implementation": "exact-build-script-return-and-movement-hooks",
+        "movement_observers": [
+          "Character.ClientAdjustPosition",
+          "Character.ClientMoveResponsePacked",
+          "Character.ClientVeryShortAdjustPosition"
+        ]
+      },
+      "event": "agent_ready",
+      "utc": "2026-11-02T17:48:14.537Z"
+    },
+    {
+      "application_pid": 27208,
+      "build": "0.2.9-a6ba6e5ccf16",
+      "data": {
+        "generation": 10,
+        "pid": 17824
+      },
+      "event": "agent_loaded",
+      "utc": "2026-11-02T17:48:51.214Z"
+    },
+    {
+      "application_pid": 27208,
+      "build": "0.2.9-a6ba6e5ccf16",
+      "data": {
+        "event": "drone_capability",
+        "network": "native_SmoothSync_unchanged",
+        "ready": true,
+        "scope": "owned_original_physics_tick"
+      },
+      "event": "drone_capability",
+      "utc": "2026-11-02T17:48:51.256Z"
+    },
+    {
+      "application_pid": 27208,
+      "build": "0.2.9-a6ba6e5ccf16",
+      "data": {
+        "event": "agent_ready",
+        "implementation": "exact-build-script-return-and-movement-hooks",
+        "movement_observers": [
+          "Character.ClientAdjustPosition",
+          "Character.ClientMoveResponsePacked",
+          "Character.ClientVeryShortAdjustPosition"
+        ]
+      },
+      "event": "agent_ready",
+      "utc": "2026-11-02T17:48:51.257Z"
+    }
+  ]
+}

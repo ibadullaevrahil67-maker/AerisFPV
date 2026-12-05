@@ -1,0 +1,202 @@
+{
+  "build_tested": "0.2.8-8db0a2b7adfb",
+  "game_build_id": "23452483",
+  "user_result": "User reports no penetration through ground/walls",
+  "observation": "Read-only Frida observer of user firing, no injected game inputs or calls. FFrame out-param records matched actual FProperty pointers; raw-locals first attempt was inconclusive and is not used as proof.",
+  "qualified_fields": [
+    {
+      "name": "HitResult",
+      "offset": 0,
+      "size": 256,
+      "flags": "0x48000196"
+    },
+    {
+      "name": "bIgnoreObstacles",
+      "offset": 296,
+      "size": 1,
+      "flags": "0x40000294"
+    },
+    {
+      "name": "__WorldContext",
+      "offset": 320,
+      "size": 8,
+      "flags": "0x294"
+    },
+    {
+      "name": "bHasValidTarget",
+      "offset": 328,
+      "size": 1,
+      "flags": "0x40000380"
+    },
+    {
+      "name": "Damage",
+      "offset": 592,
+      "size": 8,
+      "flags": "0x40000380"
+    }
+  ],
+  "bone_name_20302": "Head",
+  "records": [
+    {
+      "utc": "2026-10-31T12:16:51.186103+00:00",
+      "reference_chain_offset": 128,
+      "blocking": true,
+      "hit_reference_index": 112010,
+      "hit_reference_serial": 52202,
+      "hit_component_index": 112010,
+      "bone_index": 0,
+      "ignore_obstacles": 0,
+      "delivery": 0,
+      "post_locals_valid_target": 0,
+      "post_locals_damage": 0
+    },
+    {
+      "utc": "2026-10-31T12:16:51.329922+00:00",
+      "reference_chain_offset": 128,
+      "blocking": true,
+      "hit_reference_index": 112033,
+      "hit_reference_serial": 52179,
+      "hit_component_index": 112033,
+      "bone_index": 0,
+      "ignore_obstacles": 0,
+      "delivery": 0,
+      "post_locals_valid_target": 0,
+      "post_locals_damage": 0
+    },
+    {
+      "utc": "2026-10-31T12:16:51.538545+00:00",
+      "reference_chain_offset": 128,
+      "blocking": true,
+      "hit_reference_index": 112033,
+      "hit_reference_serial": 52179,
+      "hit_component_index": 112033,
+      "bone_index": 0,
+      "ignore_obstacles": 0,
+      "delivery": 0,
+      "post_locals_valid_target": 0,
+      "post_locals_damage": 0
+    },
+    {
+      "utc": "2026-10-31T12:16:51.899683+00:00",
+      "reference_chain_offset": 128,
+      "blocking": true,
+      "hit_reference_index": 112033,
+      "hit_reference_serial": 52179,
+      "hit_component_index": 112033,
+      "bone_index": 0,
+      "ignore_obstacles": 0,
+      "delivery": 0,
+      "post_locals_valid_target": 0,
+      "post_locals_damage": 0
+    },
+    {
+      "utc": "2026-10-31T12:16:52.082776+00:00",
+      "reference_chain_offset": 128,
+      "blocking": true,
+      "hit_reference_index": 127241,
+      "hit_reference_serial": 115428,
+      "hit_component_index": 127241,
+      "bone_index": 20302,
+      "ignore_obstacles": 0,
+      "delivery": 0,
+      "post_locals_valid_target": 1,
+      "post_locals_damage": 4.95
+    },
+    {
+      "utc": "2026-10-31T12:16:53.334938+00:00",
+      "reference_chain_offset": 128,
+      "blocking": true,
+      "hit_reference_index": 112033,
+      "hit_reference_serial": 52179,
+      "hit_component_index": 112033,
+      "bone_index": 0,
+      "ignore_obstacles": 0,
+      "delivery": 0,
+      "post_locals_valid_target": 0,
+      "post_locals_damage": 0
+    },
+    {
+      "utc": "2026-10-31T12:16:53.493712+00:00",
+      "reference_chain_offset": 128,
+      "blocking": true,
+      "hit_reference_index": 112033,
+      "hit_reference_serial": 52179,
+      "hit_component_index": 112033,
+      "bone_index": 0,
+      "ignore_obstacles": 0,
+      "delivery": 0,
+      "post_locals_valid_target": 0,
+      "post_locals_damage": 0
+    },
+    {
+      "utc": "2026-10-31T12:16:53.641289+00:00",
+      "reference_chain_offset": 128,
+      "blocking": true,
+      "hit_reference_index": 112033,
+      "hit_reference_serial": 52179,
+      "hit_component_index": 112033,
+      "bone_index": 0,
+      "ignore_obstacles": 0,
+      "delivery": 0,
+      "post_locals_valid_target": 0,
+      "post_locals_damage": 0
+    },
+    {
+      "utc": "2026-10-31T12:16:53.787576+00:00",
+      "reference_chain_offset": 128,
+      "blocking": true,
+      "hit_reference_index": 112033,
+      "hit_reference_serial": 52179,
+      "hit_component_index": 112033,
+      "bone_index": 0,
+      "ignore_obstacles": 0,
+      "delivery": 0,
+      "post_locals_valid_target": 0,
+      "post_locals_damage": 0
+    },
+    {
+      "utc": "2026-10-31T12:16:56.106986+00:00",
+      "reference_chain_offset": 128,
+      "blocking": true,
+      "hit_reference_index": 127241,
+      "hit_reference_serial": 115428,
+      "hit_component_index": 127241,
+      "bone_index": 20302,
+      "ignore_obstacles": 0,
+      "delivery": 0,
+      "post_locals_valid_target": 1,
+      "post_locals_damage": 4.95
+    },
+    {
+      "utc": "2026-10-31T12:16:58.275818+00:00",
+      "reference_chain_offset": 128,
+      "blocking": true,
+      "hit_reference_index": 112010,
+      "hit_reference_serial": 52202,
+      "hit_component_index": 112010,
+      "bone_index": 0,
+      "ignore_obstacles": 0,
+      "delivery": 0,
+      "post_locals_valid_target": 0,
+      "post_locals_damage": 0
+    },
+    {
+      "utc": "2026-10-31T12:16:59.662967+00:00",
+      "reference_chain_offset": 128,
+      "blocking": true,
+      "hit_reference_index": 127044,
+      "hit_reference_serial": 115513,
+      "hit_component_index": 127044,
+      "bone_index": 20302,
+      "ignore_obstacles": 0,
+      "delivery": 0,
+      "post_locals_valid_target": 1,
+      "post_locals_damage": 4.95
+    }
+  ],
+  "limits": [
+    "Client damage calculation is not server-confirmed damage.",
+    "bIgnoreObstacles false is a real observed value; it is not proof of the entire server failure cause.",
+    "User gave explicit screen-observation permission; only sky.get_window_state was used, no inputs."
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "scope": "user-requested interactive launch, no movement or flight experiment",
+  "build": "0.2.9-c77b7e89e12b",
+  "source_revision": "c77b7e89e12b65edb153ffa1f6e7bac8319834d7",
+  "exe_sha256": "E798306026D662795BA4049CE903BB571F5A5B86FD5EA6FFB2779355D1E3741F",
+  "aeris_pid": 23236,
+  "qualified_game_pid": 20268,
+  "unqualified_shipping_pid_ignored": 9884,
+  "probe": {
+    "command": "dist/AerisFPV-0.2.9-c77b7e89e12b/AerisFPV.exe --pid 20268 --probe 2 --root build/start-c77b-probe-20261101",
+    "exit_code": 0,
+    "state": "ready",
+    "valid_samples": 66,
+    "invalid_samples": 1,
+    "qualified_function_count": 28,
+    "gameplay": true
+  },
+  "launch": {
+    "command": "Start-Process -FilePath dist/AerisFPV-0.2.9-c77b7e89e12b/AerisFPV.exe -ArgumentList @('--pid','20268','--verbose') -WorkingDirectory <repo> -WindowStyle Hidden -PassThru",
+    "launch_utc": "2026-11-01T17:15:05.9334788Z",
+    "single_interactive_instance_verified": true
+  },
+  "observed_snapshot": {
+    "utc": "2026-11-01T17:15:09.028Z",
+    "state": "ready",
+    "gameplay": true,
+    "qualified_function_count": 28,
+    "reason": "",
+    "requested": {
+      "silent": false,
+      "fly": false,
+      "speed": false,
+      "god": false,
+      "infinite_ammo": false
+    }
+  },
+  "renderer_or_new_flight_acceptance_claimed": false,
+  "tests_or_build_rerun": false,
+  "code_changed": false,
+  "gui_automation_used": false
+}

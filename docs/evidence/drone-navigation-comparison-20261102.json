@@ -1,0 +1,109 @@
+{
+  "scope": "Node collision model; no UE/gameplay or native trace timing claim",
+  "baseline_revision": "e70e320",
+  "samples": 5,
+  "baseline": {
+    "median_ms": 173.77429999999998,
+    "reports": [
+      {
+        "scene": "gate_opens_to_side_route",
+        "arrival_seconds": 9.616666666666667,
+        "collisions": 0,
+        "max_probes": 30,
+        "final_mode": "direct"
+      },
+      {
+        "scene": "wall_contact",
+        "arrival_seconds": 4.083333333333333,
+        "collisions": 0,
+        "max_probes": 25,
+        "final_mode": "direct"
+      },
+      {
+        "scene": "target_near_wall",
+        "arrival_seconds": 2.183333333333333,
+        "collisions": 0,
+        "max_probes": 6,
+        "final_mode": "direct"
+      },
+      {
+        "scene": "building_door",
+        "arrival_seconds": 6.933333333333334,
+        "collisions": 0,
+        "max_probes": 30,
+        "final_mode": "direct"
+      },
+      {
+        "scene": "roofed_dead_end_exit",
+        "arrival_seconds": 11.116666666666667,
+        "collisions": 0,
+        "max_probes": 30,
+        "final_mode": "direct"
+      },
+      {
+        "scene": "sealed_room",
+        "arrival_seconds": null,
+        "collisions": 0,
+        "max_probes": 24,
+        "final_mode": "unreachable"
+      },
+      {
+        "scene": "shallow_contact_then_resume",
+        "final_distance_cm": 0.02024498998287072
+      }
+    ],
+    "probes": 27882
+  },
+  "current": {
+    "median_ms": 177.44799999999998,
+    "reports": [
+      {
+        "scene": "gate_opens_to_side_route",
+        "arrival_seconds": 9.616666666666667,
+        "collisions": 0,
+        "max_probes": 30,
+        "final_mode": "direct"
+      },
+      {
+        "scene": "wall_contact",
+        "arrival_seconds": 4.083333333333333,
+        "collisions": 0,
+        "max_probes": 25,
+        "final_mode": "direct"
+      },
+      {
+        "scene": "target_near_wall",
+        "arrival_seconds": 2.183333333333333,
+        "collisions": 0,
+        "max_probes": 6,
+        "final_mode": "direct"
+      },
+      {
+        "scene": "building_door",
+        "arrival_seconds": 5.266666666666667,
+        "collisions": 0,
+        "max_probes": 30,
+        "final_mode": "direct"
+      },
+      {
+        "scene": "roofed_dead_end_exit",
+        "arrival_seconds": 8.35,
+        "collisions": 0,
+        "max_probes": 30,
+        "final_mode": "direct"
+      },
+      {
+        "scene": "sealed_room",
+        "arrival_seconds": null,
+        "collisions": 0,
+        "max_probes": 24,
+        "final_mode": "unreachable"
+      },
+      {
+        "scene": "shallow_contact_then_resume",
+        "final_distance_cm": 0.02024498998287072
+      }
+    ],
+    "probes": 25224
+  }
+}

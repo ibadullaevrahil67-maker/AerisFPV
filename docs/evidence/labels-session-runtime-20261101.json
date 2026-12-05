@@ -1,0 +1,90 @@
+{
+  "build": "0.2.9-9d1ff493d136",
+  "source_revision": "9d1ff493d136992dcda5c12f54abdce8aed56761",
+  "exe_sha256": "A982262B15F2B8513B82302476A20F607740801FF6ED55D52662E1DCEAA7F76C",
+  "user_acceptance": {
+    "labels": "user confirmed: Всё видно правильно",
+    "next_match": "pending: потом проверю"
+  },
+  "observed_at_utc": "2026-11-01T11:47:05.515Z",
+  "last_snapshot": {
+    "state": "ready",
+    "pid": 25940,
+    "generation": 2,
+    "characters": 10,
+    "named_characters": 10,
+    "drone_operators": 6,
+    "server_authority": false,
+    "local_role": 2,
+    "qualified_function_count": 21
+  },
+  "latest_requested": {
+    "fly": false,
+    "god": false,
+    "infinite_ammo": false,
+    "silent": true,
+    "speed": false
+  },
+  "context_transitions": [
+    {
+      "utc": "2026-11-01T11:46:17.133Z",
+      "generation": 2,
+      "movement_intent_preserved": false,
+      "new_session": true,
+      "silent_intent_preserved": false,
+      "survival_intent_preserved": false
+    }
+  ],
+  "renderer": {
+    "backend": "aeris_d3d11_dcomp",
+    "camera_age_ms": 0.0989,
+    "capacity_timeouts": 0,
+    "capacity_wait_ms": 0.0009,
+    "device_errors": 0,
+    "entity_age_ms": 16.1962,
+    "late_camera_updates": 2128,
+    "presented": 2128,
+    "render_ms": 0.5866
+  },
+  "errors": {
+    "agent_error": 0,
+    "renderer_error": 0,
+    "script_error": 0,
+    "attach_error": 0
+  },
+  "probe": {
+    "acquisition_ms": 1.9804,
+    "build": "0.2.9-9d1ff493d136",
+    "camera_fov": 79.99999237060547,
+    "characters": 9,
+    "characters_before_filter": 13,
+    "correction_suspected": false,
+    "drone_operators": 1,
+    "game_build_id": "23452483",
+    "gameplay": true,
+    "gameplay_reason": "qualified_FPVGameState_begun_play",
+    "generation": 2,
+    "invalid_samples": 1,
+    "local_role": 2,
+    "local_team": 1,
+    "measurement_seconds": 1.0090179,
+    "movement_mode": 1,
+    "named_characters": 9,
+    "objectives": 5,
+    "objects": 105951,
+    "pid": 25940,
+    "position_speed_mps": 5.872807650758522,
+    "probe_only": true,
+    "projection_aspect": 1.3331547975540161,
+    "projection_axis": 0,
+    "qualified_function_count": 21,
+    "reason": "",
+    "rejected": {
+      "dead_or_downed": 5
+    },
+    "server_authority": false,
+    "state": "ready",
+    "valid_samples": 143,
+    "velocity_mps": 5.936898647071456
+  }
+}

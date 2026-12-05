@@ -1,0 +1,254 @@
+{
+  "scope": "offline source corrections; friend PC and in-game flight of new controller unverified",
+  "initial_head": "33474a2bd318",
+  "initial_git_clean": true,
+  "running_release_unchanged": "0.2.9-c772acecffe9",
+  "initial_aeris_pid": 33096,
+  "initial_game_pid": 31952,
+  "unqualified_shipping_pid": 9884,
+  "baseline_build": {
+    "command": ".\\build.ps1 -BuildDirectory build\\stability",
+    "exit_code": 0,
+    "ctest_passed": 12,
+    "seconds": 6.29
+  },
+  "reproduction_build": {
+    "command": ".\\build.ps1 -BuildDirectory build\\stability",
+    "exit_code": 1,
+    "ctest_failed": [
+      "windows_renderer",
+      "drone_guidance"
+    ],
+    "seconds": 2.8
+  },
+  "reproduction_errors": [
+    "A menu callback exception escaped the Win32 callback boundary",
+    "new obstacle brakes on next physics tick instead of cached clearance"
+  ],
+  "fixed_intermediate": {
+    "exit_code": 0,
+    "ctest_passed": 14,
+    "seconds": 6.76
+  },
+  "fixed_full_build": {
+    "command": ".\\build.ps1 -BuildDirectory build\\stability",
+    "exit_code": 0,
+    "ctest_passed": 15,
+    "seconds": 6.86
+  },
+  "component_checks": 15,
+  "bridge_lifecycle_checks": 7,
+  "core_checks": 103,
+  "adapter_checks": 66,
+  "session_checks": 56,
+  "instance_checks": 7,
+  "agent_checks": 151,
+  "survival_checks": 31,
+  "drone_checks": 3192,
+  "navigation": {
+    "checks": 14125,
+    "reports": [
+      {
+        "name": "open",
+        "hz": 30,
+        "arrival_seconds": 6.033333333333333,
+        "collisions": 0,
+        "max_probes": 6,
+        "mode_switches": 0,
+        "post_arrival_max_cm": 99.57994922936086,
+        "final_mode": "direct"
+      },
+      {
+        "name": "open",
+        "hz": 60,
+        "arrival_seconds": 6.033333333333333,
+        "collisions": 0,
+        "max_probes": 6,
+        "mode_switches": 0,
+        "post_arrival_max_cm": 99.38147261653648,
+        "final_mode": "direct"
+      },
+      {
+        "name": "open",
+        "hz": 120,
+        "arrival_seconds": 6.033333333333333,
+        "collisions": 0,
+        "max_probes": 6,
+        "mode_switches": 0,
+        "post_arrival_max_cm": 99.3450389989157,
+        "final_mode": "direct"
+      },
+      {
+        "name": "moving",
+        "hz": 60,
+        "arrival_seconds": 5.066666666666666,
+        "collisions": 0,
+        "max_probes": 6,
+        "mode_switches": 0,
+        "post_arrival_max_cm": 97.40614580831308,
+        "final_mode": "direct"
+      },
+      {
+        "name": "altitude",
+        "hz": 60,
+        "arrival_seconds": 3.95,
+        "collisions": 0,
+        "max_probes": 6,
+        "mode_switches": 0,
+        "post_arrival_max_cm": 99.06771869952479,
+        "final_mode": "direct"
+      },
+      {
+        "name": "behind_building",
+        "hz": 60,
+        "arrival_seconds": 4.6,
+        "collisions": 0,
+        "max_probes": 30,
+        "mode_switches": 5,
+        "post_arrival_max_cm": 96.35141782475067,
+        "final_mode": "direct"
+      },
+      {
+        "name": "under_roof",
+        "hz": 60,
+        "arrival_seconds": 4.916666666666667,
+        "collisions": 0,
+        "max_probes": 30,
+        "mode_switches": 9,
+        "post_arrival_max_cm": 97.88906499048299,
+        "final_mode": "direct"
+      },
+      {
+        "name": "narrow_corridor",
+        "hz": 60,
+        "arrival_seconds": 6.033333333333333,
+        "collisions": 0,
+        "max_probes": 6,
+        "mode_switches": 0,
+        "post_arrival_max_cm": 99.38147261653648,
+        "final_mode": "direct"
+      },
+      {
+        "name": "terminal_obstacle",
+        "hz": 60,
+        "arrival_seconds": 4.25,
+        "collisions": 0,
+        "max_probes": 30,
+        "mode_switches": 3,
+        "post_arrival_max_cm": 99.43863825037661,
+        "final_mode": "direct"
+      },
+      {
+        "name": "fast_terminal_obstacle",
+        "hz": 30,
+        "arrival_seconds": 5.3,
+        "collisions": 0,
+        "max_probes": 30,
+        "mode_switches": 3,
+        "post_arrival_max_cm": 93.52993991810405,
+        "final_mode": "direct"
+      },
+      {
+        "name": "fast_terminal_obstacle",
+        "hz": 60,
+        "arrival_seconds": 5.266666666666667,
+        "collisions": 0,
+        "max_probes": 30,
+        "mode_switches": 3,
+        "post_arrival_max_cm": 99.98048255648358,
+        "final_mode": "direct"
+      },
+      {
+        "name": "fast_terminal_obstacle",
+        "hz": 120,
+        "arrival_seconds": 5.258333333333334,
+        "collisions": 0,
+        "max_probes": 30,
+        "mode_switches": 3,
+        "post_arrival_max_cm": 98.58840247164777,
+        "final_mode": "direct"
+      },
+      {
+        "name": "turning_target",
+        "hz": 60,
+        "arrival_seconds": 4.983333333333333,
+        "collisions": 0,
+        "max_probes": 6,
+        "mode_switches": 0,
+        "post_arrival_max_cm": 98.19259006580835,
+        "final_mode": "direct"
+      }
+    ]
+  },
+  "terminal_comparison": {
+    "scope": "terminal_only_numerical_model_not_UE_gameplay",
+    "baseline_revision": "33474a2",
+    "seconds": 10,
+    "hz": 60,
+    "start_distance_m": 20,
+    "speed_setting_mps": 20,
+    "baseline": {
+      "first_within_1m_seconds": 1.5166666666666666,
+      "within_1m_for_remainder_seconds": 9.166666666666666,
+      "post_first_approach_max_cm": 758.7696993401896,
+      "target_crossings": 11
+    },
+    "current": {
+      "first_within_1m_seconds": 2.033333333333333,
+      "within_1m_for_remainder_seconds": 2.033333333333333,
+      "post_first_approach_max_cm": 97.36208488888883,
+      "target_crossings": 0
+    }
+  },
+  "friend_pc_verified": false,
+  "new_controller_gameplay_verified": false,
+  "interactive_replacement_performed": false,
+  "clean_release": {
+    "source_revision": "c77b7e89e12b65edb153ffa1f6e7bac8319834d7",
+    "version": "0.2.9-c77b7e89e12b",
+    "command": ".\\build.ps1 -BuildDirectory build\\stability-release -Package",
+    "exit_code": 0,
+    "ctest_passed": 16,
+    "seconds": 7.75,
+    "exe_sha256": "E798306026D662795BA4049CE903BB571F5A5B86FD5EA6FFB2779355D1E3741F",
+    "direct_system_dll_dependencies": 21
+  },
+  "startup_environment_checks": {
+    "command": "python tests/startup_environment_tests.py build/stability/Release/AerisFPV.exe build/stability/environment-manual",
+    "exit_code": 0,
+    "checks": 3
+  },
+  "portable": {
+    "command": "python work/package_current_portable.py --build 0.2.9-c77b7e89e12b",
+    "exit_code": 0,
+    "path": "dist/AerisFPV-0.2.9-c77b7e89e12b-portable.zip",
+    "bytes": 36740942,
+    "sha256": "1D395526D97E5A13EBDB91BCB9469B04FC0F71B764897B85EB8202102808C852",
+    "entries": [
+      "AerisFPV.exe",
+      "build-manifest.json",
+      "THIRD_PARTY_NOTICES.md",
+      "frida-COPYING",
+      "nlohmann-LICENSE.MIT",
+      "START_HERE_RU.txt"
+    ],
+    "crc_and_exe_hash_verified": true,
+    "extracted_probe": {
+      "command": "build\\esp-portable-smoke\\AerisFPV\\AerisFPV.exe --probe 1 --no-connect --root build/stability-portable-smoke-state",
+      "exit_code": 0,
+      "probe_only": true,
+      "pid": 0,
+      "valid_samples": 0,
+      "invalid_samples": 7,
+      "state": "connection_disabled"
+    }
+  },
+  "final_process_observation": {
+    "interactive_aeris_count": 0,
+    "old_aeris_manually_closed_confirmed_by_user": true,
+    "game_pid_observed": 20268,
+    "new_game_not_qualified_or_attached": true,
+    "not_evidence_of_aeris_crash": true
+  },
+  "old_c772_binary_and_zip_hashes_unchanged": true
+}

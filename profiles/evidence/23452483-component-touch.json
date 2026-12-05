@@ -1,0 +1,201 @@
+{
+  "game_sha256": "b9ccb018c5685fd35b31caa819cfc74e6264ed8cce9b63c4179cdaa71120f38e",
+  "failed_candidate": "0.2.9-694af6501e93",
+  "method": "Passive observation of native K2_LineTraceComponent result; user supplied inputs; no game API calls/writes by observer",
+  "native_rva": "0x417fdb0",
+  "qualified_return_address_rva": "0x38b4e20",
+  "records": 30,
+  "returned_true": 30,
+  "blocking_flags": {
+    "0": 30
+  },
+  "same_mesh_component": 30,
+  "contacts": [
+    {
+      "native_return": 1,
+      "flags": 0,
+      "reference_matches_component": true,
+      "bone_index": 20302
+    },
+    {
+      "native_return": 1,
+      "flags": 0,
+      "reference_matches_component": true,
+      "bone_index": 20302
+    },
+    {
+      "native_return": 1,
+      "flags": 0,
+      "reference_matches_component": true,
+      "bone_index": 20302
+    },
+    {
+      "native_return": 1,
+      "flags": 0,
+      "reference_matches_component": true,
+      "bone_index": 20302
+    },
+    {
+      "native_return": 1,
+      "flags": 0,
+      "reference_matches_component": true,
+      "bone_index": 2020836
+    },
+    {
+      "native_return": 1,
+      "flags": 0,
+      "reference_matches_component": true,
+      "bone_index": 2020836
+    },
+    {
+      "native_return": 1,
+      "flags": 0,
+      "reference_matches_component": true,
+      "bone_index": 2020836
+    },
+    {
+      "native_return": 1,
+      "flags": 0,
+      "reference_matches_component": true,
+      "bone_index": 2020836
+    },
+    {
+      "native_return": 1,
+      "flags": 0,
+      "reference_matches_component": true,
+      "bone_index": 20302
+    },
+    {
+      "native_return": 1,
+      "flags": 0,
+      "reference_matches_component": true,
+      "bone_index": 20302
+    },
+    {
+      "native_return": 1,
+      "flags": 0,
+      "reference_matches_component": true,
+      "bone_index": 2023341
+    },
+    {
+      "native_return": 1,
+      "flags": 0,
+      "reference_matches_component": true,
+      "bone_index": 2023341
+    },
+    {
+      "native_return": 1,
+      "flags": 0,
+      "reference_matches_component": true,
+      "bone_index": 20302
+    },
+    {
+      "native_return": 1,
+      "flags": 0,
+      "reference_matches_component": true,
+      "bone_index": 20302
+    },
+    {
+      "native_return": 1,
+      "flags": 0,
+      "reference_matches_component": true,
+      "bone_index": 20302
+    },
+    {
+      "native_return": 1,
+      "flags": 0,
+      "reference_matches_component": true,
+      "bone_index": 20302
+    },
+    {
+      "native_return": 1,
+      "flags": 0,
+      "reference_matches_component": true,
+      "bone_index": 20302
+    },
+    {
+      "native_return": 1,
+      "flags": 0,
+      "reference_matches_component": true,
+      "bone_index": 20302
+    },
+    {
+      "native_return": 1,
+      "flags": 0,
+      "reference_matches_component": true,
+      "bone_index": 20302
+    },
+    {
+      "native_return": 1,
+      "flags": 0,
+      "reference_matches_component": true,
+      "bone_index": 20302
+    },
+    {
+      "native_return": 1,
+      "flags": 0,
+      "reference_matches_component": true,
+      "bone_index": 2023341
+    },
+    {
+      "native_return": 1,
+      "flags": 0,
+      "reference_matches_component": true,
+      "bone_index": 2023341
+    },
+    {
+      "native_return": 1,
+      "flags": 0,
+      "reference_matches_component": true,
+      "bone_index": 2023341
+    },
+    {
+      "native_return": 1,
+      "flags": 0,
+      "reference_matches_component": true,
+      "bone_index": 2023341
+    },
+    {
+      "native_return": 1,
+      "flags": 0,
+      "reference_matches_component": true,
+      "bone_index": 20302
+    },
+    {
+      "native_return": 1,
+      "flags": 0,
+      "reference_matches_component": true,
+      "bone_index": 20302
+    },
+    {
+      "native_return": 1,
+      "flags": 0,
+      "reference_matches_component": true,
+      "bone_index": 20302
+    },
+    {
+      "native_return": 1,
+      "flags": 0,
+      "reference_matches_component": true,
+      "bone_index": 20302
+    },
+    {
+      "native_return": 1,
+      "flags": 0,
+      "reference_matches_component": true,
+      "bone_index": 20302
+    },
+    {
+      "native_return": 1,
+      "flags": 0,
+      "reference_matches_component": true,
+      "bone_index": 20302
+    }
+  ],
+  "flag_read_proof": [
+    "3d36fa3: movzx eax, byte ptr [rdi + 0xad]",
+    "3d36faa: and al, 1",
+    "3d36fac: mov byte ptr [rcx], al"
+  ],
+  "limit": "Real successful mesh intersection may be non-blocking; no corrected-build damage proof yet"
+}

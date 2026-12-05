@@ -1,0 +1,52 @@
+{
+  "build": "0.2.9-c772acecffe9",
+  "source_revision": "c772acecffe931203d82dd397ad4248da96a726b",
+  "exe_sha256": "873AD182293043A3C29ABEC08E9467A0125CB6AAF424F2D2951FFA5CDD38AB81",
+  "package": "dist/AerisFPV-0.2.9-c772acecffe9",
+  "archive": "dist/AerisFPV-0.2.9-c772acecffe9-portable.zip",
+  "archive_sha256": "A150BFC4CEC51BB2DB42C83A05C06904E919692794094C6618315C13985513EA",
+  "archive_bytes": 36719965,
+  "archive_entries": [
+    "AerisFPV.exe",
+    "build-manifest.json",
+    "THIRD_PARTY_NOTICES.md",
+    "frida-COPYING",
+    "nlohmann-LICENSE.MIT",
+    "START_HERE_RU.txt"
+  ],
+  "archive_crc_and_binary_hash_verified": true,
+  "extracted_no_connect_probe_exit": 0,
+  "release_probe": {
+    "exit": 0,
+    "valid_samples": 137,
+    "invalid_samples": 1,
+    "qualified_functions": 28,
+    "state": "ready",
+    "gameplay": false,
+    "limit": "frontend, not gameplay validation"
+  },
+  "clean_build": {
+    "command": ".\\build.ps1 -BuildDirectory build\\esp-timing -Package",
+    "exit": 0,
+    "ctest_passed": 12,
+    "ctest_failed": 0,
+    "elapsed_seconds": 5.27
+  },
+  "normal_start": {
+    "application_pid": 200,
+    "game_pid": 27556,
+    "snapshot_utc": "2026-11-01T14:48:13.356Z",
+    "state": "ready",
+    "gameplay": false,
+    "reason": "controlled_soldier_unavailable",
+    "qualified_functions": 28,
+    "errors_since_startup": 0
+  },
+  "autopilot_acceptance": "Летит и подлетает к цели",
+  "friend_esp_acceptance": "pending",
+  "limits": [
+    "timeout and duplicate-instance defects fixed; exact friend-PC delay not yet established",
+    "own renderer statistics are not game display latency",
+    "normal startup observed outside a gameplay session; no real ESP presents in that sample"
+  ]
+}

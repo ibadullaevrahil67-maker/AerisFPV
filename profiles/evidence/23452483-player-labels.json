@@ -1,0 +1,20 @@
+{
+  "inspected_utc": "2026-11-01T11:39:52.928084+00:00",
+  "exe_sha256": "b9ccb018c5685fd35b31caa819cfc74e6264ed8cce9b63c4179cdaa71120f38e",
+  "method": "ReadProcessMemory only",
+  "field": {
+    "owner": "PlayerState",
+    "name": "PawnPrivate",
+    "kind": "ObjectProperty",
+    "offset": 800,
+    "size": 8
+  },
+  "FPVDrone_super": "Pawn",
+  "observed_reciprocal_drone_possessions": 3,
+  "observed_drone_classes": [
+    "BP_Kamikaze_C",
+    "BP_Striker_C"
+  ],
+  "classification": "Live soldier PlayerState or CurPlayerState -> PlayerState.PawnPrivate -> FPVDrone subtype; Pawn.PlayerState must point back to that same live PlayerState. All object-table identities revalidated; absence stays ordinary name.",
+  "limits": "Read-only relation observation, not user acceptance of overlay. No live control/shot/health effects invoked."
+}

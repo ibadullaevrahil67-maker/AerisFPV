@@ -1,0 +1,300 @@
+{
+  "source_revision": "dce7b35336bc53229a210cf11d906d6cd3319da2",
+  "files": [
+    {
+      "path": "native/src/menu.cpp",
+      "source_sha256": "24479feb7fc923a39ce4a164c0bf684c73d87d14f81568b88cc23dc8d2299c24",
+      "destination": "aeris/native/src/menu.cpp",
+      "ported_sha256": "e06891538d0c4b5f76188e3515f042ed91f33045c260dd7695ae55eb93b907ef",
+      "unchanged": false
+    },
+    {
+      "path": "native/src/menu.h",
+      "source_sha256": "c3c88ce6d649494d6e9e256c8f5f00b602b8717d2703624e81115776dfb862b9",
+      "destination": "aeris/native/src/menu.h",
+      "ported_sha256": "d8949321d43be7ba86c9f3d630b2605d0ad205a46f82503a5baf108a00395ecc",
+      "unchanged": false
+    },
+    {
+      "path": "native/src/esp_menu.inc",
+      "source_sha256": "44eb5d26b761ace063bd6c9eed68e74b6f8ce473c6bc770301512f6309b3dee6",
+      "destination": "aeris/native/src/esp_menu.inc",
+      "ported_sha256": "44eb5d26b761ace063bd6c9eed68e74b6f8ce473c6bc770301512f6309b3dee6",
+      "unchanged": true
+    },
+    {
+      "path": "native/src/drone_menu.inc",
+      "source_sha256": "7a5dc9e80ade5deb68de5726e218c782ac1f009fe661daf464c594736cc0576b",
+      "destination": "aeris/native/src/drone_menu.inc",
+      "ported_sha256": "7a5dc9e80ade5deb68de5726e218c782ac1f009fe661daf464c594736cc0576b",
+      "unchanged": true
+    },
+    {
+      "path": "native/src/brand.h",
+      "source_sha256": "546e1642ab0ce3ccaf7e6e5002dc7e9a35d09fbc7cb1574ea5beb007c8d5c5db",
+      "destination": "aeris/native/src/brand.h",
+      "ported_sha256": "546e1642ab0ce3ccaf7e6e5002dc7e9a35d09fbc7cb1574ea5beb007c8d5c5db",
+      "unchanged": true
+    },
+    {
+      "path": "native/src/theme.h",
+      "source_sha256": "988d8d516544c97148dd70e28de3e89729d3e133c94d32e84d2a24a280102950",
+      "destination": "aeris/native/src/theme.h",
+      "ported_sha256": "988d8d516544c97148dd70e28de3e89729d3e133c94d32e84d2a24a280102950",
+      "unchanged": true
+    },
+    {
+      "path": "native/src/localization.cpp",
+      "source_sha256": "38cc0a4d081ef8b6dc4cd311256181d033561c63bdb7b14885d8d6b69e67a5bb",
+      "destination": "aeris/native/src/localization.cpp",
+      "ported_sha256": "82ad230346a0e3d11be291e5df3897e6bad531fa2ec1fea4c51792282730177c",
+      "unchanged": false
+    },
+    {
+      "path": "native/src/localization.h",
+      "source_sha256": "f293f621da6c22e1d51e6f89139e39d4871ab2d81bdb007965f36a0f899422ce",
+      "destination": "aeris/native/src/localization.h",
+      "ported_sha256": "f293f621da6c22e1d51e6f89139e39d4871ab2d81bdb007965f36a0f899422ce",
+      "unchanged": true
+    },
+    {
+      "path": "native/src/settings.h",
+      "source_sha256": "d4a20ed8cdaf37838322c6af7f943e7c9240a920febc746bb558cf1e8fa2e0db",
+      "destination": "aeris/native/src/settings.h",
+      "ported_sha256": "d9123b18dff5a05cb81185cf9eaf604fd99a89125096faff5dca19fd3bef8e2c",
+      "unchanged": false
+    },
+    {
+      "path": "native/src/resources.h",
+      "source_sha256": "92c2e331a1a68413e69e5260a935482dc3a6c7d32049eb9c82b30f168bd6b29a",
+      "destination": "aeris/native/src/resources.h",
+      "ported_sha256": "92c2e331a1a68413e69e5260a935482dc3a6c7d32049eb9c82b30f168bd6b29a",
+      "unchanged": true
+    },
+    {
+      "path": "native/shared/color_picker.h",
+      "source_sha256": "eb1c31ef0fa02aa458fa7f198a97144614f3e11c1c8149f4f9993d837d2022e4",
+      "destination": "aeris/native/shared/color_picker.h",
+      "ported_sha256": "eb1c31ef0fa02aa458fa7f198a97144614f3e11c1c8149f4f9993d837d2022e4",
+      "unchanged": true
+    },
+    {
+      "path": "native/shared/esp_palette.h",
+      "source_sha256": "e6680ac19bc18a43919ca7e154bd676d5a6b6138c3062c028d1cb8441645e778",
+      "destination": "aeris/native/shared/esp_palette.h",
+      "ported_sha256": "e6680ac19bc18a43919ca7e154bd676d5a6b6138c3062c028d1cb8441645e778",
+      "unchanged": true
+    },
+    {
+      "path": "native/shared/rgb_cycle.h",
+      "source_sha256": "bf51c0292f8e814013a8263634380c1ccb01dd0f0edf104924c0a52147185e48",
+      "destination": "aeris/native/shared/rgb_cycle.h",
+      "ported_sha256": "bf51c0292f8e814013a8263634380c1ccb01dd0f0edf104924c0a52147185e48",
+      "unchanged": true
+    },
+    {
+      "path": "native/runtime/target_metrics.cpp",
+      "source_sha256": "03c6d14688a41d76452d5d83f0a62e805e43652fdaf759d61c412e81fda6109a",
+      "destination": "aeris/native/runtime/target_metrics.cpp",
+      "ported_sha256": "03c6d14688a41d76452d5d83f0a62e805e43652fdaf759d61c412e81fda6109a",
+      "unchanged": true
+    },
+    {
+      "path": "assets/aeris-logo.png",
+      "source_sha256": "877cb95a8fa52ce4905473728fe7c0e94249c19e50a78278432259359dbd4714",
+      "destination": "aeris/assets/aeris-logo.png",
+      "ported_sha256": "877cb95a8fa52ce4905473728fe7c0e94249c19e50a78278432259359dbd4714",
+      "unchanged": true
+    },
+    {
+      "path": "assets/aeris-logo-small.png",
+      "source_sha256": "43fc975ae1e159dbab83c16ce0303904d8969f28a294706162087757678f39b7",
+      "destination": "aeris/assets/aeris-logo-small.png",
+      "ported_sha256": "43fc975ae1e159dbab83c16ce0303904d8969f28a294706162087757678f39b7",
+      "unchanged": true
+    },
+    {
+      "path": "assets/aeris-feather.png",
+      "source_sha256": "9aa361c4defd0f2a2ed0c595ad2cc1fab6b4250aa031e4592bd397dfbe2528c1",
+      "destination": "aeris/assets/aeris-feather.png",
+      "ported_sha256": "9aa361c4defd0f2a2ed0c595ad2cc1fab6b4250aa031e4592bd397dfbe2528c1",
+      "unchanged": true
+    },
+    {
+      "path": "assets/esp-preview-soldier.png",
+      "source_sha256": "e38aeb14562d1d817f7ac6f6e6b6850580a317f698023cd520d15943bacf19dd",
+      "destination": "aeris/assets/esp-preview-soldier.png",
+      "ported_sha256": "e38aeb14562d1d817f7ac6f6e6b6850580a317f698023cd520d15943bacf19dd",
+      "unchanged": true
+    },
+    {
+      "path": "assets/aeris-logo-warm.png",
+      "source_sha256": "4b05eb0f080121e2522b9fd393a2f433079454e4aae02a5313f757ba30bfa763",
+      "destination": "aeris/assets/aeris-logo-warm.png",
+      "ported_sha256": "4b05eb0f080121e2522b9fd393a2f433079454e4aae02a5313f757ba30bfa763",
+      "unchanged": true
+    },
+    {
+      "path": "assets/aeris-logo-small-warm.png",
+      "source_sha256": "d7bbc29f35cb094d0668183918192da5e1f33cdd29b2fc09550f3dffd7083d07",
+      "destination": "aeris/assets/aeris-logo-small-warm.png",
+      "ported_sha256": "d7bbc29f35cb094d0668183918192da5e1f33cdd29b2fc09550f3dffd7083d07",
+      "unchanged": true
+    },
+    {
+      "path": "assets/aeris-feather-warm.png",
+      "source_sha256": "c71406aed80ec18084594076e5ef8f90d6cffb78cd6fff9a2a627993cc49bd21",
+      "destination": "aeris/assets/aeris-feather-warm.png",
+      "ported_sha256": "c71406aed80ec18084594076e5ef8f90d6cffb78cd6fff9a2a627993cc49bd21",
+      "unchanged": true
+    },
+    {
+      "path": "assets/aeris-logo-mono.png",
+      "source_sha256": "327f9d93155a92c9f3554e4906b2e52aedb996f2a4594868dd764ae48537ce59",
+      "destination": "aeris/assets/aeris-logo-mono.png",
+      "ported_sha256": "327f9d93155a92c9f3554e4906b2e52aedb996f2a4594868dd764ae48537ce59",
+      "unchanged": true
+    },
+    {
+      "path": "assets/aeris-logo-small-mono.png",
+      "source_sha256": "d0f7e0caed3b79c30fa1c1ea2d5360e5b2a977b4751c9e42c32c4e65b5255fc7",
+      "destination": "aeris/assets/aeris-logo-small-mono.png",
+      "ported_sha256": "d0f7e0caed3b79c30fa1c1ea2d5360e5b2a977b4751c9e42c32c4e65b5255fc7",
+      "unchanged": true
+    },
+    {
+      "path": "assets/aeris-feather-mono.png",
+      "source_sha256": "9f2db1130195c74ecd8385d6322594d97655136c8e5d1e4ca4f684f61af0b7b6",
+      "destination": "aeris/assets/aeris-feather-mono.png",
+      "ported_sha256": "9f2db1130195c74ecd8385d6322594d97655136c8e5d1e4ca4f684f61af0b7b6",
+      "unchanged": true
+    },
+    {
+      "path": "assets/menu-appearance-brush.png",
+      "source_sha256": "570d0d70fbb4ccb0d79b86d1633e97b0d2d87fff7eac7aeda678627e0a857452",
+      "destination": "aeris/assets/menu-appearance-brush.png",
+      "ported_sha256": "570d0d70fbb4ccb0d79b86d1633e97b0d2d87fff7eac7aeda678627e0a857452",
+      "unchanged": true
+    },
+    {
+      "path": "assets/aeris-logo-emerald.png",
+      "source_sha256": "77060d9c22cf13404b6ee64267c4acaa97682ae991202475cb2891e9117ec301",
+      "destination": "aeris/assets/aeris-logo-emerald.png",
+      "ported_sha256": "77060d9c22cf13404b6ee64267c4acaa97682ae991202475cb2891e9117ec301",
+      "unchanged": true
+    },
+    {
+      "path": "assets/aeris-logo-small-emerald.png",
+      "source_sha256": "45d62c876b9bf6d7a986207ac947de302095736add53d3c05194cc89ed54d879",
+      "destination": "aeris/assets/aeris-logo-small-emerald.png",
+      "ported_sha256": "45d62c876b9bf6d7a986207ac947de302095736add53d3c05194cc89ed54d879",
+      "unchanged": true
+    },
+    {
+      "path": "assets/aeris-feather-emerald.png",
+      "source_sha256": "ed9ae1de6436f74eba6fef22dcef16313e4879b89df56380748926a3a237efa2",
+      "destination": "aeris/assets/aeris-feather-emerald.png",
+      "ported_sha256": "ed9ae1de6436f74eba6fef22dcef16313e4879b89df56380748926a3a237efa2",
+      "unchanged": true
+    },
+    {
+      "path": "assets/aeris-logo-violet.png",
+      "source_sha256": "c01905ed495657f6eb81d15d914b8331c53bc7d26531fe6075da25c40f35d741",
+      "destination": "aeris/assets/aeris-logo-violet.png",
+      "ported_sha256": "c01905ed495657f6eb81d15d914b8331c53bc7d26531fe6075da25c40f35d741",
+      "unchanged": true
+    },
+    {
+      "path": "assets/aeris-logo-small-violet.png",
+      "source_sha256": "7231a9b7ff7433a5de8e9effa35b177896f5bb22b20bedd826678aef6fbe521b",
+      "destination": "aeris/assets/aeris-logo-small-violet.png",
+      "ported_sha256": "7231a9b7ff7433a5de8e9effa35b177896f5bb22b20bedd826678aef6fbe521b",
+      "unchanged": true
+    },
+    {
+      "path": "assets/aeris-feather-violet.png",
+      "source_sha256": "0fb656cba1ea229cf099c259f37b4236e27e6c35fcb47b27a36d93a0114cba37",
+      "destination": "aeris/assets/aeris-feather-violet.png",
+      "ported_sha256": "0fb656cba1ea229cf099c259f37b4236e27e6c35fcb47b27a36d93a0114cba37",
+      "unchanged": true
+    },
+    {
+      "path": "native/src/menu_window.cpp",
+      "source_sha256": "68fa3608526bd3a163fd940ca4aad052409f243eb394e0a3a52475d09ee8df55",
+      "destination": "aeris/native/src/menu_window.cpp",
+      "ported_sha256": "9cba4a0d9d4e53a55bd8ecadb2a3fb6b68823d31d3736fb994ac44c7c0e6bcc2",
+      "unchanged": false,
+      "note": "FPV waits for input release before close; restores foreground after hiding, with ownership validated before hide"
+    },
+    {
+      "path": "native/src/menu_window.h",
+      "source_sha256": "82393bcf04f1e49bc4f60f0ed3e8d1eb69e7ff9b43bae9564411f1c678033415",
+      "destination": "aeris/native/src/menu_window.h",
+      "ported_sha256": "582d1c01f65879e8fc420ebb378d5137f5f2b722672a0d94a451edeef127b45a",
+      "unchanged": false,
+      "note": "FPV waits for input release before close; restores foreground after hiding, with ownership validated before hide"
+    },
+    {
+      "path": "native/src/menu_motion.h",
+      "source_sha256": "6f134cfab57a6f64dc90e5a6f7bb6032b2d98a7b462049b99938317c8f1e6982",
+      "destination": "aeris/native/src/menu_motion.h",
+      "ported_sha256": "6f134cfab57a6f64dc90e5a6f7bb6032b2d98a7b462049b99938317c8f1e6982",
+      "unchanged": true
+    },
+    {
+      "path": "native/shared/capture_privacy.h",
+      "source_sha256": "6f43c884442243301128b484d24f5bc8567c66897060eb1aa6cbae9322915217",
+      "destination": "aeris/native/shared/capture_privacy.h",
+      "ported_sha256": "6f43c884442243301128b484d24f5bc8567c66897060eb1aa6cbae9322915217",
+      "unchanged": true
+    },
+    {
+      "path": "native/external/renderer/overlay.cpp",
+      "source_sha256": "fea78ec60ca2fef2a1ebe7f9a0ce16862c42d9390f47f9bf0529d5b0adfcba03",
+      "destination": "src/gpu_overlay.cpp",
+      "adaptation": "Original GPU device/swapchain/D2D/font/menu drawing implementation; FPV frame admission replaces Arma snapshot callbacks",
+      "ported_sha256": "78497bc91d1f6a1f021df8651270d12c9d635225b92c8bb3ee31b34c27ce9a44",
+      "unchanged": false
+    },
+    {
+      "path": "native/src/drone_menu.inc",
+      "source_sha256": "7a5dc9e80ade5deb68de5726e218c782ac1f009fe661daf464c594736cc0576b",
+      "destination": "aeris/native/src/teleport_menu.inc",
+      "ported_sha256": "e64b1b0b198d1f83f9d3017e9497cb0ba930ab3e23e949efc33a426247a13409",
+      "unchanged": false,
+      "note": "FPV teleport list/buttons derived from original Aeris drone menu; no Arma game access copied"
+    }
+  ],
+  "additional_copied_sources": [
+    {
+      "source": "agent/03_math.js",
+      "sha256": "1a01731f4f4d785d7595aa938aa00f049465c862750719119359b3fa0af5a650",
+      "use": "pure JS math embedded"
+    },
+    {
+      "source": "native/external/features/targeting.cpp",
+      "sha256": "c2f734128b6900b51fae8bfa3b1740e91bb95fd6ea4ac8579b1e9bec0afda829",
+      "use": "reference for FPV policy adaptation; not compiled with Arma types"
+    },
+    {
+      "source": "native/external/features/projectile_redirect.cpp",
+      "sha256": "899b683ca94729dc5943c70f6529828eed8de2f6b2aa533d99ca6325f3d4c679",
+      "use": "reference for FPV policy adaptation; not compiled with Arma types"
+    },
+    {
+      "source": "native/external/game/gameplay_session.h",
+      "sha256": "a0d2a458d69bc9533dc9c0436857526c0a3866e2579edf6dbe7db3ada9e65cd5",
+      "use": "reference for engine-specific adaptation of session admission, known relationships, pose freshness, label/RGB and late presentation; not compiled with Arma types"
+    },
+    {
+      "source": "native/external/features/render_frame.cpp",
+      "sha256": "e2aa2148e995fba6e12e6c49d0a8099434c5e3406b3257e82861a57a6c560025",
+      "use": "reference for engine-specific adaptation of session admission, known relationships, pose freshness, label/RGB and late presentation; not compiled with Arma types"
+    },
+    {
+      "source": "native/external/core/snapshot_pipeline.cpp",
+      "sha256": "32b7603415304436c2df3d874a397948206f03a10ef724730a8380ebc125824d",
+      "use": "reference for engine-specific adaptation of session admission, known relationships, pose freshness, label/RGB and late presentation; not compiled with Arma types"
+    }
+  ]
+}

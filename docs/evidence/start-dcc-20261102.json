@@ -1,0 +1,30 @@
+{
+  "application_pid": 14204,
+  "build": "0.2.9-dcc223b636da",
+  "exe_sha256": "0B9BF13FE8D6991DE4EE70E381CA10C210BF91D852230D6D8253B8BBCE8A7A42",
+  "arguments": "--verbose",
+  "launched_utc": "2026-11-02T16:05:00.4966963Z",
+  "snapshot_utc": "2026-11-02T16:05:02.793Z",
+  "state": "ready",
+  "reason": "controlled_soldier_unavailable",
+  "game_pid": 9920,
+  "gameplay": false,
+  "qualified_function_count": 28,
+  "connection": {
+    "candidates": 1,
+    "incompatible": 0,
+    "mode": "automatic",
+    "qualified": 1,
+    "unreadable": 0
+  },
+  "intentions": {
+    "fly": false,
+    "god": false,
+    "infinite_ammo": false,
+    "silent": false,
+    "speed": false
+  },
+  "startup_fault_events": [],
+  "tests_rerun": false,
+  "gameplay_verification": false
+}

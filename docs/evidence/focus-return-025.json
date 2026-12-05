@@ -1,0 +1,142 @@
+{
+  "build": "0.2.5-93b22cb01205",
+  "mode": "user clicked on third-party server; own-app API observation only",
+  "capture_sha256": "25d960dfca75435732c71ff966b60aed210af07394712b406af739d6978d568b",
+  "events": [
+    {
+      "utc": "2026-10-31T11:22:23.040860+00:00",
+      "message": {
+        "type": "send",
+        "payload": {
+          "api": "ReleaseCapture",
+          "target": {
+            "handle": "0x7ffc594912e4",
+            "pid": 0,
+            "class": ""
+          },
+          "argument": 0,
+          "result": "0x1",
+          "before": {
+            "handle": "0xc408a0",
+            "pid": 8380,
+            "class": "AerisInteractiveMenu"
+          },
+          "after": {
+            "handle": "0xc408a0",
+            "pid": 8380,
+            "class": "AerisInteractiveMenu"
+          },
+          "thread": 29196
+        }
+      }
+    },
+    {
+      "utc": "2026-10-31T11:22:23.043137+00:00",
+      "message": {
+        "type": "send",
+        "payload": {
+          "api": "ShowWindow",
+          "target": {
+            "handle": "0xc408a0",
+            "pid": 8380,
+            "class": "AerisInteractiveMenu"
+          },
+          "argument": 0,
+          "result": "0x18",
+          "before": {
+            "handle": "0xc408a0",
+            "pid": 8380,
+            "class": "AerisInteractiveMenu"
+          },
+          "after": {
+            "handle": "0x0",
+            "pid": 0,
+            "class": ""
+          },
+          "thread": 29196
+        }
+      }
+    },
+    {
+      "utc": "2026-10-31T11:22:23.043386+00:00",
+      "message": {
+        "type": "send",
+        "payload": {
+          "api": "SetForegroundWindow",
+          "target": {
+            "handle": "0x20850",
+            "pid": 3588,
+            "class": "UnrealWindow"
+          },
+          "argument": 2128,
+          "result": "0x0",
+          "before": {
+            "handle": "0x0",
+            "pid": 0,
+            "class": ""
+          },
+          "after": {
+            "handle": "0x205bc",
+            "pid": 23912,
+            "class": "Chrome_WidgetWin_1"
+          },
+          "thread": 29196
+        }
+      }
+    },
+    {
+      "utc": "2026-10-31T11:26:44.421912+00:00",
+      "message": {
+        "type": "send",
+        "payload": {
+          "api": "ShowWindow",
+          "target": {
+            "handle": "0xc408a0",
+            "pid": 8380,
+            "class": "AerisInteractiveMenu"
+          },
+          "argument": 0,
+          "result": "0x18",
+          "before": {
+            "handle": "0xc408a0",
+            "pid": 8380,
+            "class": "AerisInteractiveMenu"
+          },
+          "after": {
+            "handle": "0x0",
+            "pid": 0,
+            "class": ""
+          },
+          "thread": 29196
+        }
+      }
+    },
+    {
+      "utc": "2026-10-31T11:26:44.422299+00:00",
+      "message": {
+        "type": "send",
+        "payload": {
+          "api": "SetForegroundWindow",
+          "target": {
+            "handle": "0x20850",
+            "pid": 3588,
+            "class": "UnrealWindow"
+          },
+          "argument": 2128,
+          "result": "0x1",
+          "before": {
+            "handle": "0x0",
+            "pid": 0,
+            "class": ""
+          },
+          "after": {
+            "handle": "0x0",
+            "pid": 0,
+            "class": ""
+          },
+          "thread": 29196
+        }
+      }
+    }
+  ]
+}

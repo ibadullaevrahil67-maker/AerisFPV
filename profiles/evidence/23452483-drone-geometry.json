@@ -1,0 +1,98 @@
+{
+  "inspected_utc": "2026-11-01T11:59:50.035356+00:00",
+  "exe_sha256": "b9ccb018c5685fd35b31caa819cfc74e6264ed8cce9b63c4179cdaa71120f38e",
+  "method": "ReadProcessMemory only; no native calls/injection/writes",
+  "types": {
+    "FPVDrone": {
+      "HealthSet": {
+        "kind": "ObjectProperty",
+        "offset": 832,
+        "size": 8
+      },
+      "HealthComponent": {
+        "kind": "ObjectProperty",
+        "offset": 848,
+        "size": 8
+      }
+    },
+    "BP_Drone_Base_C": {
+      "Body": {
+        "kind": "ObjectProperty",
+        "offset": 928,
+        "size": 8
+      },
+      "bIsBroken": {
+        "kind": "BoolProperty",
+        "offset": 1040,
+        "size": 1,
+        "mask": 255
+      }
+    }
+  },
+  "component_bounds": {
+    "origin_offset": 264,
+    "extent_offset": 288,
+    "radius_offset": 312,
+    "reader_exec_rva": 65469680,
+    "code_rva": 65470055,
+    "code_hex": "0f1080080100000f114500f20f108818010000f20f114d100f1080200100000f1106f20f108830010000f20f114e10f20f108038010000660f5ac0f30f1101"
+  },
+  "observations": [
+    {
+      "drone_type": "BP_Kamikaze_C",
+      "body_type": "SkeletalMeshComponent",
+      "body_outer_matches": true,
+      "extent_cm": [
+        14.755855723596284,
+        16.77353498903581,
+        11.52814862131208
+      ],
+      "radius_cm": 17.9322615181241,
+      "health": 100.0,
+      "death_state": 0,
+      "broken": 0
+    },
+    {
+      "drone_type": "BP_Kamikaze_C",
+      "body_type": "SkeletalMeshComponent",
+      "body_outer_matches": true,
+      "extent_cm": [
+        17.32429442693548,
+        16.392170888935635,
+        14.376335239697196
+      ],
+      "radius_cm": 17.932261518124097,
+      "health": 100.0,
+      "death_state": 0,
+      "broken": 0
+    },
+    {
+      "drone_type": "BP_Kamikaze_C",
+      "body_type": "SkeletalMeshComponent",
+      "body_outer_matches": true,
+      "extent_cm": [
+        13.704105211973719,
+        12.399342388767472,
+        14.336870440208678
+      ],
+      "radius_cm": 17.932261518124097,
+      "health": 100.0,
+      "death_state": 0,
+      "broken": 0
+    },
+    {
+      "drone_type": "BP_Kamikaze_C",
+      "body_type": "SkeletalMeshComponent",
+      "body_outer_matches": true,
+      "extent_cm": [
+        17.78049813048848,
+        17.234036490789926,
+        10.101463059032753
+      ],
+      "radius_cm": 17.932261518124097,
+      "health": 100.0,
+      "death_state": 0,
+      "broken": 0
+    }
+  ]
+}

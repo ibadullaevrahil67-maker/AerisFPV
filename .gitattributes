@@ -1,0 +1,3 @@
+# Preserve copied Aeris source/artwork bytes in archives and checkouts.
+aeris/** -text
+licenses/** -text

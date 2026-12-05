@@ -1,0 +1,179 @@
+{
+  "build_id": "23452483",
+  "exe_sha256": "b9ccb018c5685fd35b31caa819cfc74e6264ed8cce9b63c4179cdaa71120f38e",
+  "method": "ReadProcessMemory/reflected native properties and Capstone disassembly; no firing or native getter invocation performed by this audit",
+  "pid": 27208,
+  "line_trace_callsite_rva": "0x3e82905",
+  "call_bytes": "e85687fbff",
+  "resolved_native_trace_rva": "0x3e3b060",
+  "native_trace_prefix": "40535556574154415641574881ecd0000000488b05c7540e",
+  "native_arguments": {
+    "world_context": 0,
+    "start_ref": 1,
+    "end_ref": 2,
+    "complex": 4,
+    "ignored_actors_ref": 5,
+    "out_hit_ref": 7
+  },
+  "functions": [
+    {
+      "name": "LineTraceSingleForObjects",
+      "owner": "KismetSystemLibrary",
+      "size": 401,
+      "parms": 13,
+      "flags": "0x4c22403",
+      "native_rva": "0x3e824d0",
+      "fields": [
+        {
+          "name": "WorldContextObject",
+          "kind": "ObjectProperty",
+          "offset": 0,
+          "size": 8
+        },
+        {
+          "name": "Start",
+          "kind": "StructProperty",
+          "offset": 8,
+          "size": 24
+        },
+        {
+          "name": "End",
+          "kind": "StructProperty",
+          "offset": 32,
+          "size": 24
+        },
+        {
+          "name": "ObjectTypes",
+          "kind": "ArrayProperty",
+          "offset": 56,
+          "size": 16
+        },
+        {
+          "name": "bTraceComplex",
+          "kind": "BoolProperty",
+          "offset": 72,
+          "size": 1
+        },
+        {
+          "name": "ActorsToIgnore",
+          "kind": "ArrayProperty",
+          "offset": 80,
+          "size": 16
+        },
+        {
+          "name": "DrawDebugType",
+          "kind": "ByteProperty",
+          "offset": 96,
+          "size": 1
+        },
+        {
+          "name": "OutHit",
+          "kind": "StructProperty",
+          "offset": 104,
+          "size": 256
+        },
+        {
+          "name": "bIgnoreSelf",
+          "kind": "BoolProperty",
+          "offset": 360,
+          "size": 1
+        },
+        {
+          "name": "TraceColor",
+          "kind": "StructProperty",
+          "offset": 364,
+          "size": 16
+        },
+        {
+          "name": "TraceHitColor",
+          "kind": "StructProperty",
+          "offset": 380,
+          "size": 16
+        },
+        {
+          "name": "DrawTime",
+          "kind": "FloatProperty",
+          "offset": 396,
+          "size": 4
+        },
+        {
+          "name": "ReturnValue",
+          "kind": "BoolProperty",
+          "offset": 400,
+          "size": 1
+        }
+      ]
+    },
+    {
+      "name": "K2_LineTraceComponent",
+      "owner": "PrimitiveComponent",
+      "size": 369,
+      "parms": 10,
+      "flags": "0x4c20403",
+      "native_rva": "0x38b4ab0",
+      "fields": [
+        {
+          "name": "TraceStart",
+          "kind": "StructProperty",
+          "offset": 0,
+          "size": 24
+        },
+        {
+          "name": "TraceEnd",
+          "kind": "StructProperty",
+          "offset": 24,
+          "size": 24
+        },
+        {
+          "name": "bTraceComplex",
+          "kind": "BoolProperty",
+          "offset": 48,
+          "size": 1
+        },
+        {
+          "name": "bShowTrace",
+          "kind": "BoolProperty",
+          "offset": 49,
+          "size": 1
+        },
+        {
+          "name": "bPersistentShowTrace",
+          "kind": "BoolProperty",
+          "offset": 50,
+          "size": 1
+        },
+        {
+          "name": "HitLocation",
+          "kind": "StructProperty",
+          "offset": 56,
+          "size": 24
+        },
+        {
+          "name": "HitNormal",
+          "kind": "StructProperty",
+          "offset": 80,
+          "size": 24
+        },
+        {
+          "name": "BoneName",
+          "kind": "NameProperty",
+          "offset": 104,
+          "size": 8
+        },
+        {
+          "name": "OutHit",
+          "kind": "StructProperty",
+          "offset": 112,
+          "size": 256
+        },
+        {
+          "name": "ReturnValue",
+          "kind": "BoolProperty",
+          "offset": 368,
+          "size": 1
+        }
+      ]
+    }
+  ],
+  "qualification_limit": "No real mesh query or server damage verification in this audit"
+}

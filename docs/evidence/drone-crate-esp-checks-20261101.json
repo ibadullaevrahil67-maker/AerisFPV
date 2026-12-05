@@ -1,0 +1,77 @@
+{
+  "source_revision": "dcc223b636da8aa0174ee26b94cf72b4ea217075",
+  "build_command": ".\\build.ps1 -BuildDirectory build\\drone-crate-esp",
+  "build_exit": 0,
+  "ctest_passed": 16,
+  "ctest_total": 16,
+  "ctest_seconds": 11.05,
+  "renderer_passed": true,
+  "native_abi_passed": true,
+  "native_guidance_checks": 11212,
+  "live_read_only_probes": {
+    "on": {
+      "build": "0.2.9-dcc223b636da",
+      "state": "ready",
+      "reason": "",
+      "pid": 23876,
+      "valid_samples": 67,
+      "invalid_samples": 1,
+      "drone_crates": 31,
+      "characters": 14,
+      "objects": 99830,
+      "objectives": 5,
+      "gameplay": true,
+      "acquisition_ms": 5.7653,
+      "connection": {
+        "candidates": 2,
+        "incompatible": 0,
+        "mode": "automatic",
+        "qualified": 1,
+        "unreadable": 1
+      }
+    },
+    "off": {
+      "build": "0.2.9-dcc223b636da",
+      "state": "ready",
+      "reason": "",
+      "pid": 23876,
+      "valid_samples": 1,
+      "invalid_samples": 1,
+      "drone_crates": 0,
+      "characters": 14,
+      "objects": 99903,
+      "objectives": 5,
+      "gameplay": true,
+      "acquisition_ms": 5.5667,
+      "connection": {
+        "candidates": 2,
+        "incompatible": 0,
+        "mode": "automatic",
+        "qualified": 1,
+        "unreadable": 1
+      }
+    }
+  },
+  "probe_commands": [
+    "build/drone-crate-esp/Release/AerisFPV.exe --probe 3 --root build/crate-probe-on",
+    "build/drone-crate-esp/Release/AerisFPV.exe --probe 1 --root build/crate-probe-off"
+  ],
+  "probe_config": {
+    "on": {
+      "schema": 1,
+      "esp_drone_crates": true
+    },
+    "off": {
+      "schema": 1,
+      "esp_drone_crates": false
+    }
+  },
+  "probe_exit_codes": [
+    0,
+    0
+  ],
+  "interactive_aeris_unchanged": true,
+  "gameplay_inputs_or_memory_writes": false,
+  "gui_automation_used": false,
+  "visual_game_acceptance": "pending"
+}

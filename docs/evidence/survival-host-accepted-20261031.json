@@ -1,0 +1,228 @@
+{
+  "build": "0.2.9-8a9ab159111e",
+  "game_sha256": "b9ccb018c5685fd35b31caa819cfc74e6264ed8cce9b63c4179cdaa71120f38e",
+  "user_result": "User confirmed both toggles visible, infinite ammo and immunity work: все работает",
+  "environment": "own authoritative host; remote not tested",
+  "runtime_summary": {
+    "god_active": true,
+    "god_blocked": false,
+    "ammo_active": true,
+    "ammo_prevented": 110,
+    "ammo_magazine": 30,
+    "ammo_capacity": 30
+  },
+  "agent_errors": 0,
+  "events": [
+    {
+      "build": "0.2.9-8a9ab159111e",
+      "data": {
+        "capacity": 30,
+        "event": "ammo_inventory_qualified",
+        "magazine": 30,
+        "scope": "own_active_authoritative_inventory_item"
+      },
+      "event": "ammo_inventory_qualified",
+      "utc": "2026-10-31T17:03:52.045Z"
+    },
+    {
+      "build": "0.2.9-8a9ab159111e",
+      "data": {
+        "capacity": 30,
+        "event": "ammo_consumption_prevented",
+        "magazine_before": 30,
+        "requested_count": 1,
+        "scope": "own_active_server_inventory"
+      },
+      "event": "ammo_consumption_prevented",
+      "utc": "2026-10-31T17:03:52.271Z"
+    },
+    {
+      "build": "0.2.9-8a9ab159111e",
+      "data": {
+        "capacity": 30,
+        "event": "ammo_consumption_prevented",
+        "magazine_before": 30,
+        "requested_count": 1,
+        "scope": "own_active_server_inventory"
+      },
+      "event": "ammo_consumption_prevented",
+      "utc": "2026-10-31T17:03:52.376Z"
+    },
+    {
+      "build": "0.2.9-8a9ab159111e",
+      "data": {
+        "capacity": 30,
+        "event": "ammo_consumption_prevented",
+        "magazine_before": 30,
+        "requested_count": 1,
+        "scope": "own_active_server_inventory"
+      },
+      "event": "ammo_consumption_prevented",
+      "utc": "2026-10-31T17:03:52.477Z"
+    },
+    {
+      "build": "0.2.9-8a9ab159111e",
+      "data": {
+        "capacity": 30,
+        "event": "ammo_consumption_prevented",
+        "magazine_before": 30,
+        "requested_count": 1,
+        "scope": "own_active_server_inventory"
+      },
+      "event": "ammo_consumption_prevented",
+      "utc": "2026-10-31T17:03:52.581Z"
+    },
+    {
+      "build": "0.2.9-8a9ab159111e",
+      "data": {
+        "capacity": 30,
+        "event": "ammo_consumption_prevented",
+        "magazine_before": 30,
+        "requested_count": 1,
+        "scope": "own_active_server_inventory"
+      },
+      "event": "ammo_consumption_prevented",
+      "utc": "2026-10-31T17:03:52.683Z"
+    },
+    {
+      "build": "0.2.9-8a9ab159111e",
+      "data": {
+        "capacity": 30,
+        "event": "ammo_consumption_prevented",
+        "magazine_before": 30,
+        "requested_count": 1,
+        "scope": "own_active_server_inventory"
+      },
+      "event": "ammo_consumption_prevented",
+      "utc": "2026-10-31T17:03:52.787Z"
+    },
+    {
+      "build": "0.2.9-8a9ab159111e",
+      "data": {
+        "capacity": 30,
+        "event": "ammo_consumption_prevented",
+        "magazine_before": 30,
+        "requested_count": 1,
+        "scope": "own_active_server_inventory"
+      },
+      "event": "ammo_consumption_prevented",
+      "utc": "2026-10-31T17:03:52.884Z"
+    },
+    {
+      "build": "0.2.9-8a9ab159111e",
+      "data": {
+        "capacity": 30,
+        "event": "ammo_consumption_prevented",
+        "magazine_before": 30,
+        "requested_count": 1,
+        "scope": "own_active_server_inventory"
+      },
+      "event": "ammo_consumption_prevented",
+      "utc": "2026-10-31T17:03:52.984Z"
+    },
+    {
+      "build": "0.2.9-8a9ab159111e",
+      "data": {
+        "capacity": 30,
+        "event": "ammo_consumption_prevented",
+        "magazine_before": 30,
+        "requested_count": 1,
+        "scope": "own_active_server_inventory"
+      },
+      "event": "ammo_consumption_prevented",
+      "utc": "2026-10-31T17:03:53.088Z"
+    },
+    {
+      "build": "0.2.9-8a9ab159111e",
+      "data": {
+        "capacity": 30,
+        "event": "ammo_consumption_prevented",
+        "magazine_before": 30,
+        "requested_count": 1,
+        "scope": "own_active_server_inventory"
+      },
+      "event": "ammo_consumption_prevented",
+      "utc": "2026-10-31T17:03:53.193Z"
+    },
+    {
+      "build": "0.2.9-8a9ab159111e",
+      "data": {
+        "capacity": 30,
+        "event": "ammo_consumption_prevented",
+        "magazine_before": 30,
+        "requested_count": 1,
+        "scope": "own_active_server_inventory"
+      },
+      "event": "ammo_consumption_prevented",
+      "utc": "2026-10-31T17:03:57.436Z"
+    },
+    {
+      "build": "0.2.9-8a9ab159111e",
+      "data": {
+        "capacity": 30,
+        "event": "ammo_consumption_prevented",
+        "magazine_before": 30,
+        "requested_count": 1,
+        "scope": "own_active_server_inventory"
+      },
+      "event": "ammo_consumption_prevented",
+      "utc": "2026-10-31T17:04:02.635Z"
+    },
+    {
+      "build": "0.2.9-8a9ab159111e",
+      "data": {
+        "event": "god_effect_applied",
+        "gameplay": "incoming_damage_test_pending",
+        "handle": 121,
+        "immunity_after": 1,
+        "immunity_before": 0,
+        "path": "native_infinite_GE_DamageImmunity_on_own_authoritative_ASC"
+      },
+      "event": "god_effect_applied",
+      "utc": "2026-10-31T17:04:07.472Z"
+    },
+    {
+      "build": "0.2.9-8a9ab159111e",
+      "data": {
+        "event": "god_effect_released",
+        "handle": 121,
+        "remaining_immunity_count": 0,
+        "removed": true,
+        "scope": "only_own_effect_handle"
+      },
+      "event": "god_effect_released",
+      "utc": "2026-10-31T17:04:22.587Z"
+    },
+    {
+      "build": "0.2.9-8a9ab159111e",
+      "data": {
+        "event": "god_effect_applied",
+        "gameplay": "incoming_damage_test_pending",
+        "handle": 122,
+        "immunity_after": 1,
+        "immunity_before": 0,
+        "path": "native_infinite_GE_DamageImmunity_on_own_authoritative_ASC"
+      },
+      "event": "god_effect_applied",
+      "utc": "2026-10-31T17:04:23.638Z"
+    },
+    {
+      "build": "0.2.9-8a9ab159111e",
+      "data": {
+        "event": "god_restore_abandoned",
+        "reason": "expired_owner_during_detach"
+      },
+      "event": "god_restore_abandoned",
+      "utc": "2026-10-31T17:05:47.970Z"
+    }
+  ],
+  "verification_limit": "User gameplay acceptance plus actual server effect/tag and native inventory observations; not a guarantee for every damage type or inventory item",
+  "host_authority_observed": true,
+  "runtime_summary_at": "2026-10-31T17:05:47.770Z",
+  "latest_snapshot": {
+    "utc": "2026-10-31T17:06:51.920Z",
+    "state": "ready",
+    "server_authority": false,
+    "reason": ""
+  }
+}

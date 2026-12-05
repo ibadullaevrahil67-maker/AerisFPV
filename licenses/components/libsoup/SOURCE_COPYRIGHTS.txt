@@ -1,0 +1,1042 @@
+Source: libsoup/soup-client-input-stream.c
+/*
+ * soup-client-input-stream.c
+ *
+ * Copyright 2010-2012 Red Hat, Inc.
+ */
+
+Source: libsoup/soup-client-input-stream.h
+/*
+ * Copyright 2010-2012 Red Hat, Inc.
+ */
+
+Source: libsoup/soup-client-message-io.c, libsoup/soup-client-message-io.h, libsoup/soup-logger-input-stream.h, libsoup/soup-logger-private.h, libsoup/soup-message-headers-private.h, libsoup/auth/soup-tls-interaction.h
+/*
+ * Copyright (C) 2021 Igalia S.L.
+ */
+
+Source: libsoup/soup-connection-manager.c, libsoup/soup-connection-manager.h
+/*
+ * Copyright 2022 Igalia S.L.
+ */
+
+Source: libsoup/soup-connection.c
+/*
+ * soup-connection.c: A single HTTP/HTTPS connection
+ *
+ * Copyright (C) 2000-2003, Ximian, Inc.
+ */
+
+Source: libsoup/soup-connection.h, libsoup/soup-message-io-completion.h, libsoup/soup-message-private.h, libsoup/soup-message.h, libsoup/soup-misc.h, libsoup/soup-session-private.h
+/*
+ * Copyright (C) 2000-2003, Ximian, Inc.
+ */
+
+Source: libsoup/soup-date-utils-private.h, libsoup/soup-date-utils.c, libsoup/soup-date-utils.h
+/*
+ * Copyright (C) 2020 Igalia, S.L.
+ *
+ * This library is free software; you can redistribute it and/or
+ * modify it under the terms of the GNU Library General Public
+ * License as published by the Free Software Foundation; either
+ * version 2 of the License, or (at your option) any later version.
+ *
+ * This library is distributed in the hope that it will be useful,
+ * but WITHOUT ANY WARRANTY; without even the implied warranty of
+ * MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU
+ * Library General Public License for more details.
+ *
+ * You should have received a copy of the GNU Library General Public License
+ * along with this library; see the file COPYING.LIB.  If not, write to
+ * the Free Software Foundation, Inc., 51 Franklin Street, Fifth Floor,
+ * Boston, MA 02110-1301, USA.
+ */
+
+Source: libsoup/soup-filter-input-stream.c
+/*
+ * soup-filter-input-stream.c
+ *
+ * Copyright 2012 Red Hat, Inc.
+ */
+
+Source: libsoup/soup-filter-input-stream.h, libsoup/soup-io-stream.h, libsoup/http1/soup-body-input-stream.h, libsoup/http1/soup-body-output-stream.h
+/*
+ * Copyright 2012 Red Hat, Inc.
+ */
+
+Source: libsoup/soup-form.c
+/*
+ * Copyright 2008 Red Hat, Inc.
+ */
+
+Source: libsoup/soup-form.h
+/* 
+ * Copyright 2008 Red Hat, Inc.
+ */
+
+Source: libsoup/soup-headers.c
+/*
+ * soup-headers.c: HTTP message header parsing
+ *
+ * Copyright (C) 2001-2003, Ximian, Inc.
+ */
+
+Source: libsoup/soup-headers.h, libsoup/auth/soup-auth.h
+/*
+ * Copyright (C) 2001-2003, Ximian, Inc.
+ */
+
+Source: libsoup/soup-http2-utils.c, libsoup/soup-http2-utils.h
+/*
+ * Copyright 2022 Igalia, S.L.
+ */
+
+Source: libsoup/soup-init.c, libsoup/soup-session.c
+/*
+ * soup-session.c
+ *
+ * Copyright (C) 2000-2003, Ximian, Inc.
+ */
+
+Source: libsoup/soup-io-stream.c
+/*
+ * soup-io-stream.c
+ *
+ * Copyright 2012 Red Hat, Inc.
+ */
+
+Source: libsoup/soup-logger-input-stream.c
+/* soup-logger-stream.c
+ *
+ * Copyright (C) 2021 Igalia S.L.
+ */
+
+Source: libsoup/soup-logger.c
+/*
+ * soup-logger.c
+ *
+ * Copyright (C) 2001-2004 Novell, Inc.
+ * Copyright (C) 2008 Red Hat, Inc.
+ * Copyright (C) 2013 Igalia, S.L.
+ */
+
+Source: libsoup/soup-logger.h, libsoup/soup-method.h, libsoup/soup-multipart.h, libsoup/soup-session-feature-private.h, libsoup/soup-session-feature.h, libsoup/cookies/soup-cookie-jar-text.h
+/*
+ * Copyright (C) 2008 Red Hat, Inc.
+ */
+
+Source: libsoup/soup-message-headers.c
+/*
+ * soup-message-headers.c: HTTP message header arrays
+ *
+ * Copyright (C) 2007, 2008 Red Hat, Inc.
+ */
+
+Source: libsoup/soup-message-headers.h
+/*
+ * Copyright (C) 2005 Novell, Inc.
+ */
+
+Source: libsoup/soup-message-metrics-private.h, libsoup/soup-message-metrics.h
+/*
+ * Copyright 2021 Igalia S.L.
+ */
+
+Source: libsoup/soup-message-metrics.c
+/*
+ * soup-message-metrics.c
+ *
+ * Copyright (C) 2021 Igalia S.L.
+ */
+
+Source: libsoup/soup-message-queue-item.c
+/*
+ * soup-message-queue-item.c: Message queue item
+ *
+ * Copyright (C) 2003 Novell, Inc.
+ * Copyright (C) 2008 Red Hat, Inc.
+ * Copyright (C) 2021 Igalia S.L.
+ */
+
+Source: libsoup/soup-message-queue-item.h
+/*
+ * Copyright (C) 2003 Novell, Inc.
+ * Copyright (C) 2008 Red Hat, Inc.
+ * Copyright (C) 2021 Igalia S.L.
+ */
+
+Source: libsoup/soup-message.c
+/*
+ * soup-message.c: HTTP request/response
+ *
+ * Copyright (C) 2000-2003, Ximian, Inc.
+ */
+
+Source: libsoup/soup-method.c
+/*
+ * soup-method.c: declarations of _SOUP_METHOD_* variables
+ *
+ * Copyright (C) 2008 Red Hat, Inc.
+ */
+
+Source: libsoup/soup-misc.c
+/*
+ * soup-misc.c: Miscellaneous functions
+
+ * Copyright (C) 2000-2003, Ximian, Inc.
+ */
+
+Source: libsoup/soup-multipart-input-stream.c
+/*
+ * soup-multipart-input-stream.c
+ *
+ * Copyright (C) 2012 Collabora Ltd.
+ */
+
+Source: libsoup/soup-multipart-input-stream.h
+/*
+ * Copyright (C) 2012 Collabora Ltd.
+ */
+
+Source: libsoup/soup-multipart.c
+/*
+ * soup-multipart.c: multipart HTTP message bodies
+ *
+ * Copyright (C) 2008 Red Hat, Inc.
+ */
+
+Source: libsoup/soup-session-feature.c
+/*
+ * soup-session-feature.c: Miscellaneous session feature-provider interface
+ *
+ * Copyright (C) 2008 Red Hat, Inc.
+ */
+
+Source: libsoup/soup-socket-properties.c
+/*
+ * Copyright 2013 Red Hat, Inc.
+ */
+
+Source: libsoup/soup-socket-properties.h
+/*
+ * Copyright 2011-2014 Red Hat, Inc.
+ */
+
+Source: libsoup/soup-status.c
+/*
+ * soup-status.c: Status code descriptions
+ *
+ * Copyright (C) 2001-2003, Ximian, Inc.
+ */
+
+Source: libsoup/soup-status.h
+/*
+ * soup-status.h: HTTP status code and status class definitions
+ *
+ * Copyright (C) 2001-2003, Ximian, Inc.
+ */
+
+Source: libsoup/soup-tld.c
+/*
+ * soup-tld.c
+ *
+ * Copyright (C) 2012 Igalia S.L.
+ */
+
+Source: libsoup/soup-tld.h
+/*
+ * Copyright (C) 2012 Igalia S.L.
+ */
+
+Source: libsoup/soup-types-private.h, libsoup/soup-types.h
+/*
+ * Copyright (C) 2003, Ximian, Inc.
+ */
+
+Source: libsoup/soup-uri-utils-private.h
+/* 
+ * Copyright 1999-2002 Ximian, Inc.
+ * Copyright 2020 Igalia, S.L.
+ */
+
+Source: libsoup/soup-uri-utils.c
+/* soup-uri-utils.c
+ *
+ * Copyright 2020 Igalia S.L.
+ * Copyright 1999-2003 Ximian, Inc.
+ *
+ * This file is free software; you can redistribute it and/or modify it
+ * under the terms of the GNU Lesser General Public License as
+ * published by the Free Software Foundation; either version 2 of the
+ * License, or (at your option) any later version.
+ *
+ * This file is distributed in the hope that it will be useful, but
+ * WITHOUT ANY WARRANTY; without even the implied warranty of
+ * MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU
+ * Lesser General Public License for more details.
+ *
+ * You should have received a copy of the GNU Lesser General Public
+ * License along with this program.  If not, see <http://www.gnu.org/licenses/>.
+ *
+ * SPDX-License-Identifier: LGPL-2.0-or-later
+ */
+
+Source: libsoup/soup-uri-utils.h
+/* 
+ * Copyright 1999-2002 Ximian, Inc.
+ */
+
+Source: libsoup/soup-version.c
+/*
+ * soup-version.c: Version information
+ *
+ * Copyright (C) 2012 Igalia S.L.
+ */
+
+Source: libsoup/soup-version.h.in
+/*
+ * soup-version.h: Version information
+ *
+ * Copyright (C) 2012 Igalia S.L.
+ */
+
+Source: libsoup/auth/soup-auth-basic.c
+/*
+ * soup-auth-basic.c: HTTP Basic Authentication
+ *
+ * Copyright (C) 2001-2003, Ximian, Inc.
+ */
+
+Source: libsoup/auth/soup-auth-digest.c
+/*
+ * soup-auth-digest.c: HTTP Digest Authentication
+ *
+ * Copyright (C) 2001-2003, Ximian, Inc.
+ */
+
+Source: libsoup/auth/soup-auth-manager.c
+/*
+ * soup-auth-manager.c: SoupAuth manager for SoupSession
+ *
+ * Copyright (C) 2007 Red Hat, Inc.
+ */
+
+Source: libsoup/auth/soup-auth-manager.h, libsoup/auth/soup-auth-ntlm.h
+/*
+ * Copyright (C) 2007 Red Hat, Inc.
+ */
+
+Source: libsoup/auth/soup-auth-negotiate.c
+/*
+ * soup-auth-negotiate.c: HTTP Negotiate Authentication helper
+ *
+ * Copyright (C) 2009,2013 Guido Guenther <agx@sigxcpu.org>
+ * Copyright (C) 2016 Red Hat, Inc.
+ */
+
+Source: libsoup/auth/soup-auth-negotiate.h
+/*
+ * Copyright (C) 2010 Guido Guenther <agx@sigxcpu.org>
+ * Copyright (C) 2016 Red Hat, Inc.
+ */
+
+Source: libsoup/auth/soup-auth-ntlm.c
+/*
+ * soup-auth-ntlm.c: HTTP NTLM Authentication helper
+ *
+ * Copyright (C) 2007 Red Hat, Inc.
+ */
+
+Source: libsoup/auth/soup-auth.c
+/*
+ * soup-auth.c: HTTP Authentication framework
+ *
+ * Copyright (C) 2001-2003, Ximian, Inc.
+ */
+
+Source: libsoup/auth/soup-connection-auth.c
+/*
+ * soup-connection-auth.c: Abstract base class for hacky Microsoft
+ * connection-based auth mechanisms (NTLM and Negotiate)
+ *
+ * Copyright (C) 2010 Red Hat, Inc.
+ */
+
+Source: libsoup/auth/soup-connection-auth.h, libsoup/content-sniffer/soup-content-sniffer-stream.h
+/*
+ * Copyright (C) 2010 Red Hat, Inc.
+ */
+
+Source: libsoup/auth/soup-tls-interaction.c
+/*
+ * soup-tls-interaction.c: TLS interaction implementation
+ *
+ * Copyright (C) 2021 Igalia S.L.
+ */
+
+Source: libsoup/cache/soup-cache-client-input-stream.c
+/*
+ * soup-cache-client-input-stream.c
+ *
+ * Copyright 2015 Igalia S.L.
+ */
+
+Source: libsoup/cache/soup-cache-client-input-stream.h
+/*
+ * Copyright 2015 Igalia S.L.
+ */
+
+Source: libsoup/cache/soup-cache-input-stream.c, libsoup/content-decoder/soup-content-processor.c, libsoup/content-decoder/soup-content-processor.h
+/*
+ * Copyright (C) 2012 Igalia, S.L.
+ */
+
+Source: libsoup/cache/soup-cache-private.h
+/*
+ * soup-cache-private.h:
+ *
+ * Copyright (C) 2010 Igalia, S.L.
+ *
+ * This library is free software; you can redistribute it and/or
+ * modify it under the terms of the GNU Library General Public
+ * License as published by the Free Software Foundation; either
+ * version 2 of the License, or (at your option) any later version.
+ *
+ * This library is distributed in the hope that it will be useful,
+ * but WITHOUT ANY WARRANTY; without even the implied warranty of
+ * MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU
+ * Library General Public License for more details.
+ *
+ * You should have received a copy of the GNU Library General Public License
+ * along with this library; see the file COPYING.LIB.  If not, write to
+ * the Free Software Foundation, Inc., 51 Franklin Street, Fifth Floor,
+ * Boston, MA 02110-1301, USA.
+ */
+
+Source: libsoup/cache/soup-cache.c
+/*
+ * soup-cache.c
+ *
+ * Copyright (C) 2009, 2010 Igalia S.L.
+ *
+ * This library is free software; you can redistribute it and/or
+ * modify it under the terms of the GNU Library General Public
+ * License as published by the Free Software Foundation; either
+ * version 2 of the License, or (at your option) any later version.
+ *
+ * This library is distributed in the hope that it will be useful,
+ * but WITHOUT ANY WARRANTY; without even the implied warranty of
+ * MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU
+ * Library General Public License for more details.
+ *
+ * You should have received a copy of the GNU Library General Public License
+ * along with this library; see the file COPYING.LIB.  If not, write to
+ * the Free Software Foundation, Inc., 51 Franklin Street, Fifth Floor,
+ * Boston, MA 02110-1301, USA.
+ */
+
+Source: libsoup/cache/soup-cache.h
+/*
+ * soup-cache.h:
+ *
+ * Copyright (C) 2009, 2010 Igalia, S.L.
+ *
+ * This library is free software; you can redistribute it and/or
+ * modify it under the terms of the GNU Library General Public
+ * License as published by the Free Software Foundation; either
+ * version 2 of the License, or (at your option) any later version.
+ *
+ * This library is distributed in the hope that it will be useful,
+ * but WITHOUT ANY WARRANTY; without even the implied warranty of
+ * MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU
+ * Library General Public License for more details.
+ *
+ * You should have received a copy of the GNU Library General Public License
+ * along with this library; see the file COPYING.LIB.  If not, write to
+ * the Free Software Foundation, Inc., 51 Franklin Street, Fifth Floor,
+ * Boston, MA 02110-1301, USA.
+ */
+
+Source: libsoup/content-decoder/soup-brotli-decompressor.c
+/* soup-brotli-decompressor.c
+ *
+ * Copyright 2019 Igalia S.L.
+ *
+ * This file is free software; you can redistribute it and/or modify it
+ * under the terms of the GNU Lesser General Public License as
+ * published by the Free Software Foundation; either version 2 of the
+ * License, or (at your option) any later version.
+ *
+ * This file is distributed in the hope that it will be useful, but
+ * WITHOUT ANY WARRANTY; without even the implied warranty of
+ * MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU
+ * Lesser General Public License for more details.
+ *
+ * You should have received a copy of the GNU Lesser General Public
+ * License along with this program.  If not, see <http://www.gnu.org/licenses/>.
+ *
+ * SPDX-License-Identifier: LGPL-2.0-or-later
+ */
+
+Source: libsoup/content-decoder/soup-brotli-decompressor.h
+/* soup-brotli-decompressor.h
+ *
+ * Copyright 2019 Igalia S.L.
+ *
+ * This file is free software; you can redistribute it and/or modify it
+ * under the terms of the GNU Lesser General Public License as
+ * published by the Free Software Foundation; either version 2 of the
+ * License, or (at your option) any later version.
+ *
+ * This file is distributed in the hope that it will be useful, but
+ * WITHOUT ANY WARRANTY; without even the implied warranty of
+ * MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU
+ * Lesser General Public License for more details.
+ *
+ * You should have received a copy of the GNU Lesser General Public
+ * License along with this program.  If not, see <http://www.gnu.org/licenses/>.
+ *
+ * SPDX-License-Identifier: LGPL-2.0-or-later
+ */
+
+Source: libsoup/content-decoder/soup-content-decoder.c
+/*
+ * soup-content-decoder.c
+ *
+ * Copyright (C) 2009 Red Hat, Inc.
+ */
+
+Source: libsoup/content-decoder/soup-content-decoder.h
+/*
+ * Copyright (C) 2009 Red Hat, Inc.
+ */
+
+Source: libsoup/content-decoder/soup-converter-wrapper.c
+/*
+ * soup-converter-wrapper.c
+ *
+ * Copyright 2011 Red Hat, Inc.
+ */
+
+Source: libsoup/content-decoder/soup-converter-wrapper.h
+/*
+ * Copyright 2011 Red Hat, Inc.
+ */
+
+Source: libsoup/content-sniffer/soup-content-sniffer-stream.c
+/*
+ * soup-content-sniffer-stream.c
+ *
+ * Copyright (C) 2010 Red Hat, Inc.
+ */
+
+Source: libsoup/content-sniffer/soup-content-sniffer.c
+/*
+ * soup-content-sniffer.c
+ *
+ * Copyright (C) 2009, 2013 Gustavo Noronha Silva.
+ *
+ * This code implements the following specification:
+ *
+ *  http://mimesniff.spec.whatwg.org/ as of 11 June 2013
+ */
+
+Source: libsoup/content-sniffer/soup-content-sniffer.h
+/*
+ * Copyright (C) 2009 Gustavo Noronha Silva.
+ */
+
+Source: libsoup/cookies/soup-cookie-jar-db.c
+/*
+ * soup-cookie-jar-db.c: database-based cookie storage
+ *
+ * Using danw's soup-cookie-jar-text as template
+ * Copyright (C) 2008 Diego Escalante Urrelo
+ * Copyright (C) 2009 Collabora Ltd.
+ */
+
+Source: libsoup/cookies/soup-cookie-jar-db.h
+/*
+ * Copyright (C) 2008 Diego Escalante Urrelo
+ */
+
+Source: libsoup/cookies/soup-cookie-jar-text.c
+/*
+ * soup-cookie-jar-text.c: cookies.txt-based cookie storage
+ *
+ * Copyright (C) 2007, 2008 Red Hat, Inc.
+ */
+
+Source: libsoup/cookies/soup-cookie-jar.c
+/*
+ * soup-cookie-jar.c
+ *
+ * Copyright (C) 2008 Red Hat, Inc.
+ */
+
+Source: libsoup/cookies/soup-cookie.c
+/*
+ * soup-cookie.c
+ *
+ * Copyright (C) 2007 Red Hat, Inc.
+ */
+
+Source: libsoup/cookies/soup-cookie.h
+/* 
+ * Copyright 2007, 2008 Red Hat, Inc.
+ */
+
+Source: libsoup/hsts/soup-hsts-enforcer-db.c
+/*
+ * soup-hsts-enforcer-db.c: persistent HTTP Strict Transport Security feature
+ *
+ * Using soup-cookie-jar-db as template
+ * Copyright (C) 2016, 2017, 2018 Igalia S.L.
+ * Copyright (C) 2017, 2018 Metrological Group B.V.
+ */
+
+Source: libsoup/hsts/soup-hsts-enforcer-db.h, libsoup/hsts/soup-hsts-enforcer.h, libsoup/hsts/soup-hsts-policy.h
+/*
+ * Copyright (C) 2016, 2017, 2018 Igalia S.L.
+ * Copyright (C) 2017, 2018 Metrological Group B.V.
+ */
+
+Source: libsoup/hsts/soup-hsts-enforcer.c
+/*
+ * soup-hsts-enforcer.c: HTTP Strict Transport Security enforcer session feature
+ *
+ * Copyright (C) 2016, 2017, 2018 Igalia S.L.
+ * Copyright (C) 2017, 2018 Metrological Group B.V.
+ */
+
+Source: libsoup/hsts/soup-hsts-policy.c
+/*
+ * soup-hsts-policy.c: HSTS policy structure
+ *
+ * Copyright (C) 2016, 2017, 2018 Igalia S.L.
+ * Copyright (C) 2017, 2018 Metrological Group B.V.
+ */
+
+Source: libsoup/http1/soup-body-input-stream.c
+/*
+ * soup-body-input-stream.c
+ *
+ * Copyright 2012 Red Hat, Inc.
+ */
+
+Source: libsoup/http1/soup-body-output-stream.c
+/*
+ * soup-body-output-stream.c
+ *
+ * Copyright 2012 Red Hat, Inc.
+ */
+
+Source: libsoup/http1/soup-client-message-io-http1.c
+/*
+ * soup-message-io.c: HTTP message I/O
+ *
+ * Copyright (C) 2000-2003, Ximian, Inc.
+ */
+
+Source: libsoup/http1/soup-message-io-data.c
+/*
+ * soup-message-io-data.c: HTTP message I/O data
+ *
+ * Copyright (C) 2000-2003, Ximian, Inc.
+ */
+
+Source: libsoup/http1/soup-message-io-source.c, libsoup/http1/soup-message-io-source.h
+/*
+ * soup-message-io-source.c
+ *
+ * Copyright (C) 2000-2003, Ximian, Inc.
+ * Copyright (C) 2021 Igalia S.L.
+ */
+
+Source: libsoup/http2/soup-body-input-stream-http2.c
+/* GIO - GLib Input, Output and Streaming Library
+ * 
+ * Copyright (C) 2006-2007 Red Hat, Inc.
+ * Copyright 2021 Igalia S.L.
+ *
+ * This library is free software; you can redistribute it and/or
+ * modify it under the terms of the GNU Lesser General Public
+ * License as published by the Free Software Foundation; either
+ * version 2.1 of the License, or (at your option) any later version.
+ *
+ * This library is distributed in the hope that it will be useful,
+ * but WITHOUT ANY WARRANTY; without even the implied warranty of
+ * MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU
+ * Lesser General Public License for more details.
+ *
+ * You should have received a copy of the GNU Lesser General
+ * Public License along with this library; if not, see <http://www.gnu.org/licenses/>.
+ *
+ * Author: Christian Kellner <gicmo@gnome.org> 
+ */
+
+Source: libsoup/http2/soup-client-message-io-http2.c
+/* soup-message-io-http2.c
+ *
+ * Copyright 2021 Igalia S.L.
+ *
+ * This file is free software; you can redistribute it and/or modify it
+ * under the terms of the GNU Lesser General Public License as
+ * published by the Free Software Foundation; either version 2 of the
+ * License, or (at your option) any later version.
+ *
+ * This file is distributed in the hope that it will be useful, but
+ * WITHOUT ANY WARRANTY; without even the implied warranty of
+ * MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU
+ * Lesser General Public License for more details.
+ *
+ * You should have received a copy of the GNU Lesser General Public
+ * License along with this program.  If not, see <http://www.gnu.org/licenses/>.
+ *
+ * SPDX-License-Identifier: LGPL-2.0-or-later
+ */
+
+Source: libsoup/server/soup-auth-domain-basic.c
+/*
+ * soup-auth-domain-basic.c: HTTP Basic Authentication (server-side)
+ *
+ * Copyright (C) 2007 Novell, Inc.
+ */
+
+Source: libsoup/server/soup-auth-domain-basic.h, libsoup/server/soup-auth-domain-digest.h, libsoup/server/soup-auth-domain.h, libsoup/server/soup-path-map.h
+/*
+ * Copyright (C) 2007 Novell, Inc.
+ */
+
+Source: libsoup/server/soup-auth-domain-digest.c
+/*
+ * soup-auth-domain-digest.c: HTTP Digest Authentication (server-side)
+ *
+ * Copyright (C) 2007 Novell, Inc.
+ */
+
+Source: libsoup/server/soup-auth-domain-private.h
+/*
+ * Copyright (C) 2007 Novell, Inc.
+ * Copyright (C) 2022 Igalia S.L.
+ */
+
+Source: libsoup/server/soup-auth-domain.c
+/*
+ * soup-auth-domain.c: HTTP Authentication Domain (server-side)
+ *
+ * Copyright (C) 2007 Novell, Inc.
+ */
+
+Source: libsoup/server/soup-listener.c
+/*
+ * soup-listener.c: Socket listening networking code.
+ *
+ * Copyright (C) 2022 Igalia S.L.
+ * Copyright (C) 2000-2003, Ximian, Inc.
+ */
+
+Source: libsoup/server/soup-listener.h, libsoup/server/soup-server-connection.h
+/*
+ * Copyright (C) 2022 Igalia S.L.
+ * Copyright (C) 2000-2003, Ximian, Inc.
+ */
+
+Source: libsoup/server/soup-message-body.c
+/*
+ * soup-message-body.c: SoupMessage request/response bodies
+ *
+ * Copyright (C) 2000-2003, Ximian, Inc.
+ */
+
+Source: libsoup/server/soup-path-map.c
+/*
+ * soup-path-map.c: URI path prefix-matcher
+ *
+ * Copyright (C) 2007 Novell, Inc.
+ */
+
+Source: libsoup/server/soup-server-connection.c
+/*
+ * soup-server-connection.c: Connection networking code.
+ *
+ * Copyright (C) 2022 Igalia S.L.
+ * Copyright (C) 2000-2003, Ximian, Inc.
+ */
+
+Source: libsoup/server/soup-server-message-io.c, libsoup/server/soup-server-message-io.h, libsoup/server/http1/soup-server-message-io-http1.h, libsoup/server/http2/soup-server-message-io-http2.h
+/*
+ * Copyright (C) 2022 Igalia S.L.
+ */
+
+Source: libsoup/server/soup-server-message-private.h, libsoup/server/soup-server-message.h
+/*
+ * Copyright (C) 2020 Igalia S.L.
+ */
+
+Source: libsoup/server/soup-server-message.c
+/*
+ * soup-server-message.c: HTTP server request/response
+ *
+ * Copyright (C) 2020 Igalia S.L.
+ */
+
+Source: libsoup/server/soup-server-private.h
+/*
+ * Copyright (C) 2022, Igalia S.L.
+ */
+
+Source: libsoup/server/soup-server.c
+/*
+ * soup-server.c: Asynchronous HTTP server
+ *
+ * Copyright (C) 2001-2003, Ximian, Inc.
+ */
+
+Source: libsoup/websocket/soup-websocket-connection.c
+/*
+ * soup-websocket-connection.c: This file was originally part of Cockpit.
+ *
+ * Copyright 2013, 2014 Red Hat, Inc.
+ *
+ * Cockpit is free software; you can redistribute it and/or modify it
+ * under the terms of the GNU Lesser General Public License as published by
+ * the Free Software Foundation; either version 2.1 of the License, or
+ * (at your option) any later version.
+ *
+ * Cockpit is distributed in the hope that it will be useful, but
+ * WITHOUT ANY WARRANTY; without even the implied warranty of
+ * MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU
+ * Lesser General Public License for more details.
+ *
+ * You should have received a copy of the GNU Lesser General Public License
+ * along with this library; If not, see <http://www.gnu.org/licenses/>.
+ */
+
+Source: libsoup/websocket/soup-websocket-connection.h
+/*
+ * soup-websocket-connection.h: This file was originally part of Cockpit.
+ *
+ * Copyright 2013, 2014 Red Hat, Inc.
+ *
+ * Cockpit is free software; you can redistribute it and/or modify it
+ * under the terms of the GNU Lesser General Public License as published by
+ * the Free Software Foundation; either version 2.1 of the License, or
+ * (at your option) any later version.
+ *
+ * Cockpit is distributed in the hope that it will be useful, but
+ * WITHOUT ANY WARRANTY; without even the implied warranty of
+ * MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU
+ * Lesser General Public License for more details.
+ *
+ * You should have received a copy of the GNU Lesser General Public License
+ * along with this library; If not, see <http://www.gnu.org/licenses/>.
+ */
+
+Source: libsoup/websocket/soup-websocket-extension-deflate.c
+/*
+ * soup-websocket-extension-deflate.c
+ *
+ * Copyright (C) 2019 Igalia S.L.
+ *
+ * This library is free software; you can redistribute it and/or
+ * modify it under the terms of the GNU Library General Public
+ * License as published by the Free Software Foundation; either
+ * version 2 of the License, or (at your option) any later version.
+ *
+ * This library is distributed in the hope that it will be useful,
+ * but WITHOUT ANY WARRANTY; without even the implied warranty of
+ * MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU
+ * Library General Public License for more details.
+ *
+ * You should have received a copy of the GNU Library General Public License
+ * along with this library; see the file COPYING.LIB.  If not, write to
+ * the Free Software Foundation, Inc., 51 Franklin Street, Fifth Floor,
+ * Boston, MA 02110-1301, USA.
+ */
+
+Source: libsoup/websocket/soup-websocket-extension-deflate.h
+/*
+ * soup-websocket-extension-deflate.h
+ *
+ * Copyright (C) 2019 Igalia S.L.
+ *
+ * This library is free software; you can redistribute it and/or
+ * modify it under the terms of the GNU Library General Public
+ * License as published by the Free Software Foundation; either
+ * version 2 of the License, or (at your option) any later version.
+ *
+ * This library is distributed in the hope that it will be useful,
+ * but WITHOUT ANY WARRANTY; without even the implied warranty of
+ * MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU
+ * Library General Public License for more details.
+ *
+ * You should have received a copy of the GNU Library General Public License
+ * along with this library; see the file COPYING.LIB.  If not, write to
+ * the Free Software Foundation, Inc., 51 Franklin Street, Fifth Floor,
+ * Boston, MA 02110-1301, USA.
+ */
+
+Source: libsoup/websocket/soup-websocket-extension-manager-private.h
+/*
+ * soup-websocket-extension-manager-private.h
+ *
+ * Copyright (C) 2019 Igalia S.L.
+ *
+ * This library is free software; you can redistribute it and/or
+ * modify it under the terms of the GNU Library General Public
+ * License as published by the Free Software Foundation; either
+ * version 2 of the License, or (at your option) any later version.
+ *
+ * This library is distributed in the hope that it will be useful,
+ * but WITHOUT ANY WARRANTY; without even the implied warranty of
+ * MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU
+ * Library General Public License for more details.
+ *
+ * You should have received a copy of the GNU Library General Public License
+ * along with this library; see the file COPYING.LIB.  If not, write to
+ * the Free Software Foundation, Inc., 51 Franklin Street, Fifth Floor,
+ * Boston, MA 02110-1301, USA.
+ */
+
+Source: libsoup/websocket/soup-websocket-extension-manager.c
+/*
+ * soup-websocket-extension-manager.c
+ *
+ * Copyright (C) 2019 Igalia S.L.
+ *
+ * This library is free software; you can redistribute it and/or
+ * modify it under the terms of the GNU Library General Public
+ * License as published by the Free Software Foundation; either
+ * version 2 of the License, or (at your option) any later version.
+ *
+ * This library is distributed in the hope that it will be useful,
+ * but WITHOUT ANY WARRANTY; without even the implied warranty of
+ * MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU
+ * Library General Public License for more details.
+ *
+ * You should have received a copy of the GNU Library General Public License
+ * along with this library; see the file COPYING.LIB.  If not, write to
+ * the Free Software Foundation, Inc., 51 Franklin Street, Fifth Floor,
+ * Boston, MA 02110-1301, USA.
+ */
+
+Source: libsoup/websocket/soup-websocket-extension-manager.h
+/*
+ * soup-websocket-extension-manager.h
+ *
+ * Copyright (C) 2019 Igalia S.L.
+ *
+ * This library is free software; you can redistribute it and/or
+ * modify it under the terms of the GNU Library General Public
+ * License as published by the Free Software Foundation; either
+ * version 2 of the License, or (at your option) any later version.
+ *
+ * This library is distributed in the hope that it will be useful,
+ * but WITHOUT ANY WARRANTY; without even the implied warranty of
+ * MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU
+ * Library General Public License for more details.
+ *
+ * You should have received a copy of the GNU Library General Public License
+ * along with this library; see the file COPYING.LIB.  If not, write to
+ * the Free Software Foundation, Inc., 51 Franklin Street, Fifth Floor,
+ * Boston, MA 02110-1301, USA.
+ */
+
+Source: libsoup/websocket/soup-websocket-extension.c
+/*
+ * soup-websocket-extension.c
+ *
+ * Copyright (C) 2019 Igalia S.L.
+ *
+ * This library is free software; you can redistribute it and/or
+ * modify it under the terms of the GNU Library General Public
+ * License as published by the Free Software Foundation; either
+ * version 2 of the License, or (at your option) any later version.
+ *
+ * This library is distributed in the hope that it will be useful,
+ * but WITHOUT ANY WARRANTY; without even the implied warranty of
+ * MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU
+ * Library General Public License for more details.
+ *
+ * You should have received a copy of the GNU Library General Public License
+ * along with this library; see the file COPYING.LIB.  If not, write to
+ * the Free Software Foundation, Inc., 51 Franklin Street, Fifth Floor,
+ * Boston, MA 02110-1301, USA.
+ */
+
+Source: libsoup/websocket/soup-websocket-extension.h
+/*
+ * soup-websocket-extension.h
+ *
+ * Copyright (C) 2019 Igalia S.L.
+ *
+ * This library is free software; you can redistribute it and/or
+ * modify it under the terms of the GNU Library General Public
+ * License as published by the Free Software Foundation; either
+ * version 2 of the License, or (at your option) any later version.
+ *
+ * This library is distributed in the hope that it will be useful,
+ * but WITHOUT ANY WARRANTY; without even the implied warranty of
+ * MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU
+ * Library General Public License for more details.
+ *
+ * You should have received a copy of the GNU Library General Public License
+ * along with this library; see the file COPYING.LIB.  If not, write to
+ * the Free Software Foundation, Inc., 51 Franklin Street, Fifth Floor,
+ * Boston, MA 02110-1301, USA.
+ */
+
+Source: libsoup/websocket/soup-websocket.c
+/*
+ * soup-websocket.c: This file was originally part of Cockpit.
+ *
+ * Copyright 2013, 2014 Red Hat, Inc.
+ *
+ * Cockpit is free software; you can redistribute it and/or modify it
+ * under the terms of the GNU Lesser General Public License as published by
+ * the Free Software Foundation; either version 2.1 of the License, or
+ * (at your option) any later version.
+ *
+ * Cockpit is distributed in the hope that it will be useful, but
+ * WITHOUT ANY WARRANTY; without even the implied warranty of
+ * MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU
+ * Lesser General Public License for more details.
+ *
+ * You should have received a copy of the GNU Lesser General Public License
+ * along with this library; If not, see <http://www.gnu.org/licenses/>.
+ */
+
+Source: libsoup/websocket/soup-websocket.h
+/*
+ * soup-websocket.h: This file was originally part of Cockpit.
+ *
+ * Copyright 2013, 2014 Red Hat, Inc.
+ *
+ * Cockpit is free software; you can redistribute it and/or modify it
+ * under the terms of the GNU Lesser General Public License as published by
+ * the Free Software Foundation; either version 2.1 of the License, or
+ * (at your option) any later version.
+ *
+ * Cockpit is distributed in the hope that it will be useful, but
+ * WITHOUT ANY WARRANTY; without even the implied warranty of
+ * MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU
+ * Lesser General Public License for more details.
+ *
+ * You should have received a copy of the GNU Lesser General Public License
+ * along with this library; If not, see <http://www.gnu.org/licenses/>.
+ */
+
+Source: libsoup/server/http1/soup-server-message-io-http1.c
+/*
+ * soup-server-message-io-http1.c: HTTP message I/O
+ *
+ * Copyright (C) 2000-2003, Ximian, Inc.
+ */
+
+Source: libsoup/server/http2/soup-server-message-io-http2.c
+/*
+ * soup-server-message-io-http1.c: HTTP message I/O
+ *
+ * Copyright (C) 2022, Igalia S.L.
+ */

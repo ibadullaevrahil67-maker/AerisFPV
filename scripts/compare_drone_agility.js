@@ -1,0 +1,10 @@
+'use strict';
+const fs=require('fs'),vm=require('vm'),cp=require('child_process'),G=require('../agent/drone_guidance'),run=require('../tests/drone_agility_checks');
+const revision=process.argv[2],output=process.argv[3];
+if(!/^[0-9a-f]{7,40}$/.test(revision||''))throw Error('expected baseline Git commit');
+const sandbox={module:{exports:{}}};
+vm.runInNewContext(cp.execFileSync('git',['show',revision+':agent/drone_guidance.js'],{encoding:'utf8'}),sandbox);
+const measure=g=>{const failures=[];const reports=run(g,(ok,why)=>{if(!ok)failures.push(why);});return {contacts:reports.filter(r=>r.impact).length,scenarios:reports.length,failures,reports};};
+const report={scope:'same_numerical_scenarios_not_UE_or_server_acceptance',baseline_revision:revision,baseline:measure(sandbox.module.exports),current:measure(G)};
+if(output)fs.writeFileSync(output,JSON.stringify(report,null,2)+'\n');
+console.log(JSON.stringify(report,null,2));

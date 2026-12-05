@@ -1,0 +1,109 @@
+{
+  "build": "0.2.9-f4d94a109154",
+  "delivery": {
+    "source_revision": "f4d94a109154d708d17bfc6818d722ec682bf411",
+    "arguments": [
+      "--pid",
+      "25940",
+      "--verbose"
+    ],
+    "game_pid": 25940,
+    "aeris_pid": 2140,
+    "exe_sha256": "E8807B5A73C86FBF31DC1785A7931142F78E5A1369953300E4A9094A5D36B245"
+  },
+  "user_acceptance": {
+    "esp": "confirmed: Да, отображаются правильно",
+    "silent_damage": "confirmed by user: попадания тоже работают; distance not supplied"
+  },
+  "snapshot_utc": "2026-11-01T12:10:35.253Z",
+  "last_snapshot": {
+    "state": "ready",
+    "characters": 13,
+    "drones": 2,
+    "local_role": 2,
+    "server_authority": false,
+    "qualified_function_count": 21
+  },
+  "agent_utc": "2026-11-01T12:10:34.831Z",
+  "agent": {
+    "drone_geometry_ready": true,
+    "drone_redirects": 7,
+    "shot_calls": 34,
+    "shot_rejections": {
+      "drone_weapon_range": 28,
+      "no_eligible_target": 1,
+      "target_fov": 34,
+      "target_relation": 288,
+      "weapon_trace_range": 133
+    }
+  },
+  "drone_direction_events": 59,
+  "renderer": {
+    "backend": "aeris_d3d11_dcomp",
+    "camera_age_ms": 0.1369,
+    "capacity_timeouts": 0,
+    "capacity_wait_ms": 0.0011,
+    "device_errors": 0,
+    "entity_age_ms": 15.3723,
+    "late_camera_updates": 14176,
+    "presented": 14176,
+    "render_ms": 0.7464
+  },
+  "errors": {
+    "agent_error": 0,
+    "renderer_error": 0,
+    "script_error": 0,
+    "attach_error": 0
+  },
+  "release_probe": {
+    "acquisition_ms": 3.7083,
+    "build": "0.2.9-f4d94a109154",
+    "camera_fov": 79.99999237060547,
+    "characters": 13,
+    "characters_before_filter": 34,
+    "correction_suspected": false,
+    "drone_operators": 3,
+    "drones": 3,
+    "game_build_id": "23452483",
+    "gameplay": true,
+    "gameplay_reason": "qualified_FPVGameState_begun_play",
+    "generation": 2,
+    "invalid_samples": 1,
+    "local_role": 2,
+    "local_team": 0,
+    "measurement_seconds": 0.0,
+    "movement_mode": 0,
+    "named_characters": 10,
+    "objectives": 5,
+    "objects": 100113,
+    "pid": 25940,
+    "position_speed_mps": 0.0,
+    "probe_only": true,
+    "projection_aspect": 1.3331547975540161,
+    "projection_axis": 0,
+    "qualified_function_count": 21,
+    "reason": "",
+    "rejected": {
+      "dead_or_downed": 7,
+      "drone_current_owner": 4,
+      "drone_type_or_identity": 11
+    },
+    "server_authority": false,
+    "state": "ready",
+    "valid_samples": 121,
+    "velocity_mps": 0.0
+  },
+  "weapon_range_observation": {
+    "recorded_at_utc": "2026-11-01T12:10:35.499442+00:00",
+    "method": "hash-pinned read-only GUObject scan, own weapon Actor.Owner and live FProperty resolution; no writes/calls",
+    "ability_type": "GA_WeaponFire_AK-12_C",
+    "trace_range_m": 100,
+    "field": {
+      "name": "TraceMaxDistance",
+      "offset": 1168,
+      "size": 4,
+      "kind": "FloatProperty"
+    },
+    "local_role": 2
+  }
+}

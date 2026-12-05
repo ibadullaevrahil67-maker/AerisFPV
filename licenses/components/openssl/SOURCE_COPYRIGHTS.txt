@@ -1,0 +1,3647 @@
+Source: e_os.h, apps/ciphers.c, apps/list.c, apps/openssl.c, apps/rsa.c, apps/verify.c
+/*
+ * Copyright 1995-2022 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: apps/asn1parse.c, apps/crl.c, apps/crl2pkcs7.c, apps/dsa.c, apps/pkcs7.c, apps/sess_id.c
+/*
+ * Copyright 1995-2021 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: apps/ca.c, apps/dgst.c, apps/dhparam.c, apps/dsaparam.c, apps/enc.c, apps/gendsa.c
+/*
+ * Copyright 1995-2023 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: apps/cmp.c, crypto/cmp/cmp_asn.c, crypto/cmp/cmp_client.c, crypto/cmp/cmp_ctx.c, crypto/cmp/cmp_local.h, crypto/cmp/cmp_msg.c
+/*
+ * Copyright 2007-2023 The OpenSSL Project Authors. All Rights Reserved.
+ * Copyright Nokia 2007-2019
+ * Copyright Siemens AG 2015-2019
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: apps/cms.c, crypto/asn1/asn_mime.c, crypto/asn1/bio_ndef.c, crypto/cms/cms_enc.c, crypto/cms/cms_env.c, crypto/cms/cms_lib.c
+/*
+ * Copyright 2008-2023 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: apps/ec.c, crypto/aes/aes_core.c, crypto/ec/ec_asn1.c
+/*
+ * Copyright 2002-2022 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: apps/ecparam.c, include/openssl/ec.h, crypto/ec/ec_key.c
+/*
+ * Copyright 2002-2022 The OpenSSL Project Authors. All Rights Reserved.
+ * Copyright (c) 2002, Oracle and/or its affiliates. All rights reserved
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: apps/engine.c, apps/rsautl.c, include/internal/dso.h, crypto/asn1/asn1_item_list.h, crypto/asn1/a_strex.c, crypto/asn1/tasn_dec.c
+/*
+ * Copyright 2000-2021 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: apps/errstr.c, include/openssl/buffer.h, crypto/bn/bn_mul.c, crypto/bn/bn_sqr.c, crypto/evp/c_alld.c
+/*
+ * Copyright 1995-2018 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: apps/fipsinstall.c, apps/info.c, apps/kdf.c, crypto/asn1_dsa.c, crypto/initthread.c, crypto/provider.c
+/*
+ * Copyright 2019-2021 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: apps/genpkey.c, apps/pkey.c, apps/pkeyutl.c, crypto/cms/cms_dh.c, crypto/cms/cms_ec.c, crypto/cms/cms_rsa.c
+/*
+ * Copyright 2006-2023 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: apps/mac.c, ssl/ktls.c, providers/implementations/kdfs/krb5kdf.c, providers/implementations/kdfs/sshkdf.c, providers/implementations/macs/cmac_prov.c, providers/implementations/macs/gmac_prov.c
+/*
+ * Copyright 2018-2022 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: apps/nseq.c, apps/pkcs8.c, apps/smime.c, apps/spkac.c, providers/implementations/kdfs/pbkdf1.c, providers/implementations/kdfs/pkcs12kdf.c
+/*
+ * Copyright 1999-2021 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: apps/ocsp.c, providers/implementations/rands/seeding/rand_vms.c, crypto/engine/eng_dyn.c, crypto/ocsp/ocsp_vfy.c, crypto/ui/ui_openssl.c
+/*
+ * Copyright 2001-2022 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: apps/passwd.c, crypto/bn/bn_sqrt.c, crypto/evp/evp_local.h, crypto/rand/rand_egd.c
+/*
+ * Copyright 2000-2022 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: apps/pkcs12.c, crypto/pkcs12/p12_decr.c, crypto/pkcs7/pk7_smime.c, crypto/x509/v3_crld.c, crypto/x509/v3_lib.c, crypto/x509/v3_sxnet.c
+/*
+ * Copyright 1999-2022 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: apps/pkeyparam.c, apps/ts.c, crypto/asn1/ameth_lib.c, crypto/camellia/camellia.c, crypto/dh/dh_ameth.c, crypto/dh/dh_pmeth.c
+/*
+ * Copyright 2006-2022 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: apps/prime.c, ms/applink.c, ms/uplink.c, include/internal/o_dir.h, crypto/sha/sha256.c, crypto/sha/sha512.c
+/*
+ * Copyright 2004-2021 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: apps/rand.c, apps/testdsa.h, crypto/cpuid.c, crypto/asn1/x_algor.c, crypto/bn/bn_mod.c, crypto/comp/c_zlib.c
+/*
+ * Copyright 1998-2021 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: apps/rehash.c
+/*
+ * Copyright 2015-2023 The OpenSSL Project Authors. All Rights Reserved.
+ * Copyright (c) 2013-2014 Timo Teräs <timo.teras@gmail.com>
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: apps/speed.c, ssl/ssl_cert.c, ssl/statem/statem_lib.c
+/*
+ * Copyright 1995-2023 The OpenSSL Project Authors. All Rights Reserved.
+ * Copyright (c) 2002, Oracle and/or its affiliates. All rights reserved
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: apps/srp.c, crypto/srp/srp_lib.c
+/*
+ * Copyright 2004-2021 The OpenSSL Project Authors. All Rights Reserved.
+ * Copyright (c) 2004, EdelKey Project. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ *
+ * Originally written by Christophe Renou and Peter Sylvester,
+ * for the EdelKey project.
+ */
+
+Source: apps/storeutl.c, crypto/threads_none.c, engines/e_afalg.c, providers/implementations/digests/blake2b_prov.c, providers/implementations/digests/blake2s_prov.c, include/crypto/async.h
+/*
+ * Copyright 2016-2021 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: apps/s_client.c, ssl/ssl_sess.c
+/*
+ * Copyright 1995-2023 The OpenSSL Project Authors. All Rights Reserved.
+ * Copyright 2005 Nokia. All rights reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: apps/s_server.c, ssl/ssl_lib.c
+/*
+ * Copyright 1995-2023 The OpenSSL Project Authors. All Rights Reserved.
+ * Copyright (c) 2002, Oracle and/or its affiliates. All rights reserved
+ * Copyright 2005 Nokia. All rights reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: apps/testrsa.h, crypto/cversion.c, ssl/methods.c, include/openssl/conf_api.h, include/openssl/ssl2.h, crypto/asn1/a_octet.c
+/*
+ * Copyright 1995-2016 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: apps/timeouts.h, include/openssl/ebcdic.h, crypto/asn1/nsseq.c, crypto/asn1/t_bitst.c
+/*
+ * Copyright 1999-2016 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: apps/vms_decc_init.c
+/*
+ * Copyright 2010-2016 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: crypto/armcap.c, providers/implementations/rands/drbg_ctr.c
+/*
+ * Copyright 2011-2022 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: crypto/armcap.c
+/* Copyright (c) 2016, Google Inc.
+ *
+ * Permission to use, copy, modify, and/or distribute this software for any
+ * purpose with or without fee is hereby granted, provided that the above
+ * copyright notice and this permission notice appear in all copies.
+ *
+ * THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES
+ * WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF
+ * MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY
+ * SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES
+ * WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN ACTION
+ * OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF OR IN
+ * CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE. */
+
+Source: crypto/arm_arch.h, providers/implementations/rands/drbg.c
+/*
+ * Copyright 2011-2023 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: crypto/bsearch.c, include/openssl/ossl_typ.h, apps/include/names.h, apps/include/platform.h
+/*
+ * Copyright 2019 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: crypto/context.c, crypto/core_algorithm.c, crypto/core_fetch.c, crypto/punycode.c, providers/defltprov.c, providers/legacyprov.c
+/*
+ * Copyright 2019-2022 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: crypto/core_namemap.c, crypto/info.c, crypto/provider_child.c, crypto/provider_core.c, crypto/trace.c, providers/fips/self_test.c
+/*
+ * Copyright 2019-2023 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: crypto/cpt_err.c, engines/e_afalg_err.c, engines/e_afalg_err.h, engines/e_capi_err.c, engines/e_capi_err.h, engines/e_dasync_err.c
+/*
+ * Generated by util/mkerr.pl DO NOT EDIT
+ * Copyright 1995-2021 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: crypto/cryptlib.c
+/*
+ * Copyright 1998-2021 The OpenSSL Project Authors. All Rights Reserved.
+ * Copyright (c) 2002, Oracle and/or its affiliates. All rights reserved
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: crypto/ctype.c, crypto/s390x_arch.h, engines/e_devcrypto.c, include/crypto/ctype.h, crypto/dh/dh_group_params.c, crypto/siphash/siphash.c
+/*
+ * Copyright 2017-2022 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: crypto/der_writer.c, crypto/passphrase.c, providers/implementations/asymciphers/sm2_enc.c, providers/implementations/ciphers/cipher_cts.c, providers/implementations/encode_decode/decode_epki2pki.c, providers/implementations/encode_decode/decode_pem2der.c
+/*
+ * Copyright 2020-2022 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: crypto/dllmain.c, crypto/poly1305/poly1305_ieee754.c
+/*
+ * Copyright 2016-2018 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: crypto/ebcdic.c, crypto/asn1/tasn_typ.c, crypto/asn1/x_bignum.c, crypto/bn/bn_kron.c, crypto/dso/dso_openssl.c, crypto/ocsp/ocsp_asn.c
+/*
+ * Copyright 2000-2016 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: crypto/getenv.c, crypto/x509/x509_meth.c, apps/include/apps_ui.h, apps/lib/fmt.c
+/*
+ * Copyright 2018-2020 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: crypto/ia64cpuid.S
+// Copyright 2004-2017 The OpenSSL Project Authors. All Rights Reserved.
+//
+// Licensed under the Apache License 2.0 (the "License").  You may not use
+// this file except in compliance with the License.  You can obtain a copy
+// in the file LICENSE in the source distribution or at
+// https://www.openssl.org/source/license.html
+// Works on all IA-64 platforms: Linux, HP-UX, Win64i...
+// On Win64i compile with ias.exe.
+
+
+Source: crypto/init.c, ssl/ssl_init.c, ssl/tls13_enc.c, ssl/record/ssl3_record_tls13.c, ssl/statem/extensions_clnt.c, providers/implementations/kdfs/tls1_prf.c
+/*
+ * Copyright 2016-2022 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: crypto/LPdir_nyi.c, crypto/LPdir_vms.c, crypto/LPdir_win.c, crypto/LPdir_win32.c, crypto/LPdir_wince.c, crypto/o_dir.c
+/*
+ * Copyright 2004-2016 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: crypto/LPdir_nyi.c, include/internal/o_dir.h
+/*
+ * This file is dual-licensed and is also available under the following
+ * terms:
+ *
+ * Copyright (c) 2004, Richard Levitte <richard@levitte.org>
+ * All rights reserved.
+ *
+ * Redistribution and use in source and binary forms, with or without
+ * modification, are permitted provided that the following conditions
+ * are met:
+ * 1. Redistributions of source code must retain the above copyright
+ *    notice, this list of conditions and the following disclaimer.
+ * 2. Redistributions in binary form must reproduce the above copyright
+ *    notice, this list of conditions and the following disclaimer in the
+ *    documentation and/or other materials provided with the distribution.
+ *
+ * THIS SOFTWARE IS PROVIDED BY THE REGENTS AND CONTRIBUTORS ``AS IS'' AND
+ * ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE
+ * IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE
+ * ARE DISCLAIMED.  IN NO EVENT SHALL THE REGENTS OR CONTRIBUTORS BE LIABLE
+ * FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL
+ * DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS
+ * OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION)
+ * HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT
+ * LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY
+ * OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF
+ * SUCH DAMAGE.
+ */
+
+Source: crypto/LPdir_unix.c, engines/e_padlock.c, crypto/x509/pcy_local.h, crypto/x509/pcy_node.c, crypto/x509/pcy_tree.c, crypto/x509/x509_vpm.c
+/*
+ * Copyright 2004-2023 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: crypto/LPdir_unix.c
+/*
+ * This file is dual-licensed and is also available under the following
+ * terms:
+ *
+ * Copyright (c) 2004, 2018, Richard Levitte <richard@levitte.org>
+ * All rights reserved.
+ *
+ * Redistribution and use in source and binary forms, with or without
+ * modification, are permitted provided that the following conditions
+ * are met:
+ * 1. Redistributions of source code must retain the above copyright
+ *    notice, this list of conditions and the following disclaimer.
+ * 2. Redistributions in binary form must reproduce the above copyright
+ *    notice, this list of conditions and the following disclaimer in the
+ *    documentation and/or other materials provided with the distribution.
+ *
+ * THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
+ * ``AS IS'' AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
+ * LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
+ * A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
+ * OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
+ * SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
+ * LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
+ * DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
+ * THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+ * (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+ * OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+ */
+
+Source: crypto/LPdir_vms.c, crypto/LPdir_win.c, crypto/LPdir_win32.c, crypto/LPdir_wince.c
+/*
+ * This file is dual-licensed and is also available under the following
+ * terms:
+ *
+ * Copyright (c) 2004, Richard Levitte <richard@levitte.org>
+ * All rights reserved.
+ *
+ * Redistribution and use in source and binary forms, with or without
+ * modification, are permitted provided that the following conditions
+ * are met:
+ * 1. Redistributions of source code must retain the above copyright
+ *    notice, this list of conditions and the following disclaimer.
+ * 2. Redistributions in binary form must reproduce the above copyright
+ *    notice, this list of conditions and the following disclaimer in the
+ *    documentation and/or other materials provided with the distribution.
+ *
+ * THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
+ * ``AS IS'' AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
+ * LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
+ * A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
+ * OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
+ * SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
+ * LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
+ * DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
+ * THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+ * (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+ * OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+ */
+
+Source: crypto/mem_clr.c, include/openssl/ecdh.h, include/openssl/ecdsa.h
+/*
+ * Copyright 2002-2016 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: crypto/mem_sec.c
+/*
+ * Copyright 2015-2023 The OpenSSL Project Authors. All Rights Reserved.
+ * Copyright 2004-2014, Akamai Technologies. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: crypto/mips_arch.h, crypto/o_init.c, crypto/vms_rms.h, include/openssl/srtp.h
+/*
+ * Copyright 2011-2016 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: crypto/o_fopen.c, providers/implementations/digests/blake2_impl.h, crypto/async/async_wait.c, crypto/bio/bio_meth.c, crypto/ct/ct_oct.c, crypto/ct/ct_policy.c
+/*
+ * Copyright 2016-2020 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: crypto/o_str.c
+/*
+ * Copyright 2003-2022 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: crypto/o_time.c, crypto/uid.c, providers/implementations/ciphers/ciphercommon_gcm_hw.c, providers/implementations/ciphers/cipher_aes_hw.c, providers/implementations/ciphers/cipher_aria_hw.c, providers/implementations/ciphers/cipher_camellia_hw.c
+/*
+ * Copyright 2001-2021 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: crypto/packet.c, engines/e_ossltest.c, ssl/statem/statem.c, ssl/statem/statem_local.h, include/crypto/evp.h, include/internal/packet.h
+/*
+ * Copyright 2015-2022 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: crypto/params.c, crypto/param_build.c, providers/implementations/kdfs/sskdf.c, crypto/property/property.c, crypto/property/property_parse.c
+/*
+ * Copyright 2019-2023 The OpenSSL Project Authors. All Rights Reserved.
+ * Copyright (c) 2019, Oracle and/or its affiliates.  All rights reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: crypto/params_dup.c, providers/implementations/encode_decode/encode_key2blob.c, demos/mac/poly1305.c, demos/mac/siphash.c
+/*
+ * Copyright 2021-2022 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: crypto/params_from_text.c, providers/implementations/rands/crngt.c, include/crypto/sparse_array.h, include/openssl/params.h, include/openssl/param_build.h, crypto/property/property_local.h
+/*
+ * Copyright 2019-2021 The OpenSSL Project Authors. All Rights Reserved.
+ * Copyright (c) 2019, Oracle and/or its affiliates.  All rights reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: crypto/param_build_set.c, providers/common/securitycheck.c, providers/implementations/encode_decode/decode_der2key.c, providers/implementations/encode_decode/decode_msblob2key.c, providers/implementations/encode_decode/decode_pvk2key.c, providers/implementations/encode_decode/encode_key2any.c
+/*
+ * Copyright 2020-2023 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: crypto/ppccap.c, crypto/chacha/chacha_ppc.c, crypto/ec/ecp_ppc.c, crypto/poly1305/poly1305_ppc.c, crypto/sha/sha_ppc.c
+/*
+ * Copyright 2009-2021 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: crypto/s390xcap.c, crypto/cmac/cmac.c
+/*
+ * Copyright 2010-2022 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: crypto/sparcv9cap.c, ssl/d1_lib.c, include/openssl/dtls1.h, crypto/asn1/asn1_local.h, crypto/bio/bio_local.h, crypto/bn/bn_const.c
+/*
+ * Copyright 2005-2021 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: crypto/sparse_array.c, providers/implementations/kdfs/x942kdf.c, include/internal/property.h, crypto/property/defn_cache.c, crypto/property/property_string.c
+/*
+ * Copyright 2019-2022 The OpenSSL Project Authors. All Rights Reserved.
+ * Copyright (c) 2019, Oracle and/or its affiliates.  All rights reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: crypto/threads_lib.c, providers/nullprov.c, providers/prov_running.c, providers/common/provider_ctx.c, providers/implementations/include/prov/macsignature.h, providers/common/der/der_dsa_key.c
+/*
+ * Copyright 2020 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: crypto/threads_pthread.c, crypto/threads_win.c, engines/e_loader_attic.c, ssl/statem/extensions.c, ssl/statem/extensions_srvr.c, providers/implementations/kdfs/hkdf.c
+/*
+ * Copyright 2016-2023 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: engines/e_afalg.h, include/crypto/engine.h, crypto/dso/dso_local.h, crypto/objects/obj_local.h, crypto/pkcs12/p12_local.h, crypto/sha/keccak1600.c
+/*
+ * Copyright 2016 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: engines/e_capi.c, crypto/cms/cms_att.c, crypto/cms/cms_cd.c, crypto/cms/cms_dd.c, crypto/cms/cms_ess.c, crypto/modes/cbc128.c
+/*
+ * Copyright 2008-2021 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: engines/e_dasync.c, ssl/statem/statem.h, include/crypto/asn1.h, include/crypto/bn_dh.h, include/crypto/chacha.h, include/crypto/poly1305.h
+/*
+ * Copyright 2015-2021 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: fuzz/asn1.c, fuzz/client.c, fuzz/fuzz_rand.c
+/*
+ * Copyright 2016-2022 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License");
+ * you may not use this file except in compliance with the License.
+ * You may obtain a copy of the License at
+ * https://www.openssl.org/source/license.html
+ * or in the file LICENSE in the source distribution.
+ */
+
+Source: fuzz/asn1parse.c, fuzz/fuzzer.h, fuzz/server.c
+/*
+ * Copyright 2016-2021 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License");
+ * you may not use this file except in compliance with the License.
+ * You may obtain a copy of the License at
+ * https://www.openssl.org/source/license.html
+ * or in the file LICENSE in the source distribution.
+ */
+
+Source: fuzz/bignum.c, fuzz/bndiv.c, fuzz/cms.c, fuzz/conf.c, fuzz/crl.c, fuzz/ct.c
+/*
+ * Copyright 2016 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License");
+ * you may not use this file except in compliance with the License.
+ * You may obtain a copy of the License at
+ * https://www.openssl.org/source/license.html
+ * or in the file LICENSE in the source distribution.
+ */
+
+Source: fuzz/cmp.c, crypto/dsa/dsa_local.h, crypto/seed/seed_local.h
+/*
+ * Copyright 2007-2021 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: fuzz/driver.c
+/*
+ * Copyright 2016-2018 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License");
+ * you may not use this file except in compliance with the License.
+ * You may obtain a copy of the License at
+ * https://www.openssl.org/source/license.html
+ * or in the file LICENSE in the source distribution.
+ */
+
+Source: fuzz/test-corpus.c
+/*
+ * Copyright 2016-2020 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License");
+ * you may not use this file except in compliance with the License.
+ * You may obtain a copy of the License at
+ * https://www.openssl.org/source/license.html
+ * or in the file LICENSE in the source distribution.
+ */
+
+Source: fuzz/x509.c
+/*
+ * Copyright 2016-2023 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License");
+ * you may not use this file except in compliance with the License.
+ * You may obtain a copy of the License at
+ * https://www.openssl.org/source/license.html
+ * or in the file LICENSE in the source distribution.
+ */
+
+Source: os-dep/haiku.h, demos/cipher/aeskeywrap.c, demos/keyexch/x25519.c, demos/signature/rsa_pss_direct.c, demos/signature/rsa_pss_hash.c, crypto/evp/mac_meth.c
+/*
+ * Copyright 2022 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: providers/baseprov.c, ssl/ssl_err_legacy.c, ssl/tls_depr.c, providers/common/digest_to_nid.c, providers/common/provider_seeding.c, providers/common/securitycheck_default.c
+/*
+ * Copyright 2020-2021 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: ssl/d1_msg.c, ssl/pqueue.c, include/openssl/whrlpool.h, crypto/rsa/rsa_x931.c, crypto/whrlpool/wp_dgst.c
+/*
+ * Copyright 2005-2020 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: ssl/d1_srtp.c, crypto/engine/eng_rdrand.c, crypto/modes/ccm128.c, crypto/modes/xts128.c
+/*
+ * Copyright 2011-2020 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: ssl/d1_srtp.c, include/openssl/srtp.h
+/*
+ * DTLS code by Eric Rescorla <ekr@rtfm.com>
+ *
+ * Copyright (C) 2006, Network Resonance, Inc. Copyright (C) 2011, RTFM, Inc.
+ */
+
+Source: ssl/s3_cbc.c, ssl/t1_trce.c, include/crypto/sparc_arch.h, demos/cipher/aesgcm.c, crypto/evp/evp_cnf.c
+/*
+ * Copyright 2012-2021 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: ssl/s3_enc.c, ssl/ssl_asn1.c, ssl/ssl_stat.c, apps/lib/tlssrp_depr.c
+/*
+ * Copyright 1995-2021 The OpenSSL Project Authors. All Rights Reserved.
+ * Copyright 2005 Nokia. All rights reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: ssl/s3_lib.c, ssl/ssl_ciph.c, ssl/ssl_local.h, ssl/statem/statem_clnt.c, ssl/statem/statem_srvr.c
+/*
+ * Copyright 1995-2022 The OpenSSL Project Authors. All Rights Reserved.
+ * Copyright (c) 2002, Oracle and/or its affiliates. All rights reserved
+ * Copyright 2005 Nokia. All rights reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: ssl/sslerr.h, providers/common/include/prov/proverr.h, include/crypto/asn1err.h, include/crypto/asyncerr.h, include/crypto/bioerr.h, include/crypto/buffererr.h
+/*
+ * Generated by util/mkerr.pl DO NOT EDIT
+ * Copyright 2020-2021 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: ssl/ssl_cert_table.h, crypto/x509/v3_admis.h
+/*
+ * Copyright 2017-2018 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: ssl/ssl_conf.c, demos/cipher/ariacbc.c
+/*
+ * Copyright 2012-2022 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: ssl/ssl_mcnf.c, crypto/async/async_local.h, crypto/chacha/chacha_enc.c, crypto/ec/ecdsa_sign.c, crypto/md5/md5_sha1.c, crypto/async/arch/async_posix.c
+/*
+ * Copyright 2015-2020 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: ssl/ssl_rsa_legacy.c, ssl/record/record.h, ssl/record/record_local.h, providers/implementations/ciphers/cipher_desx_hw.c, providers/implementations/ciphers/cipher_tdes_default.h, providers/implementations/ciphers/cipher_tdes_hw.c
+/*
+ * Copyright 1995-2020 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: ssl/ssl_txt.c, ssl/t1_enc.c
+/*
+ * Copyright 1995-2022 The OpenSSL Project Authors. All Rights Reserved.
+ * Copyright 2005 Nokia. All rights reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: ssl/ssl_utst.c, crypto/ec/ecp_nistz256_table.c
+/*
+ * Copyright 2014-2016 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: ssl/tls_srp.c
+/*
+ * Copyright 2004-2022 The OpenSSL Project Authors. All Rights Reserved.
+ * Copyright (c) 2004, EdelKey Project. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ *
+ * Originally written by Christophe Renou and Peter Sylvester,
+ * for the EdelKey project.
+ */
+
+Source: util/check-format-test-negatives.c, util/check-format-test-positives.c
+/*
+ * Copyright 2007-2023 The OpenSSL Project Authors. All Rights Reserved.
+ * Copyright Siemens AG 2015-2022
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: ssl/record/dtls1_bitmap.c, crypto/whrlpool/wp_local.h
+/*
+ * Copyright 2005-2016 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: ssl/record/rec_layer_d1.c
+/*
+ * Copyright 2005-2023 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: ssl/statem/extensions_cust.c, include/crypto/bn_srp.h, include/crypto/ppc_arch.h, include/internal/constant_time.h, crypto/bn/bn_dh.c, crypto/bn/bn_srp.c
+/*
+ * Copyright 2014-2021 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: ssl/statem/statem_dtls.c, crypto/bio/bss_dgram.c
+/*
+ * Copyright 2005-2022 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: providers/fips/fips_entry.c, providers/implementations/digests/null_prov.c, providers/implementations/include/prov/names.h, include/internal/unicode.h, include/openssl/prov_ssl.h, demos/kdf/hkdf.c
+/*
+ * Copyright 2021 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: providers/fips/self_test.h, providers/implementations/ciphers/cipher_aes.c, providers/implementations/ciphers/cipher_aes.h, providers/implementations/ciphers/cipher_aes_cbc_hmac_sha.h, providers/implementations/ciphers/cipher_aes_ccm.h, providers/implementations/ciphers/cipher_aes_ocb.h
+/*
+ * Copyright 2019-2020 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: providers/implementations/ciphers/cipher_aes_cbc_hmac_sha1_hw.c, providers/implementations/ciphers/cipher_aes_cbc_hmac_sha256_hw.c, providers/implementations/rands/drbg_hash.c, providers/implementations/rands/drbg_hmac.c, crypto/bn/bn_x931p.c, crypto/dh/dh_rfc5114.c
+/*
+ * Copyright 2011-2021 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: providers/implementations/digests/blake2b_prov.c, providers/implementations/digests/blake2s_prov.c, providers/implementations/digests/blake2_impl.h
+/*
+ * Derived from the BLAKE2 reference implementation written by Samuel Neves.
+ * Copyright 2012, Samuel Neves <sneves@dei.uc.pt>
+ * More information about the BLAKE2 hash function and its implementations
+ * can be found at https://blake2.net.
+ */
+
+Source: providers/implementations/kdfs/kbkdf.c
+/*
+ * Copyright 2019-2022 The OpenSSL Project Authors. All Rights Reserved.
+ * Copyright 2019 Red Hat, Inc.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: providers/implementations/kdfs/pbkdf2.c, providers/implementations/macs/blake2b_mac.c, providers/implementations/macs/blake2s_mac.c, providers/implementations/macs/blake2_mac_impl.c, include/crypto/ec.h, include/crypto/lhash.h
+/*
+ * Copyright 2018-2021 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: providers/implementations/kdfs/scrypt.c, include/crypto/siphash.h, include/internal/nelem.h, include/internal/tlsgroups.h, crypto/asn1/x_int64.c, crypto/ec/curve448/curve448_local.h
+/*
+ * Copyright 2017-2021 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: providers/implementations/macs/kmac_prov.c
+/*
+ * Copyright 2018-2023 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: providers/common/der/der_digests_gen.c.in, providers/common/der/der_dsa_gen.c.in, providers/common/der/der_ecx_gen.c.in, providers/common/der/der_ec_gen.c.in, providers/common/der/der_rsa_gen.c.in, providers/common/der/der_sm2_gen.c.in
+/*
+ * {- join("\n * ", @autowarntext) -}
+ *
+ * Copyright 2020-2021 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: include/crypto/aria.h
+/*
+ * Copyright 2006-2021 The OpenSSL Project Authors. All Rights Reserved.
+ * Copyright (c) 2017, Oracle and/or its affiliates.  All rights reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: include/crypto/aria.h
+/* Copyright (c) 2017 National Security Research Institute.  All rights reserved. */
+
+Source: include/crypto/bn.h
+/*
+ * Copyright 2014-2023 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: include/crypto/bnerr.h
+/*
+ * Generated by util/mkerr.pl DO NOT EDIT
+ * Copyright 2020-2022 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: include/crypto/cmperr.h, include/crypto/dsaerr.h, include/crypto/ecerr.h, include/crypto/x509err.h
+/*
+ * Generated by util/mkerr.pl DO NOT EDIT
+ * Copyright 2020-2023 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: include/crypto/md32_common.h, include/openssl/pem2.h
+/*
+ * Copyright 1999-2018 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: include/crypto/modes.h, crypto/ec/ecp_nistp224.c, crypto/modes/gcm128.c
+/*
+ * Copyright 2010-2021 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: include/crypto/sha.h
+/*
+ * Copyright 2018-2021 The OpenSSL Project Authors. All Rights Reserved.
+ * Copyright (c) 2018, Oracle and/or its affiliates.  All rights reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: include/crypto/sm2.h, crypto/evp/e_sm4.c, crypto/sm2/sm2_crypt.c, crypto/sm3/sm3.c, crypto/sm3/sm3_local.h, crypto/sm4/sm4.c
+/*
+ * Copyright 2017-2021 The OpenSSL Project Authors. All Rights Reserved.
+ * Copyright 2017 Ribose Inc. All Rights Reserved.
+ * Ported from Ribose contributions from Botan.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: include/crypto/sm4.h, include/internal/sm3.h, crypto/sm3/legacy_sm3.c
+/*
+ * Copyright 2017-2021 The OpenSSL Project Authors. All Rights Reserved.
+ * Copyright 2017 Ribose Inc. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: include/crypto/x509.h
+/*
+ * Copyright 2015-2023 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: include/openssl/aes.h, crypto/aes/aes_cbc.c, crypto/aes/aes_cfb.c, crypto/aes/aes_ecb.c, crypto/aes/aes_misc.c, crypto/aes/aes_ofb.c
+/*
+ * Copyright 2002-2020 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: include/openssl/asn1.h.in, include/openssl/conf.h.in, include/openssl/x509_vfy.h.in
+/*
+ * {- join("\n * ", @autowarntext) -}
+ *
+ * Copyright 1995-2021 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: include/openssl/asn1t.h.in, include/openssl/ocsp.h.in
+/*
+ * {- join("\n * ", @autowarntext) -}
+ *
+ * Copyright 2000-2021 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: include/openssl/asn1_mac.h, crypto/comp/comp_local.h, crypto/async/arch/async_null.c, crypto/async/arch/async_null.h
+/*
+ * Copyright 2015-2016 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: include/openssl/async.h, include/openssl/comp.h
+/*
+ * Copyright 2015-2018 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: include/openssl/bio.h.in
+/*
+ * {- join("\n * ", @autowarntext) -}
+ *
+ * Copyright 1995-2022 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: include/openssl/bn.h, include/openssl/ssl3.h
+/*
+ * Copyright 1995-2021 The OpenSSL Project Authors. All Rights Reserved.
+ * Copyright (c) 2002, Oracle and/or its affiliates. All rights reserved
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: include/openssl/bnerr.h, crypto/bn/bn_err.c
+/*
+ * Generated by util/mkerr.pl DO NOT EDIT
+ * Copyright 1995-2022 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: include/openssl/camellia.h, crypto/aes/aes_ige.c, crypto/camellia/cmll_cbc.c, crypto/camellia/cmll_cfb.c, crypto/camellia/cmll_ctr.c, crypto/camellia/cmll_ecb.c
+/*
+ * Copyright 2006-2020 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: include/openssl/cmac.h, crypto/asn1/tasn_scn.c
+/*
+ * Copyright 2010-2020 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: include/openssl/cmp.h.in
+/*
+ * {- join("\n * ", @autowarntext) -}
+ *
+ * Copyright 2007-2023 The OpenSSL Project Authors. All Rights Reserved.
+ * Copyright Nokia 2007-2019
+ * Copyright Siemens AG 2015-2019
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: include/openssl/cmperr.h, include/openssl/cmserr.h, include/openssl/dsaerr.h, include/openssl/ecerr.h, include/openssl/x509err.h, crypto/cmp/cmp_err.c
+/*
+ * Generated by util/mkerr.pl DO NOT EDIT
+ * Copyright 1995-2023 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: include/openssl/cmp_util.h, crypto/cmp/cmp_hdr.c
+/*
+ * Copyright 2007-2021 The OpenSSL Project Authors. All Rights Reserved.
+ * Copyright Nokia 2007-2019
+ * Copyright Siemens AG 2015-2019
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: include/openssl/cms.h.in
+/*
+ * {- join("\n * ", @autowarntext) -}
+ *
+ * Copyright 2008-2021 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: include/openssl/configuration.h.in
+/*
+ * {- join("\n * ", @autowarntext) -}
+ *
+ * Copyright 2016-2021 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: include/openssl/crmf.h.in
+/*-
+ * {- join("\n * ", @autowarntext) -}
+ *
+ * Copyright 2007-2021 The OpenSSL Project Authors. All Rights Reserved.
+ * Copyright Nokia 2007-2019
+ * Copyright Siemens AG 2015-2019
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ *
+ * CRMF (RFC 4211) implementation by M. Peylo, M. Viljanen, and D. von Oheimb.
+ */
+
+Source: include/openssl/crypto.h.in, include/openssl/x509.h.in
+/*
+ * {- join("\n * ", @autowarntext) -}
+ *
+ * Copyright 1995-2022 The OpenSSL Project Authors. All Rights Reserved.
+ * Copyright (c) 2002, Oracle and/or its affiliates. All rights reserved
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: include/openssl/ct.h.in
+/*
+ * {- join("\n * ", @autowarntext) -}
+ *
+ * Copyright 2016-2020 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: include/openssl/engine.h
+/*
+ * Copyright 2000-2022 The OpenSSL Project Authors. All Rights Reserved.
+ * Copyright (c) 2002, Oracle and/or its affiliates. All rights reserved
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: include/openssl/ess.h.in
+/*
+ * {- join("\n * ", @autowarntext) -}
+ *
+ * Copyright 2019-2021 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: include/openssl/http.h
+/*
+ * Copyright 2000-2021 The OpenSSL Project Authors. All Rights Reserved.
+ * Copyright Siemens AG 2018-2020
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: include/openssl/modes.h, demos/cms/cms_comp.c, demos/cms/cms_ddec.c, demos/cms/cms_dec.c, demos/cms/cms_denc.c, demos/cms/cms_enc.c
+/*
+ * Copyright 2008-2016 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: include/openssl/objects.h
+/*
+ * Copyright 1995-2019 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: include/openssl/obj_mac.h
+/*
+ * WARNING: do not edit!
+ * Generated by crypto/objects/objects.pl
+ *
+ * Copyright 2000-2021 The OpenSSL Project Authors. All Rights Reserved.
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: include/openssl/opensslv.h.in
+/*
+ * {- join("\n * ", @autowarntext) -}
+ *
+ * Copyright 1999-2020 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: include/openssl/pkcs12.h.in, include/openssl/safestack.h.in
+/*
+ * {- join("\n * ", @autowarntext) -}
+ *
+ * Copyright 1999-2021 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: include/openssl/pkcs7.h.in
+/*
+ * {- join("\n * ", @autowarntext) -}
+ *
+ * Copyright 1995-2023 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: include/openssl/seed.h, crypto/evp/e_seed.c, crypto/seed/seed.c, crypto/seed/seed_cbc.c, crypto/seed/seed_cfb.c, crypto/seed/seed_ecb.c
+/*
+ * Copyright 2007-2020 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: include/openssl/seed.h
+/*
+ * Copyright (c) 2007 KISA(Korea Information Security Agency). All rights reserved.
+ *
+ * Redistribution and use in source and binary forms, with or without
+ * modification, are permitted provided that the following conditions
+ * are met:
+ * 1. Redistributions of source code must retain the above copyright
+ *    notice, this list of conditions and the following disclaimer.
+ * 2. Neither the name of author nor the names of its contributors may
+ *    be used to endorse or promote products derived from this software
+ *    without specific prior written permission.
+ *
+ * THIS SOFTWARE IS PROVIDED BY AUTHOR AND CONTRIBUTORS ``AS IS'' AND
+ * ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE
+ * IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE
+ * ARE DISCLAIMED.  IN NO EVENT SHALL AUTHOR OR CONTRIBUTORS BE LIABLE
+ * FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL
+ * DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS
+ * OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION)
+ * HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT
+ * LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY
+ * OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF
+ * SUCH DAMAGE.
+ */
+
+Source: include/openssl/srp.h.in
+/*
+ * {- join("\n * ", @autowarntext) -}
+ *
+ * Copyright 2004-2021 The OpenSSL Project Authors. All Rights Reserved.
+ * Copyright (c) 2004, EdelKey Project. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ *
+ * Originally written by Christophe Renou and Peter Sylvester,
+ * for the EdelKey project.
+ */
+
+Source: include/openssl/ssl.h.in
+/*
+ * {- join("\n * ", @autowarntext) -}
+ *
+ * Copyright 1995-2022 The OpenSSL Project Authors. All Rights Reserved.
+ * Copyright (c) 2002, Oracle and/or its affiliates. All rights reserved
+ * Copyright 2005 Nokia. All rights reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: include/openssl/tls1.h
+/*
+ * Copyright 1995-2021 The OpenSSL Project Authors. All Rights Reserved.
+ * Copyright (c) 2002, Oracle and/or its affiliates. All rights reserved
+ * Copyright 2005 Nokia. All rights reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: include/openssl/ts.h, crypto/asn1/bio_asn1.c, crypto/asn1/standard_methods.h, crypto/dsa/dsa_pmeth.c, crypto/dsa/dsa_prn.c, crypto/ec/ec_pmeth.c
+/*
+ * Copyright 2006-2021 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: include/openssl/txt_db.h, crypto/bn/bn_print.c, crypto/cast/cast_local.h, crypto/x509/x509_ext.c
+/*
+ * Copyright 1995-2017 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: include/openssl/ui.h.in
+/*
+ * {- join("\n * ", @autowarntext) -}
+ *
+ * Copyright 2001-2020 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: include/openssl/x509v3.h.in
+/*
+ * {- join("\n * ", @autowarntext) -}
+ *
+ * Copyright 1999-2023 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: generated-config/archs/VC-WIN64A/no-asm/apps/progs.c, generated-config/archs/VC-WIN64A/no-asm/include/progs.h, generated-config/archs/VC-WIN64A/asm/apps/progs.c, generated-config/archs/VC-WIN64A/asm/include/progs.h, generated-config/archs/VC-WIN64-ARM/no-asm/apps/progs.c, generated-config/archs/VC-WIN64-ARM/no-asm/include/progs.h
+/*
+ * WARNING: do not edit!
+ * Generated by apps/progs.pl
+ *
+ * Copyright 1995-2024 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: generated-config/archs/VC-WIN64A/no-asm/providers/common/der/der_digests_gen.c, generated-config/archs/VC-WIN64A/asm/providers/common/der/der_digests_gen.c, generated-config/archs/VC-WIN64-ARM/no-asm/providers/common/der/der_digests_gen.c, generated-config/archs/VC-WIN32/no-asm/providers/common/der/der_digests_gen.c, generated-config/archs/VC-WIN32/asm/providers/common/der/der_digests_gen.c, generated-config/archs/solaris64-x86_64-gcc/no-asm/providers/common/der/der_digests_gen.c
+/*
+ * WARNING: do not edit!
+ * Generated by Makefile from providers/common/der/der_digests_gen.c.in
+ *
+ * Copyright 2020-2021 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: generated-config/archs/VC-WIN64A/no-asm/providers/common/der/der_dsa_gen.c, generated-config/archs/VC-WIN64A/asm/providers/common/der/der_dsa_gen.c, generated-config/archs/VC-WIN64-ARM/no-asm/providers/common/der/der_dsa_gen.c, generated-config/archs/VC-WIN32/no-asm/providers/common/der/der_dsa_gen.c, generated-config/archs/VC-WIN32/asm/providers/common/der/der_dsa_gen.c, generated-config/archs/solaris64-x86_64-gcc/no-asm/providers/common/der/der_dsa_gen.c
+/*
+ * WARNING: do not edit!
+ * Generated by Makefile from providers/common/der/der_dsa_gen.c.in
+ *
+ * Copyright 2020-2021 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: generated-config/archs/VC-WIN64A/no-asm/providers/common/der/der_ecx_gen.c, generated-config/archs/VC-WIN64A/asm/providers/common/der/der_ecx_gen.c, generated-config/archs/VC-WIN64-ARM/no-asm/providers/common/der/der_ecx_gen.c, generated-config/archs/VC-WIN32/no-asm/providers/common/der/der_ecx_gen.c, generated-config/archs/VC-WIN32/asm/providers/common/der/der_ecx_gen.c, generated-config/archs/solaris64-x86_64-gcc/no-asm/providers/common/der/der_ecx_gen.c
+/*
+ * WARNING: do not edit!
+ * Generated by Makefile from providers/common/der/der_ecx_gen.c.in
+ *
+ * Copyright 2020-2021 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: generated-config/archs/VC-WIN64A/no-asm/providers/common/der/der_ec_gen.c, generated-config/archs/VC-WIN64A/asm/providers/common/der/der_ec_gen.c, generated-config/archs/VC-WIN64-ARM/no-asm/providers/common/der/der_ec_gen.c, generated-config/archs/VC-WIN32/no-asm/providers/common/der/der_ec_gen.c, generated-config/archs/VC-WIN32/asm/providers/common/der/der_ec_gen.c, generated-config/archs/solaris64-x86_64-gcc/no-asm/providers/common/der/der_ec_gen.c
+/*
+ * WARNING: do not edit!
+ * Generated by Makefile from providers/common/der/der_ec_gen.c.in
+ *
+ * Copyright 2020-2021 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: generated-config/archs/VC-WIN64A/no-asm/providers/common/der/der_rsa_gen.c, generated-config/archs/VC-WIN64A/asm/providers/common/der/der_rsa_gen.c, generated-config/archs/VC-WIN64-ARM/no-asm/providers/common/der/der_rsa_gen.c, generated-config/archs/VC-WIN32/no-asm/providers/common/der/der_rsa_gen.c, generated-config/archs/VC-WIN32/asm/providers/common/der/der_rsa_gen.c, generated-config/archs/solaris64-x86_64-gcc/no-asm/providers/common/der/der_rsa_gen.c
+/*
+ * WARNING: do not edit!
+ * Generated by Makefile from providers/common/der/der_rsa_gen.c.in
+ *
+ * Copyright 2020-2021 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: generated-config/archs/VC-WIN64A/no-asm/providers/common/der/der_sm2_gen.c, generated-config/archs/VC-WIN64A/asm/providers/common/der/der_sm2_gen.c, generated-config/archs/VC-WIN64-ARM/no-asm/providers/common/der/der_sm2_gen.c, generated-config/archs/VC-WIN32/no-asm/providers/common/der/der_sm2_gen.c, generated-config/archs/VC-WIN32/asm/providers/common/der/der_sm2_gen.c, generated-config/archs/solaris64-x86_64-gcc/no-asm/providers/common/der/der_sm2_gen.c
+/*
+ * WARNING: do not edit!
+ * Generated by Makefile from providers/common/der/der_sm2_gen.c.in
+ *
+ * Copyright 2020-2021 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: generated-config/archs/VC-WIN64A/no-asm/providers/common/der/der_wrap_gen.c, generated-config/archs/VC-WIN64A/asm/providers/common/der/der_wrap_gen.c, generated-config/archs/VC-WIN64-ARM/no-asm/providers/common/der/der_wrap_gen.c, generated-config/archs/VC-WIN32/no-asm/providers/common/der/der_wrap_gen.c, generated-config/archs/VC-WIN32/asm/providers/common/der/der_wrap_gen.c, generated-config/archs/solaris64-x86_64-gcc/no-asm/providers/common/der/der_wrap_gen.c
+/*
+ * WARNING: do not edit!
+ * Generated by Makefile from providers/common/der/der_wrap_gen.c.in
+ *
+ * Copyright 2020-2021 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: generated-config/archs/VC-WIN64A/no-asm/providers/common/include/prov/der_digests.h, generated-config/archs/VC-WIN64A/asm/providers/common/include/prov/der_digests.h, generated-config/archs/VC-WIN64-ARM/no-asm/providers/common/include/prov/der_digests.h, generated-config/archs/VC-WIN32/no-asm/providers/common/include/prov/der_digests.h, generated-config/archs/VC-WIN32/asm/providers/common/include/prov/der_digests.h, generated-config/archs/solaris64-x86_64-gcc/no-asm/providers/common/include/prov/der_digests.h
+/*
+ * WARNING: do not edit!
+ * Generated by Makefile from providers/common/include/prov/der_digests.h.in
+ *
+ * Copyright 2020-2021 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: generated-config/archs/VC-WIN64A/no-asm/providers/common/include/prov/der_dsa.h, generated-config/archs/VC-WIN64A/asm/providers/common/include/prov/der_dsa.h, generated-config/archs/VC-WIN64-ARM/no-asm/providers/common/include/prov/der_dsa.h, generated-config/archs/VC-WIN32/no-asm/providers/common/include/prov/der_dsa.h, generated-config/archs/VC-WIN32/asm/providers/common/include/prov/der_dsa.h, generated-config/archs/solaris64-x86_64-gcc/no-asm/providers/common/include/prov/der_dsa.h
+/*
+ * WARNING: do not edit!
+ * Generated by Makefile from providers/common/include/prov/der_dsa.h.in
+ *
+ * Copyright 2020-2021 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: generated-config/archs/VC-WIN64A/no-asm/providers/common/include/prov/der_ec.h, generated-config/archs/VC-WIN64A/asm/providers/common/include/prov/der_ec.h, generated-config/archs/VC-WIN64-ARM/no-asm/providers/common/include/prov/der_ec.h, generated-config/archs/VC-WIN32/no-asm/providers/common/include/prov/der_ec.h, generated-config/archs/VC-WIN32/asm/providers/common/include/prov/der_ec.h, generated-config/archs/solaris64-x86_64-gcc/no-asm/providers/common/include/prov/der_ec.h
+/*
+ * WARNING: do not edit!
+ * Generated by Makefile from providers/common/include/prov/der_ec.h.in
+ *
+ * Copyright 2020-2021 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: generated-config/archs/VC-WIN64A/no-asm/providers/common/include/prov/der_ecx.h, generated-config/archs/VC-WIN64A/asm/providers/common/include/prov/der_ecx.h, generated-config/archs/VC-WIN64-ARM/no-asm/providers/common/include/prov/der_ecx.h, generated-config/archs/VC-WIN32/no-asm/providers/common/include/prov/der_ecx.h, generated-config/archs/VC-WIN32/asm/providers/common/include/prov/der_ecx.h, generated-config/archs/solaris64-x86_64-gcc/no-asm/providers/common/include/prov/der_ecx.h
+/*
+ * WARNING: do not edit!
+ * Generated by Makefile from providers/common/include/prov/der_ecx.h.in
+ *
+ * Copyright 2020-2021 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: generated-config/archs/VC-WIN64A/no-asm/providers/common/include/prov/der_rsa.h, generated-config/archs/VC-WIN64A/asm/providers/common/include/prov/der_rsa.h, generated-config/archs/VC-WIN64-ARM/no-asm/providers/common/include/prov/der_rsa.h, generated-config/archs/VC-WIN32/no-asm/providers/common/include/prov/der_rsa.h, generated-config/archs/VC-WIN32/asm/providers/common/include/prov/der_rsa.h, generated-config/archs/solaris64-x86_64-gcc/no-asm/providers/common/include/prov/der_rsa.h
+/*
+ * WARNING: do not edit!
+ * Generated by Makefile from providers/common/include/prov/der_rsa.h.in
+ *
+ * Copyright 2020-2021 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: generated-config/archs/VC-WIN64A/no-asm/providers/common/include/prov/der_sm2.h, generated-config/archs/VC-WIN64A/asm/providers/common/include/prov/der_sm2.h, generated-config/archs/VC-WIN64-ARM/no-asm/providers/common/include/prov/der_sm2.h, generated-config/archs/VC-WIN32/no-asm/providers/common/include/prov/der_sm2.h, generated-config/archs/VC-WIN32/asm/providers/common/include/prov/der_sm2.h, generated-config/archs/solaris64-x86_64-gcc/no-asm/providers/common/include/prov/der_sm2.h
+/*
+ * WARNING: do not edit!
+ * Generated by Makefile from providers/common/include/prov/der_sm2.h.in
+ *
+ * Copyright 2020-2021 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: generated-config/archs/VC-WIN64A/no-asm/providers/common/include/prov/der_wrap.h, generated-config/archs/VC-WIN64A/asm/providers/common/include/prov/der_wrap.h, generated-config/archs/VC-WIN64-ARM/no-asm/providers/common/include/prov/der_wrap.h, generated-config/archs/VC-WIN32/no-asm/providers/common/include/prov/der_wrap.h, generated-config/archs/VC-WIN32/asm/providers/common/include/prov/der_wrap.h, generated-config/archs/solaris64-x86_64-gcc/no-asm/providers/common/include/prov/der_wrap.h
+/*
+ * WARNING: do not edit!
+ * Generated by Makefile from providers/common/include/prov/der_wrap.h.in
+ *
+ * Copyright 2020-2021 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: generated-config/archs/VC-WIN64A/no-asm/include/openssl/asn1.h, generated-config/archs/VC-WIN64A/asm/include/openssl/asn1.h, generated-config/archs/VC-WIN64-ARM/no-asm/include/openssl/asn1.h, generated-config/archs/VC-WIN32/no-asm/include/openssl/asn1.h, generated-config/archs/VC-WIN32/asm/include/openssl/asn1.h
+/*
+ * WARNING: do not edit!
+ * Generated by makefile from include/openssl/asn1.h.in
+ *
+ * Copyright 1995-2021 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: generated-config/archs/VC-WIN64A/no-asm/include/openssl/asn1t.h, generated-config/archs/VC-WIN64A/asm/include/openssl/asn1t.h, generated-config/archs/VC-WIN64-ARM/no-asm/include/openssl/asn1t.h, generated-config/archs/VC-WIN32/no-asm/include/openssl/asn1t.h, generated-config/archs/VC-WIN32/asm/include/openssl/asn1t.h
+/*
+ * WARNING: do not edit!
+ * Generated by makefile from include/openssl/asn1t.h.in
+ *
+ * Copyright 2000-2021 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: generated-config/archs/VC-WIN64A/no-asm/include/openssl/bio.h, generated-config/archs/VC-WIN64A/asm/include/openssl/bio.h, generated-config/archs/VC-WIN64-ARM/no-asm/include/openssl/bio.h, generated-config/archs/VC-WIN32/no-asm/include/openssl/bio.h, generated-config/archs/VC-WIN32/asm/include/openssl/bio.h
+/*
+ * WARNING: do not edit!
+ * Generated by makefile from include/openssl/bio.h.in
+ *
+ * Copyright 1995-2022 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: generated-config/archs/VC-WIN64A/no-asm/include/openssl/cmp.h, generated-config/archs/VC-WIN64A/asm/include/openssl/cmp.h, generated-config/archs/VC-WIN64-ARM/no-asm/include/openssl/cmp.h, generated-config/archs/VC-WIN32/no-asm/include/openssl/cmp.h, generated-config/archs/VC-WIN32/asm/include/openssl/cmp.h
+/*
+ * WARNING: do not edit!
+ * Generated by makefile from include/openssl/cmp.h.in
+ *
+ * Copyright 2007-2023 The OpenSSL Project Authors. All Rights Reserved.
+ * Copyright Nokia 2007-2019
+ * Copyright Siemens AG 2015-2019
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: generated-config/archs/VC-WIN64A/no-asm/include/openssl/cms.h, generated-config/archs/VC-WIN64A/asm/include/openssl/cms.h, generated-config/archs/VC-WIN64-ARM/no-asm/include/openssl/cms.h, generated-config/archs/VC-WIN32/no-asm/include/openssl/cms.h, generated-config/archs/VC-WIN32/asm/include/openssl/cms.h
+/*
+ * WARNING: do not edit!
+ * Generated by makefile from include/openssl/cms.h.in
+ *
+ * Copyright 2008-2021 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: generated-config/archs/VC-WIN64A/no-asm/include/openssl/conf.h, generated-config/archs/VC-WIN64A/asm/include/openssl/conf.h, generated-config/archs/VC-WIN64-ARM/no-asm/include/openssl/conf.h, generated-config/archs/VC-WIN32/no-asm/include/openssl/conf.h, generated-config/archs/VC-WIN32/asm/include/openssl/conf.h
+/*
+ * WARNING: do not edit!
+ * Generated by makefile from include/openssl/conf.h.in
+ *
+ * Copyright 1995-2021 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: generated-config/archs/VC-WIN64A/no-asm/include/openssl/configuration.h, generated-config/archs/VC-WIN64A/asm/include/openssl/configuration.h, generated-config/archs/VC-WIN64-ARM/no-asm/include/openssl/configuration.h, generated-config/archs/VC-WIN32/no-asm/include/openssl/configuration.h, generated-config/archs/VC-WIN32/asm/include/openssl/configuration.h
+/*
+ * WARNING: do not edit!
+ * Generated by makefile from include/openssl/configuration.h.in
+ *
+ * Copyright 2016-2021 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: generated-config/archs/VC-WIN64A/no-asm/include/openssl/crmf.h, generated-config/archs/VC-WIN64A/asm/include/openssl/crmf.h, generated-config/archs/VC-WIN64-ARM/no-asm/include/openssl/crmf.h, generated-config/archs/VC-WIN32/no-asm/include/openssl/crmf.h, generated-config/archs/VC-WIN32/asm/include/openssl/crmf.h
+/*-
+ * WARNING: do not edit!
+ * Generated by makefile from include/openssl/crmf.h.in
+ *
+ * Copyright 2007-2021 The OpenSSL Project Authors. All Rights Reserved.
+ * Copyright Nokia 2007-2019
+ * Copyright Siemens AG 2015-2019
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ *
+ * CRMF (RFC 4211) implementation by M. Peylo, M. Viljanen, and D. von Oheimb.
+ */
+
+Source: generated-config/archs/VC-WIN64A/no-asm/include/openssl/crypto.h, generated-config/archs/VC-WIN64A/asm/include/openssl/crypto.h, generated-config/archs/VC-WIN64-ARM/no-asm/include/openssl/crypto.h, generated-config/archs/VC-WIN32/no-asm/include/openssl/crypto.h, generated-config/archs/VC-WIN32/asm/include/openssl/crypto.h
+/*
+ * WARNING: do not edit!
+ * Generated by makefile from include/openssl/crypto.h.in
+ *
+ * Copyright 1995-2022 The OpenSSL Project Authors. All Rights Reserved.
+ * Copyright (c) 2002, Oracle and/or its affiliates. All rights reserved
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: generated-config/archs/VC-WIN64A/no-asm/include/openssl/ct.h, generated-config/archs/VC-WIN64A/asm/include/openssl/ct.h, generated-config/archs/VC-WIN64-ARM/no-asm/include/openssl/ct.h, generated-config/archs/VC-WIN32/no-asm/include/openssl/ct.h, generated-config/archs/VC-WIN32/asm/include/openssl/ct.h
+/*
+ * WARNING: do not edit!
+ * Generated by makefile from include/openssl/ct.h.in
+ *
+ * Copyright 2016-2020 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: generated-config/archs/VC-WIN64A/no-asm/include/openssl/ess.h, generated-config/archs/VC-WIN64A/asm/include/openssl/ess.h, generated-config/archs/VC-WIN64-ARM/no-asm/include/openssl/ess.h, generated-config/archs/VC-WIN32/no-asm/include/openssl/ess.h, generated-config/archs/VC-WIN32/asm/include/openssl/ess.h
+/*
+ * WARNING: do not edit!
+ * Generated by makefile from include/openssl/ess.h.in
+ *
+ * Copyright 2019-2021 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: generated-config/archs/VC-WIN64A/no-asm/include/openssl/fipskey.h, generated-config/archs/VC-WIN64A/asm/include/openssl/fipskey.h, generated-config/archs/VC-WIN64-ARM/no-asm/include/openssl/fipskey.h, generated-config/archs/VC-WIN32/no-asm/include/openssl/fipskey.h, generated-config/archs/VC-WIN32/asm/include/openssl/fipskey.h
+/*
+ * WARNING: do not edit!
+ * Generated by makefile from include/openssl/fipskey.h.in
+ *
+ * Copyright 2020-2021 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: generated-config/archs/VC-WIN64A/no-asm/include/openssl/ocsp.h, generated-config/archs/VC-WIN64A/asm/include/openssl/ocsp.h, generated-config/archs/VC-WIN64-ARM/no-asm/include/openssl/ocsp.h, generated-config/archs/VC-WIN32/no-asm/include/openssl/ocsp.h, generated-config/archs/VC-WIN32/asm/include/openssl/ocsp.h
+/*
+ * WARNING: do not edit!
+ * Generated by makefile from include/openssl/ocsp.h.in
+ *
+ * Copyright 2000-2021 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: generated-config/archs/VC-WIN64A/no-asm/include/openssl/opensslv.h, generated-config/archs/VC-WIN64A/asm/include/openssl/opensslv.h, generated-config/archs/VC-WIN64-ARM/no-asm/include/openssl/opensslv.h, generated-config/archs/VC-WIN32/no-asm/include/openssl/opensslv.h, generated-config/archs/VC-WIN32/asm/include/openssl/opensslv.h
+/*
+ * WARNING: do not edit!
+ * Generated by makefile from include/openssl/opensslv.h.in
+ *
+ * Copyright 1999-2020 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: generated-config/archs/VC-WIN64A/no-asm/include/openssl/pkcs12.h, generated-config/archs/VC-WIN64A/asm/include/openssl/pkcs12.h, generated-config/archs/VC-WIN64-ARM/no-asm/include/openssl/pkcs12.h, generated-config/archs/VC-WIN32/no-asm/include/openssl/pkcs12.h, generated-config/archs/VC-WIN32/asm/include/openssl/pkcs12.h
+/*
+ * WARNING: do not edit!
+ * Generated by makefile from include/openssl/pkcs12.h.in
+ *
+ * Copyright 1999-2021 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: generated-config/archs/VC-WIN64A/no-asm/include/openssl/pkcs7.h, generated-config/archs/VC-WIN64A/asm/include/openssl/pkcs7.h, generated-config/archs/VC-WIN64-ARM/no-asm/include/openssl/pkcs7.h, generated-config/archs/VC-WIN32/no-asm/include/openssl/pkcs7.h, generated-config/archs/VC-WIN32/asm/include/openssl/pkcs7.h
+/*
+ * WARNING: do not edit!
+ * Generated by makefile from include/openssl/pkcs7.h.in
+ *
+ * Copyright 1995-2023 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: generated-config/archs/VC-WIN64A/no-asm/include/openssl/safestack.h, generated-config/archs/VC-WIN64A/asm/include/openssl/safestack.h, generated-config/archs/VC-WIN64-ARM/no-asm/include/openssl/safestack.h, generated-config/archs/VC-WIN32/no-asm/include/openssl/safestack.h, generated-config/archs/VC-WIN32/asm/include/openssl/safestack.h
+/*
+ * WARNING: do not edit!
+ * Generated by makefile from include/openssl/safestack.h.in
+ *
+ * Copyright 1999-2021 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: generated-config/archs/VC-WIN64A/no-asm/include/openssl/srp.h, generated-config/archs/VC-WIN64A/asm/include/openssl/srp.h, generated-config/archs/VC-WIN64-ARM/no-asm/include/openssl/srp.h, generated-config/archs/VC-WIN32/no-asm/include/openssl/srp.h, generated-config/archs/VC-WIN32/asm/include/openssl/srp.h
+/*
+ * WARNING: do not edit!
+ * Generated by makefile from include/openssl/srp.h.in
+ *
+ * Copyright 2004-2021 The OpenSSL Project Authors. All Rights Reserved.
+ * Copyright (c) 2004, EdelKey Project. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ *
+ * Originally written by Christophe Renou and Peter Sylvester,
+ * for the EdelKey project.
+ */
+
+Source: generated-config/archs/VC-WIN64A/no-asm/include/openssl/ssl.h, generated-config/archs/VC-WIN64A/asm/include/openssl/ssl.h, generated-config/archs/VC-WIN64-ARM/no-asm/include/openssl/ssl.h, generated-config/archs/VC-WIN32/no-asm/include/openssl/ssl.h, generated-config/archs/VC-WIN32/asm/include/openssl/ssl.h
+/*
+ * WARNING: do not edit!
+ * Generated by makefile from include/openssl/ssl.h.in
+ *
+ * Copyright 1995-2022 The OpenSSL Project Authors. All Rights Reserved.
+ * Copyright (c) 2002, Oracle and/or its affiliates. All rights reserved
+ * Copyright 2005 Nokia. All rights reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: generated-config/archs/VC-WIN64A/no-asm/include/openssl/ui.h, generated-config/archs/VC-WIN64A/asm/include/openssl/ui.h, generated-config/archs/VC-WIN64-ARM/no-asm/include/openssl/ui.h, generated-config/archs/VC-WIN32/no-asm/include/openssl/ui.h, generated-config/archs/VC-WIN32/asm/include/openssl/ui.h
+/*
+ * WARNING: do not edit!
+ * Generated by makefile from include/openssl/ui.h.in
+ *
+ * Copyright 2001-2020 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: generated-config/archs/VC-WIN64A/no-asm/include/openssl/x509.h, generated-config/archs/VC-WIN64A/asm/include/openssl/x509.h, generated-config/archs/VC-WIN64-ARM/no-asm/include/openssl/x509.h, generated-config/archs/VC-WIN32/no-asm/include/openssl/x509.h, generated-config/archs/VC-WIN32/asm/include/openssl/x509.h
+/*
+ * WARNING: do not edit!
+ * Generated by makefile from include/openssl/x509.h.in
+ *
+ * Copyright 1995-2022 The OpenSSL Project Authors. All Rights Reserved.
+ * Copyright (c) 2002, Oracle and/or its affiliates. All rights reserved
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: generated-config/archs/VC-WIN64A/no-asm/include/openssl/x509v3.h, generated-config/archs/VC-WIN64A/asm/include/openssl/x509v3.h, generated-config/archs/VC-WIN64-ARM/no-asm/include/openssl/x509v3.h, generated-config/archs/VC-WIN32/no-asm/include/openssl/x509v3.h, generated-config/archs/VC-WIN32/asm/include/openssl/x509v3.h
+/*
+ * WARNING: do not edit!
+ * Generated by makefile from include/openssl/x509v3.h.in
+ *
+ * Copyright 1999-2023 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: generated-config/archs/VC-WIN64A/no-asm/include/openssl/x509_vfy.h, generated-config/archs/VC-WIN64A/asm/include/openssl/x509_vfy.h, generated-config/archs/VC-WIN64-ARM/no-asm/include/openssl/x509_vfy.h, generated-config/archs/VC-WIN32/no-asm/include/openssl/x509_vfy.h, generated-config/archs/VC-WIN32/asm/include/openssl/x509_vfy.h
+/*
+ * WARNING: do not edit!
+ * Generated by makefile from include/openssl/x509_vfy.h.in
+ *
+ * Copyright 1995-2021 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: generated-config/archs/solaris64-x86_64-gcc/no-asm/include/openssl/asn1.h, generated-config/archs/solaris64-x86_64-gcc/asm/include/openssl/asn1.h, generated-config/archs/solaris-x86-gcc/no-asm/include/openssl/asn1.h, generated-config/archs/solaris-x86-gcc/asm/include/openssl/asn1.h, generated-config/archs/qnx-x86/no-asm/include/openssl/asn1.h, generated-config/archs/qnx-x86/asm/include/openssl/asn1.h
+/*
+ * WARNING: do not edit!
+ * Generated by Makefile from include/openssl/asn1.h.in
+ *
+ * Copyright 1995-2021 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: generated-config/archs/solaris64-x86_64-gcc/no-asm/include/openssl/asn1t.h, generated-config/archs/solaris64-x86_64-gcc/asm/include/openssl/asn1t.h, generated-config/archs/solaris-x86-gcc/no-asm/include/openssl/asn1t.h, generated-config/archs/solaris-x86-gcc/asm/include/openssl/asn1t.h, generated-config/archs/qnx-x86/no-asm/include/openssl/asn1t.h, generated-config/archs/qnx-x86/asm/include/openssl/asn1t.h
+/*
+ * WARNING: do not edit!
+ * Generated by Makefile from include/openssl/asn1t.h.in
+ *
+ * Copyright 2000-2021 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: generated-config/archs/solaris64-x86_64-gcc/no-asm/include/openssl/bio.h, generated-config/archs/solaris64-x86_64-gcc/asm/include/openssl/bio.h, generated-config/archs/solaris-x86-gcc/no-asm/include/openssl/bio.h, generated-config/archs/solaris-x86-gcc/asm/include/openssl/bio.h, generated-config/archs/qnx-x86/no-asm/include/openssl/bio.h, generated-config/archs/qnx-x86/asm/include/openssl/bio.h
+/*
+ * WARNING: do not edit!
+ * Generated by Makefile from include/openssl/bio.h.in
+ *
+ * Copyright 1995-2022 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: generated-config/archs/solaris64-x86_64-gcc/no-asm/include/openssl/cmp.h, generated-config/archs/solaris64-x86_64-gcc/asm/include/openssl/cmp.h, generated-config/archs/solaris-x86-gcc/no-asm/include/openssl/cmp.h, generated-config/archs/solaris-x86-gcc/asm/include/openssl/cmp.h, generated-config/archs/qnx-x86/no-asm/include/openssl/cmp.h, generated-config/archs/qnx-x86/asm/include/openssl/cmp.h
+/*
+ * WARNING: do not edit!
+ * Generated by Makefile from include/openssl/cmp.h.in
+ *
+ * Copyright 2007-2023 The OpenSSL Project Authors. All Rights Reserved.
+ * Copyright Nokia 2007-2019
+ * Copyright Siemens AG 2015-2019
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: generated-config/archs/solaris64-x86_64-gcc/no-asm/include/openssl/cms.h, generated-config/archs/solaris64-x86_64-gcc/asm/include/openssl/cms.h, generated-config/archs/solaris-x86-gcc/no-asm/include/openssl/cms.h, generated-config/archs/solaris-x86-gcc/asm/include/openssl/cms.h, generated-config/archs/qnx-x86/no-asm/include/openssl/cms.h, generated-config/archs/qnx-x86/asm/include/openssl/cms.h
+/*
+ * WARNING: do not edit!
+ * Generated by Makefile from include/openssl/cms.h.in
+ *
+ * Copyright 2008-2021 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: generated-config/archs/solaris64-x86_64-gcc/no-asm/include/openssl/conf.h, generated-config/archs/solaris64-x86_64-gcc/asm/include/openssl/conf.h, generated-config/archs/solaris-x86-gcc/no-asm/include/openssl/conf.h, generated-config/archs/solaris-x86-gcc/asm/include/openssl/conf.h, generated-config/archs/qnx-x86/no-asm/include/openssl/conf.h, generated-config/archs/qnx-x86/asm/include/openssl/conf.h
+/*
+ * WARNING: do not edit!
+ * Generated by Makefile from include/openssl/conf.h.in
+ *
+ * Copyright 1995-2021 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: generated-config/archs/solaris64-x86_64-gcc/no-asm/include/openssl/configuration.h, generated-config/archs/solaris64-x86_64-gcc/asm/include/openssl/configuration.h, generated-config/archs/solaris-x86-gcc/no-asm/include/openssl/configuration.h, generated-config/archs/solaris-x86-gcc/asm/include/openssl/configuration.h, generated-config/archs/qnx-x86/no-asm/include/openssl/configuration.h, generated-config/archs/qnx-x86/asm/include/openssl/configuration.h
+/*
+ * WARNING: do not edit!
+ * Generated by configdata.pm from Configurations/common0.tmpl, Configurations/unix-Makefile.tmpl
+ * via Makefile.in
+ *
+ * Copyright 2016-2021 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: generated-config/archs/solaris64-x86_64-gcc/no-asm/include/openssl/crmf.h, generated-config/archs/solaris64-x86_64-gcc/asm/include/openssl/crmf.h, generated-config/archs/solaris-x86-gcc/no-asm/include/openssl/crmf.h, generated-config/archs/solaris-x86-gcc/asm/include/openssl/crmf.h, generated-config/archs/qnx-x86/no-asm/include/openssl/crmf.h, generated-config/archs/qnx-x86/asm/include/openssl/crmf.h
+/*-
+ * WARNING: do not edit!
+ * Generated by Makefile from include/openssl/crmf.h.in
+ *
+ * Copyright 2007-2021 The OpenSSL Project Authors. All Rights Reserved.
+ * Copyright Nokia 2007-2019
+ * Copyright Siemens AG 2015-2019
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ *
+ * CRMF (RFC 4211) implementation by M. Peylo, M. Viljanen, and D. von Oheimb.
+ */
+
+Source: generated-config/archs/solaris64-x86_64-gcc/no-asm/include/openssl/crypto.h, generated-config/archs/solaris64-x86_64-gcc/asm/include/openssl/crypto.h, generated-config/archs/solaris-x86-gcc/no-asm/include/openssl/crypto.h, generated-config/archs/solaris-x86-gcc/asm/include/openssl/crypto.h, generated-config/archs/qnx-x86/no-asm/include/openssl/crypto.h, generated-config/archs/qnx-x86/asm/include/openssl/crypto.h
+/*
+ * WARNING: do not edit!
+ * Generated by Makefile from include/openssl/crypto.h.in
+ *
+ * Copyright 1995-2022 The OpenSSL Project Authors. All Rights Reserved.
+ * Copyright (c) 2002, Oracle and/or its affiliates. All rights reserved
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: generated-config/archs/solaris64-x86_64-gcc/no-asm/include/openssl/ct.h, generated-config/archs/solaris64-x86_64-gcc/asm/include/openssl/ct.h, generated-config/archs/solaris-x86-gcc/no-asm/include/openssl/ct.h, generated-config/archs/solaris-x86-gcc/asm/include/openssl/ct.h, generated-config/archs/qnx-x86/no-asm/include/openssl/ct.h, generated-config/archs/qnx-x86/asm/include/openssl/ct.h
+/*
+ * WARNING: do not edit!
+ * Generated by Makefile from include/openssl/ct.h.in
+ *
+ * Copyright 2016-2020 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: generated-config/archs/solaris64-x86_64-gcc/no-asm/include/openssl/ess.h, generated-config/archs/solaris64-x86_64-gcc/asm/include/openssl/ess.h, generated-config/archs/solaris-x86-gcc/no-asm/include/openssl/ess.h, generated-config/archs/solaris-x86-gcc/asm/include/openssl/ess.h, generated-config/archs/qnx-x86/no-asm/include/openssl/ess.h, generated-config/archs/qnx-x86/asm/include/openssl/ess.h
+/*
+ * WARNING: do not edit!
+ * Generated by Makefile from include/openssl/ess.h.in
+ *
+ * Copyright 2019-2021 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: generated-config/archs/solaris64-x86_64-gcc/no-asm/include/openssl/fipskey.h, generated-config/archs/solaris64-x86_64-gcc/asm/include/openssl/fipskey.h, generated-config/archs/solaris-x86-gcc/no-asm/include/openssl/fipskey.h, generated-config/archs/solaris-x86-gcc/asm/include/openssl/fipskey.h, generated-config/archs/qnx-x86/no-asm/include/openssl/fipskey.h, generated-config/archs/qnx-x86/asm/include/openssl/fipskey.h
+/*
+ * WARNING: do not edit!
+ * Generated by Makefile from include/openssl/fipskey.h.in
+ *
+ * Copyright 2020-2021 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: generated-config/archs/solaris64-x86_64-gcc/no-asm/include/openssl/ocsp.h, generated-config/archs/solaris64-x86_64-gcc/asm/include/openssl/ocsp.h, generated-config/archs/solaris-x86-gcc/no-asm/include/openssl/ocsp.h, generated-config/archs/solaris-x86-gcc/asm/include/openssl/ocsp.h, generated-config/archs/qnx-x86/no-asm/include/openssl/ocsp.h, generated-config/archs/qnx-x86/asm/include/openssl/ocsp.h
+/*
+ * WARNING: do not edit!
+ * Generated by Makefile from include/openssl/ocsp.h.in
+ *
+ * Copyright 2000-2021 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: generated-config/archs/solaris64-x86_64-gcc/no-asm/include/openssl/opensslv.h, generated-config/archs/solaris64-x86_64-gcc/asm/include/openssl/opensslv.h, generated-config/archs/solaris-x86-gcc/no-asm/include/openssl/opensslv.h, generated-config/archs/solaris-x86-gcc/asm/include/openssl/opensslv.h, generated-config/archs/qnx-x86/no-asm/include/openssl/opensslv.h, generated-config/archs/qnx-x86/asm/include/openssl/opensslv.h
+/*
+ * WARNING: do not edit!
+ * Generated by Makefile from include/openssl/opensslv.h.in
+ *
+ * Copyright 1999-2020 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: generated-config/archs/solaris64-x86_64-gcc/no-asm/include/openssl/pkcs12.h, generated-config/archs/solaris64-x86_64-gcc/asm/include/openssl/pkcs12.h, generated-config/archs/solaris-x86-gcc/no-asm/include/openssl/pkcs12.h, generated-config/archs/solaris-x86-gcc/asm/include/openssl/pkcs12.h, generated-config/archs/qnx-x86/no-asm/include/openssl/pkcs12.h, generated-config/archs/qnx-x86/asm/include/openssl/pkcs12.h
+/*
+ * WARNING: do not edit!
+ * Generated by Makefile from include/openssl/pkcs12.h.in
+ *
+ * Copyright 1999-2021 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: generated-config/archs/solaris64-x86_64-gcc/no-asm/include/openssl/pkcs7.h, generated-config/archs/solaris64-x86_64-gcc/asm/include/openssl/pkcs7.h, generated-config/archs/solaris-x86-gcc/no-asm/include/openssl/pkcs7.h, generated-config/archs/solaris-x86-gcc/asm/include/openssl/pkcs7.h, generated-config/archs/qnx-x86/no-asm/include/openssl/pkcs7.h, generated-config/archs/qnx-x86/asm/include/openssl/pkcs7.h
+/*
+ * WARNING: do not edit!
+ * Generated by Makefile from include/openssl/pkcs7.h.in
+ *
+ * Copyright 1995-2023 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: generated-config/archs/solaris64-x86_64-gcc/no-asm/include/openssl/safestack.h, generated-config/archs/solaris64-x86_64-gcc/asm/include/openssl/safestack.h, generated-config/archs/solaris-x86-gcc/no-asm/include/openssl/safestack.h, generated-config/archs/solaris-x86-gcc/asm/include/openssl/safestack.h, generated-config/archs/qnx-x86/no-asm/include/openssl/safestack.h, generated-config/archs/qnx-x86/asm/include/openssl/safestack.h
+/*
+ * WARNING: do not edit!
+ * Generated by Makefile from include/openssl/safestack.h.in
+ *
+ * Copyright 1999-2021 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: generated-config/archs/solaris64-x86_64-gcc/no-asm/include/openssl/srp.h, generated-config/archs/solaris64-x86_64-gcc/asm/include/openssl/srp.h, generated-config/archs/solaris-x86-gcc/no-asm/include/openssl/srp.h, generated-config/archs/solaris-x86-gcc/asm/include/openssl/srp.h, generated-config/archs/qnx-x86/no-asm/include/openssl/srp.h, generated-config/archs/qnx-x86/asm/include/openssl/srp.h
+/*
+ * WARNING: do not edit!
+ * Generated by Makefile from include/openssl/srp.h.in
+ *
+ * Copyright 2004-2021 The OpenSSL Project Authors. All Rights Reserved.
+ * Copyright (c) 2004, EdelKey Project. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ *
+ * Originally written by Christophe Renou and Peter Sylvester,
+ * for the EdelKey project.
+ */
+
+Source: generated-config/archs/solaris64-x86_64-gcc/no-asm/include/openssl/ssl.h, generated-config/archs/solaris64-x86_64-gcc/asm/include/openssl/ssl.h, generated-config/archs/solaris-x86-gcc/no-asm/include/openssl/ssl.h, generated-config/archs/solaris-x86-gcc/asm/include/openssl/ssl.h, generated-config/archs/qnx-x86/no-asm/include/openssl/ssl.h, generated-config/archs/qnx-x86/asm/include/openssl/ssl.h
+/*
+ * WARNING: do not edit!
+ * Generated by Makefile from include/openssl/ssl.h.in
+ *
+ * Copyright 1995-2022 The OpenSSL Project Authors. All Rights Reserved.
+ * Copyright (c) 2002, Oracle and/or its affiliates. All rights reserved
+ * Copyright 2005 Nokia. All rights reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: generated-config/archs/solaris64-x86_64-gcc/no-asm/include/openssl/ui.h, generated-config/archs/solaris64-x86_64-gcc/asm/include/openssl/ui.h, generated-config/archs/solaris-x86-gcc/no-asm/include/openssl/ui.h, generated-config/archs/solaris-x86-gcc/asm/include/openssl/ui.h, generated-config/archs/qnx-x86/no-asm/include/openssl/ui.h, generated-config/archs/qnx-x86/asm/include/openssl/ui.h
+/*
+ * WARNING: do not edit!
+ * Generated by Makefile from include/openssl/ui.h.in
+ *
+ * Copyright 2001-2020 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: generated-config/archs/solaris64-x86_64-gcc/no-asm/include/openssl/x509.h, generated-config/archs/solaris64-x86_64-gcc/asm/include/openssl/x509.h, generated-config/archs/solaris-x86-gcc/no-asm/include/openssl/x509.h, generated-config/archs/solaris-x86-gcc/asm/include/openssl/x509.h, generated-config/archs/qnx-x86/no-asm/include/openssl/x509.h, generated-config/archs/qnx-x86/asm/include/openssl/x509.h
+/*
+ * WARNING: do not edit!
+ * Generated by Makefile from include/openssl/x509.h.in
+ *
+ * Copyright 1995-2022 The OpenSSL Project Authors. All Rights Reserved.
+ * Copyright (c) 2002, Oracle and/or its affiliates. All rights reserved
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: generated-config/archs/solaris64-x86_64-gcc/no-asm/include/openssl/x509v3.h, generated-config/archs/solaris64-x86_64-gcc/asm/include/openssl/x509v3.h, generated-config/archs/solaris-x86-gcc/no-asm/include/openssl/x509v3.h, generated-config/archs/solaris-x86-gcc/asm/include/openssl/x509v3.h, generated-config/archs/qnx-x86/no-asm/include/openssl/x509v3.h, generated-config/archs/qnx-x86/asm/include/openssl/x509v3.h
+/*
+ * WARNING: do not edit!
+ * Generated by Makefile from include/openssl/x509v3.h.in
+ *
+ * Copyright 1999-2023 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: generated-config/archs/solaris64-x86_64-gcc/no-asm/include/openssl/x509_vfy.h, generated-config/archs/solaris64-x86_64-gcc/asm/include/openssl/x509_vfy.h, generated-config/archs/solaris-x86-gcc/no-asm/include/openssl/x509_vfy.h, generated-config/archs/solaris-x86-gcc/asm/include/openssl/x509_vfy.h, generated-config/archs/qnx-x86/no-asm/include/openssl/x509_vfy.h, generated-config/archs/qnx-x86/asm/include/openssl/x509_vfy.h
+/*
+ * WARNING: do not edit!
+ * Generated by Makefile from include/openssl/x509_vfy.h.in
+ *
+ * Copyright 1995-2021 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: generated-config/archs/linux-aarch64/asm/crypto/sha/sha256-armv8.S, generated-config/archs/linux-aarch64/asm/crypto/sha/sha512-armv8.S, generated-config/archs/darwin64-arm64-cc/asm/crypto/sha/sha256-armv8.S, generated-config/archs/darwin64-arm64-cc/asm/crypto/sha/sha512-armv8.S, generated-config/archs/BSD-aarch64/asm/crypto/sha/sha256-armv8.S, generated-config/archs/BSD-aarch64/asm/crypto/sha/sha512-armv8.S
+// Copyright 2014-2020 The OpenSSL Project Authors. All Rights Reserved.
+//
+// Licensed under the Apache License 2.0 (the "License").  You may not use
+// this file except in compliance with the License.  You can obtain a copy
+// in the file LICENSE in the source distribution or at
+// https://www.openssl.org/source/license.html
+
+
+Source: demos/bio/client-arg.c, demos/bio/client-conf.c, demos/cipher/aesccm.c, crypto/cms/cms_kari.c, crypto/evp/e_aes_cbc_hmac_sha256.c
+/*
+ * Copyright 2013-2021 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: demos/bio/saccept.c
+/*
+ * Copyright 1998-2017 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: demos/bio/sconnect.c, crypto/comp/comp_lib.c, crypto/des/rand_key.c
+/*
+ * Copyright 1998-2020 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: demos/bio/server-arg.c, demos/bio/server-conf.c
+/*
+ * Copyright 2013-2017 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: demos/bio/server-cmod.c
+/*
+ * Copyright 2015-2017 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: demos/digest/BIO_f_md.c, demos/digest/EVP_MD_stdin.c
+/*-
+ * Copyright 2019-2021 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: demos/digest/EVP_MD_demo.c, demos/signature/EVP_Signature_demo.c, demos/signature/EVP_Signature_demo.h
+/*-
+ * Copyright 2021 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: demos/digest/EVP_MD_xof.c, demos/encode/ec_encode.c, demos/encode/rsa_encode.c, demos/mac/cmac-aes256.c, demos/mac/hmac-sha512.c, demos/pkey/EVP_PKEY_DSA_keygen.c
+/*-
+ * Copyright 2022 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: demos/pkcs12/pkread.c, demos/pkcs12/pkwrite.c, crypto/asn1/asn1_item_list.c, crypto/asn1/x_long.c, crypto/dso/dso_win32.c, crypto/ocsp/ocsp_prn.c
+/*
+ * Copyright 2000-2020 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: demos/pkey/EVP_PKEY_EC_keygen.c
+/*-
+ * Copyright 2021-2022 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: demos/smime/smdec.c, demos/smime/smenc.c, demos/smime/smsign.c, demos/smime/smsign2.c, demos/smime/smver.c
+/*
+ * Copyright 2007-2016 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: crypto/aes/aes_local.h, crypto/bn/bn_depr.c, crypto/conf/conf_mall.c, crypto/dsa/dsa_depr.c, crypto/ec/ec_check.c, crypto/ec/ec_deprecated.c
+/*
+ * Copyright 2002-2021 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: crypto/aes/aes_wrap.c, crypto/cms/cms_asn1.c
+/*
+ * Copyright 2008-2020 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: crypto/aes/aes_x86core.c, crypto/camellia/cmll_local.h, crypto/pkcs7/bio_pk7.c, crypto/ts/ts_req_print.c
+/*
+ * Copyright 2006-2016 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: crypto/aria/aria.c, crypto/evp/e_aria.c
+/*
+ * Copyright 2017-2021 The OpenSSL Project Authors. All Rights Reserved.
+ * Copyright (c) 2017, Oracle and/or its affiliates.  All rights reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: crypto/aria/aria.c
+/*
+ * Copyright (C) 2017 National Security Research Institute. All Rights Reserved.
+ *
+ * Information for ARIA
+ *     http://210.104.33.10/ARIA/index-e.html (English)
+ *     http://seed.kisa.or.kr/ (Korean)
+ *
+ * Public domain version is distributed above.
+ */
+
+Source: crypto/asn1/asn1_gen.c, crypto/bn/bn_nist.c, crypto/conf/conf_mod.c, crypto/conf/conf_sap.c, crypto/ec/ecdsa_ossl.c, crypto/ui/ui_util.c
+/*
+ * Copyright 2002-2023 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: crypto/asn1/asn_mstbl.c
+/*
+ * Copyright 2012-2020 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: crypto/asn1/asn_pack.c, crypto/asn1/a_strnid.c, crypto/evp/evp_pbe.c, crypto/evp/p5_crpt2.c, crypto/pkcs12/p12_crt.c, crypto/pkcs12/p12_mutl.c
+/*
+ * Copyright 1999-2023 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: crypto/asn1/charmap.h
+/*
+ * WARNING: do not edit!
+ * Generated by crypto/asn1/charmap.pl
+ *
+ * Copyright 2000-2021 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: crypto/asn1/p8_pkey.c, crypto/asn1/tbl_standard.h, crypto/dsa/dsa_asn1.c, crypto/pkcs12/p12_attr.c, crypto/pkcs12/p12_npas.c, crypto/pkcs7/pk7_attr.c
+/*
+ * Copyright 1999-2020 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: crypto/bio/bio_print.c
+/*
+ * Copyright Patrick Powell 1995
+ * This code is based on code written by Patrick Powell <papowell@astart.com>
+ * It may be used for any purpose as long as this notice remains intact
+ * on all source code distributions.
+ */
+
+Source: crypto/bn/bn_blind.c
+/*
+ * Copyright 1998-2023 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: crypto/bn/bn_gf2m.c, crypto/ec/ec2_smpl.c, crypto/ec/ecdh_ossl.c, crypto/ec/ec_curve.c
+/*
+ * Copyright 2002-2021 The OpenSSL Project Authors. All Rights Reserved.
+ * Copyright (c) 2002, Oracle and/or its affiliates. All rights reserved
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: crypto/bn/bn_intern.c, crypto/modes/ocb128.c
+/*
+ * Copyright 2014-2020 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: crypto/bn/bn_ppc.c, crypto/cms/cms_pwri.c
+/*
+ * Copyright 2009-2022 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: crypto/bn/bn_prime.h
+/*
+ * WARNING: do not edit!
+ * Generated by crypto/bn/bn_prime.pl
+ *
+ * Copyright 1998-2021 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: crypto/bn/bn_rsa_fips186_4.c, crypto/rsa/rsa_sp800_56b_gen.c
+/*
+ * Copyright 2018-2023 The OpenSSL Project Authors. All Rights Reserved.
+ * Copyright (c) 2018-2019, Oracle and/or its affiliates.  All rights reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: crypto/bn/rsaz_exp.c
+/*
+ * Copyright 2013-2022 The OpenSSL Project Authors. All Rights Reserved.
+ * Copyright (c) 2012, Intel Corporation. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ *
+ * Originally written by Shay Gueron (1, 2), and Vlad Krasnov (1)
+ * (1) Intel Corporation, Israel Development Center, Haifa, Israel
+ * (2) University of Haifa, Israel
+ */
+
+Source: crypto/bn/rsaz_exp.h
+/*
+ * Copyright 2013-2022 The OpenSSL Project Authors. All Rights Reserved.
+ * Copyright (c) 2020, Intel Corporation. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ *
+ * Originally written by Shay Gueron (1, 2), and Vlad Krasnov (1)
+ * (1) Intel Corporation, Israel Development Center, Haifa, Israel
+ * (2) University of Haifa, Israel
+ */
+
+Source: crypto/bn/rsaz_exp_x2.c
+/*
+ * Copyright 2020-2023 The OpenSSL Project Authors. All Rights Reserved.
+ * Copyright (c) 2020, Intel Corporation. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ *
+ *
+ * Originally written by Ilya Albrekht, Sergey Kirillov and Andrey Matyukov
+ * Intel Corporation
+ *
+ */
+
+Source: crypto/camellia/camellia.c, crypto/camellia/cmll_local.h
+/* ====================================================================
+ * Copyright 2006 NTT (Nippon Telegraph and Telephone Corporation) .
+ * ALL RIGHTS RESERVED.
+ *
+ * Intellectual Property information for Camellia:
+ *     http://info.isl.ntt.co.jp/crypt/eng/info/chiteki.html
+ *
+ * News Release for Announcement of Camellia open source:
+ *     http://www.ntt.co.jp/news/news06e/0604/060413a.html
+ *
+ * The Camellia Code included herein is developed by
+ * NTT (Nippon Telegraph and Telephone Corporation), and is contributed
+ * to the OpenSSL project.
+ */
+
+Source: crypto/cmp/cmp_http.c, crypto/cmp/cmp_util.c
+/*
+ * Copyright 2007-2022 The OpenSSL Project Authors. All Rights Reserved.
+ * Copyright Nokia 2007-2019
+ * Copyright Siemens AG 2015-2019
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: crypto/cmp/cmp_vfy.c
+/*
+ * Copyright 2007-2023 The OpenSSL Project Authors. All Rights Reserved.
+ * Copyright Nokia 2007-2020
+ * Copyright Siemens AG 2015-2020
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: crypto/cms/cms_io.c
+/*
+ * Copyright 2008-2022 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: crypto/conf/conf_def.h
+/*
+ * WARNING: do not edit!
+ * Generated by crypto/conf/keysets.pl
+ *
+ * Copyright 1995-2021 The OpenSSL Project Authors. All Rights Reserved.
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: crypto/crmf/crmf_asn.c, crypto/crmf/crmf_local.h, crypto/crmf/crmf_pbm.c
+/*-
+ * Copyright 2007-2021 The OpenSSL Project Authors. All Rights Reserved.
+ * Copyright Nokia 2007-2019
+ * Copyright Siemens AG 2015-2019
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ *
+ * CRMF implementation by Martin Peylo, Miikka Viljanen, and David von Oheimb.
+ */
+
+Source: crypto/crmf/crmf_lib.c
+/*-
+ * Copyright 2007-2022 The OpenSSL Project Authors. All Rights Reserved.
+ * Copyright Nokia 2007-2018
+ * Copyright Siemens AG 2015-2019
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ *
+ * CRMF implementation by Martin Peylo, Miikka Viljanen, and David von Oheimb.
+ */
+
+Source: crypto/des/ncbc_enc.c, crypto/rc4/rc4_local.h
+/*
+ * Copyright 1998-2016 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: crypto/dh/dh_kdf.c
+/*
+ * Copyright 2013-2022 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: crypto/ec/ec2_oct.c, crypto/ec/ecp_oct.c, crypto/ec/ec_oct.c
+/*
+ * Copyright 2011-2021 The OpenSSL Project Authors. All Rights Reserved.
+ * Copyright (c) 2002, Oracle and/or its affiliates. All rights reserved
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: crypto/ec/eck_prn.c
+/*
+ * Copyright 2006-2021 The OpenSSL Project Authors. All Rights Reserved.
+ * Copyright (c) 2002, Oracle and/or its affiliates. All rights reserved
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: crypto/ec/ecp_mont.c, crypto/ec/ecp_nist.c, crypto/ec/ecp_smpl.c, crypto/ec/ec_cvt.c, crypto/ec/ec_local.h, crypto/ec/ec_mult.c
+/*
+ * Copyright 2001-2021 The OpenSSL Project Authors. All Rights Reserved.
+ * Copyright (c) 2002, Oracle and/or its affiliates. All rights reserved
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: crypto/ec/ecp_nistp224.c, crypto/ec/ecp_nistp256.c, crypto/ec/ecp_nistp521.c, crypto/ec/ecp_nistputil.c
+/* Copyright 2011 Google Inc.
+ *
+ * Licensed under the Apache License, Version 2.0 (the "License");
+ *
+ * you may not use this file except in compliance with the License.
+ * You may obtain a copy of the License at
+ *
+ *     http://www.apache.org/licenses/LICENSE-2.0
+ *
+ *  Unless required by applicable law or agreed to in writing, software
+ *  distributed under the License is distributed on an "AS IS" BASIS,
+ *  WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+ *  See the License for the specific language governing permissions and
+ *  limitations under the License.
+ */
+
+Source: crypto/ec/ecp_nistz256.c
+/*
+ * Copyright 2014-2022 The OpenSSL Project Authors. All Rights Reserved.
+ * Copyright (c) 2014, Intel Corporation. All Rights Reserved.
+ * Copyright (c) 2015, CloudFlare, Inc.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ *
+ * Originally written by Shay Gueron (1, 2), and Vlad Krasnov (1, 3)
+ * (1) Intel Corporation, Israel Development Center, Haifa, Israel
+ * (2) University of Haifa, Israel
+ * (3) CloudFlare, Inc.
+ *
+ * Reference:
+ * S.Gueron and V.Krasnov, "Fast Prime Field Elliptic Curve Cryptography with
+ *                          256 Bit Primes"
+ */
+
+Source: crypto/ec/ec_lib.c
+/*
+ * Copyright 2001-2022 The OpenSSL Project Authors. All Rights Reserved.
+ * Copyright (c) 2002, Oracle and/or its affiliates. All rights reserved
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: crypto/engine/eng_all.c
+/*
+ * Copyright 2001-2018 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: crypto/engine/eng_fat.c
+/*
+ * Copyright 2001-2020 The OpenSSL Project Authors. All Rights Reserved.
+ * Copyright (c) 2002, Oracle and/or its affiliates. All rights reserved
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: crypto/engine/eng_lib.c, crypto/engine/eng_pkey.c, crypto/engine/eng_table.c, crypto/http/http_lib.c, crypto/ui/ui_lib.c
+/*
+ * Copyright 2001-2023 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: crypto/engine/eng_list.c, crypto/engine/eng_local.h
+/*
+ * Copyright 2001-2023 The OpenSSL Project Authors. All Rights Reserved.
+ * Copyright (c) 2002, Oracle and/or its affiliates. All rights reserved
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: crypto/evp/ctrl_params_translate.c
+/*
+ * Copyright 2021-2023 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: crypto/evp/e_old.c, crypto/x509/pcy_lib.c
+/*
+ * Copyright 2004-2020 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: crypto/evp/kdf_lib.c
+/*
+ * Copyright 2018-2022 The OpenSSL Project Authors. All Rights Reserved.
+ * Copyright (c) 2018-2019, Oracle and/or its affiliates.  All rights reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: crypto/http/http_client.c
+/*
+ * Copyright 2001-2023 The OpenSSL Project Authors. All Rights Reserved.
+ * Copyright Siemens AG 2018-2020
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: crypto/kdf/kdf_err.c
+/*
+ * Generated by util/mkerr.pl DO NOT EDIT
+ * Copyright 1995-2019 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: crypto/modes/wrap128.c
+/*
+ * Copyright 2013-2018 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: crypto/objects/obj_dat.h
+/*
+ * WARNING: do not edit!
+ * Generated by crypto/objects/obj_dat.pl
+ *
+ * Copyright 1995-2022 The OpenSSL Project Authors. All Rights Reserved.
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: crypto/objects/obj_xref.h
+/*
+ * WARNING: do not edit!
+ * Generated by objxref.pl
+ *
+ * Copyright 1998-2021 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: crypto/objects/o_names.c
+/*
+ * Copyright 1998-2022 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: crypto/ocsp/ocsp_ext.c
+/*
+ * Copyright 2000-2023 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: crypto/pem/pem_x509.c, crypto/pem/pem_xaux.c, crypto/ui/ui_local.h, crypto/x509/v3_akeya.c
+/*
+ * Copyright 2001-2016 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: crypto/pkcs12/p12_asn.c
+/*
+ * Copyright 2000-2018 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: crypto/rsa/rsa_mp.c
+/*
+ * Copyright 2017-2021 The OpenSSL Project Authors. All Rights Reserved.
+ * Copyright 2017 BaishanCloud. All rights reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: crypto/rsa/rsa_sp800_56b_check.c
+/*
+ * Copyright 2018-2021 The OpenSSL Project Authors. All Rights Reserved.
+ * Copyright (c) 2018-2019, Oracle and/or its affiliates.  All rights reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: crypto/seed/seed.c, crypto/seed/seed_local.h
+/*
+ * Copyright (c) 2007 KISA(Korea Information Security Agency). All rights reserved.
+ *
+ * Redistribution and use in source and binary forms, with or without
+ * modification, are permitted provided that the following conditions
+ * are met:
+ * 1. Redistributions of source code must retain the above copyright
+ *    notice, this list of conditions and the following disclaimer.
+ * 2. Neither the name of author nor the names of its contributors may
+ *    be used to endorse or promote products derived from this software
+ *    without specific prior written permission.
+ *
+ * THIS SOFTWARE IS PROVIDED BY AUTHOR AND CONTRIBUTORS ``AS IS'' AND
+ * ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE
+ * IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE
+ * ARE DISCLAIMED.  IN NO EVENT SHALL AUTHOR OR CONTRIBUTORS BE LIABLE
+ * FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL
+ * DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS
+ * OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION)
+ * HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT
+ * LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY
+ * OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF
+ * SUCH DAMAGE.
+ *
+ */
+
+Source: crypto/sha/sha3.c
+/*
+ * Copyright 2017-2020 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: crypto/siphash/siphash.c
+/*
+   SipHash reference C implementation
+
+   Copyright (c) 2012-2016 Jean-Philippe Aumasson
+   Copyright (c) 2012-2014 Daniel J. Bernstein
+
+   To the extent possible under law, the author(s) have dedicated all copyright
+   and related and neighboring rights to this software to the public domain
+   worldwide. This software is distributed without any warranty.
+
+   You should have received a copy of the CC0 Public Domain Dedication along
+   with this software. If not, see
+   <http://creativecommons.org/publicdomain/zero/1.0/>.
+ */
+
+Source: crypto/sm2/sm2_sign.c
+/*
+ * Copyright 2017-2023 The OpenSSL Project Authors. All Rights Reserved.
+ * Copyright 2017 Ribose Inc. All Rights Reserved.
+ * Ported from Ribose contributions from Botan.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: crypto/srp/srp_vfy.c
+/*
+ * Copyright 2004-2023 The OpenSSL Project Authors. All Rights Reserved.
+ * Copyright (c) 2004, EdelKey Project. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ *
+ * Originally written by Christophe Renou and Peter Sylvester,
+ * for the EdelKey project.
+ */
+
+Source: crypto/ts/ts_lib.c
+/*
+ * Copyright 2006-2018 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: crypto/ui/ui_null.c
+/*
+ * Copyright 2017 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: crypto/x509/v3_admis.c
+/*
+ * Copyright 2017-2023 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: crypto/x509/v3_ncons.c
+/*
+ * Copyright 2003-2023 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: crypto/x509/v3_pci.c, crypto/x509/v3_pcia.c
+/*
+ * This file is dual-licensed and is also available under the following
+ * terms:
+ *
+ * Copyright (c) 2004 Kungliga Tekniska Högskolan
+ * (Royal Institute of Technology, Stockholm, Sweden).
+ * All rights reserved.
+ *
+ * Redistribution and use in source and binary forms, with or without
+ * modification, are permitted provided that the following conditions
+ * are met:
+ *
+ * 1. Redistributions of source code must retain the above copyright
+ *    notice, this list of conditions and the following disclaimer.
+ *
+ * 2. Redistributions in binary form must reproduce the above copyright
+ *    notice, this list of conditions and the following disclaimer in the
+ *    documentation and/or other materials provided with the distribution.
+ *
+ * 3. Neither the name of the Institute nor the names of its contributors
+ *    may be used to endorse or promote products derived from this software
+ *    without specific prior written permission.
+ *
+ * THIS SOFTWARE IS PROVIDED BY THE INSTITUTE AND CONTRIBUTORS ``AS IS'' AND
+ * ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE
+ * IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE
+ * ARE DISCLAIMED.  IN NO EVENT SHALL THE INSTITUTE OR CONTRIBUTORS BE LIABLE
+ * FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL
+ * DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS
+ * OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION)
+ * HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT
+ * LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY
+ * OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF
+ * SUCH DAMAGE.
+ */
+
+Source: crypto/x509/v3_pcons.c, crypto/x509/v3_pmaps.c
+/*
+ * Copyright 2003-2021 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: crypto/ec/curve448/curve448.c
+/*
+ * Copyright 2017-2022 The OpenSSL Project Authors. All Rights Reserved.
+ * Copyright 2015-2016 Cryptography Research, Inc.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ *
+ * Originally written by Mike Hamburg
+ */
+
+Source: crypto/ec/curve448/curve448utils.h
+/*
+ * Copyright 2017-2021 The OpenSSL Project Authors. All Rights Reserved.
+ * Copyright 2015 Cryptography Research, Inc.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ *
+ * Originally written by Mike Hamburg
+ */
+
+Source: crypto/ec/curve448/curve448_tables.c, crypto/ec/curve448/ed448.h, crypto/ec/curve448/eddsa.c, crypto/ec/curve448/f_generic.c, crypto/ec/curve448/point_448.h, crypto/ec/curve448/scalar.c
+/*
+ * Copyright 2017-2021 The OpenSSL Project Authors. All Rights Reserved.
+ * Copyright 2015-2016 Cryptography Research, Inc.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ *
+ * Originally written by Mike Hamburg
+ */
+
+Source: crypto/ec/curve448/field.h, crypto/ec/curve448/word.h, crypto/ec/curve448/arch_32/f_impl32.c
+/*
+ * Copyright 2017-2021 The OpenSSL Project Authors. All Rights Reserved.
+ * Copyright 2014 Cryptography Research, Inc.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ *
+ * Originally written by Mike Hamburg
+ */
+
+Source: crypto/ec/curve448/arch_32/arch_intrinsics.h
+/*
+ * Copyright 2017-2018 The OpenSSL Project Authors. All Rights Reserved.
+ * Copyright 2016 Cryptography Research, Inc.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ *
+ * Originally written by Mike Hamburg
+ */
+
+Source: crypto/ec/curve448/arch_32/f_impl.h
+/*
+ * Copyright 2017-2018 The OpenSSL Project Authors. All Rights Reserved.
+ * Copyright 2014-2016 Cryptography Research, Inc.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ *
+ * Originally written by Mike Hamburg
+ */
+
+Source: crypto/ec/curve448/arch_64/arch_intrinsics.h
+/*
+ * Copyright 2017-2022 The OpenSSL Project Authors. All Rights Reserved.
+ * Copyright 2016 Cryptography Research, Inc.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ *
+ * Originally written by Mike Hamburg
+ */
+
+Source: crypto/ec/curve448/arch_64/f_impl.h
+/*
+ * Copyright 2017-2022 The OpenSSL Project Authors. All Rights Reserved.
+ * Copyright 2014-2016 Cryptography Research, Inc.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ *
+ * Originally written by Mike Hamburg
+ */
+
+Source: crypto/ec/curve448/arch_64/f_impl64.c
+/*
+ * Copyright 2017-2022 The OpenSSL Project Authors. All Rights Reserved.
+ * Copyright 2014 Cryptography Research, Inc.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ *
+ * Originally written by Mike Hamburg
+ */
+
+Source: crypto/bn/asm/ia64.S
+// Copyright 2001-2018 The OpenSSL Project Authors. All Rights Reserved.
+//
+// Licensed under the Apache License 2.0 (the "License").  You may not use
+// this file except in compliance with the License.  You can obtain a copy
+// in the file LICENSE in the source distribution or at
+// https://www.openssl.org/source/license.html
+
+
+Source: crypto/bn/asm/s390x.S
+// ====================================================================
+// Copyright 2007-2016 The OpenSSL Project Authors. All Rights Reserved.
+//
+// Licensed under the Apache License 2.0 (the "License").  You may not use
+// this file except in compliance with the License.  You can obtain a copy
+// in the file LICENSE in the source distribution or at
+// https://www.openssl.org/source/license.html
+// ====================================================================
+
+
+Source: crypto/bn/asm/sparcv8.S, crypto/bn/asm/sparcv8plus.S
+/*
+ * ====================================================================
+ * Copyright 1999-2016 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ * ====================================================================
+ */
+
+Source: crypto/bn/asm/x86_64-gcc.c
+/*
+ * Copyright 2002-2018 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: crypto/aes/asm/aes-ia64.S
+// Copyright 2004-2016 The OpenSSL Project Authors. All Rights Reserved.
+//
+// Licensed under the Apache License 2.0 (the "License").  You may not use
+// this file except in compliance with the License.  You can obtain a copy
+// in the file LICENSE in the source distribution or at
+// https://www.openssl.org/source/license.html
+//
+// ====================================================================
+// Written by Andy Polyakov <appro@openssl.org> for the OpenSSL
+// project. Rights for redistribution and usage in source and binary
+// forms are granted according to the License.
+// ====================================================================
+//
+// What's wrong with compiler generated code? Compiler never uses
+// variable 'shr' which is pairable with 'extr'/'dep' instructions.
+// Then it uses 'zxt' which is an I-type, but can be replaced with
+// 'and' which in turn can be assigned to M-port [there're double as
+// much M-ports as there're I-ports on Itanium 2]. By sacrificing few
+// registers for small constants (255, 24 and 16) to be used with
+// 'shr' and 'and' instructions I can achieve better ILP, Instruction
+// Level Parallelism, and performance. This code outperforms GCC 3.3
+// generated code by over factor of 2 (two), GCC 3.4 - by 70% and
+// HP C - by 40%. Measured best-case scenario, i.e. aligned
+// big-endian input, ECB timing on Itanium 2 is (18 + 13*rounds)
+// ticks per block, or 9.25 CPU cycles per byte for 128 bit key.
+
+
+Source: apps/include/cmp_mock_srv.h
+/*
+ * Copyright 2018-2023 The OpenSSL Project Authors. All Rights Reserved.
+ * Copyright Siemens AG 2018-2020
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: apps/include/vms_term_sock.h
+/*
+ * Copyright 2016 The OpenSSL Project Authors. All Rights Reserved.
+ * Copyright 2016 VMS Software, Inc. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: apps/lib/cmp_mock_srv.c
+/*
+ * Copyright 2018-2023 The OpenSSL Project Authors. All Rights Reserved.
+ * Copyright Siemens AG 2018-2020
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or atf
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: apps/lib/columns.c
+/*
+ * Copyright 2017-2019 The OpenSSL Project Authors. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */
+
+Source: apps/lib/vms_term_sock.c
+/*
+ * Copyright 2016-2022 The OpenSSL Project Authors. All Rights Reserved.
+ * Copyright 2016 VMS Software, Inc. All Rights Reserved.
+ *
+ * Licensed under the Apache License 2.0 (the "License").  You may not use
+ * this file except in compliance with the License.  You can obtain a copy
+ * in the file LICENSE in the source distribution or at
+ * https://www.openssl.org/source/license.html
+ */

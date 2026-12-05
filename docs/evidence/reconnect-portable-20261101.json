@@ -1,0 +1,90 @@
+{
+  "runtime": {
+    "aeris_pid": 29640,
+    "arguments": [
+      "--verbose"
+    ],
+    "automatic_discovery": true,
+    "snapshot_utc": "2026-11-01T12:43:12.485Z",
+    "snapshot": {
+      "state": "ready",
+      "reason": "",
+      "pid": 27972,
+      "local_role": 2,
+      "server_authority": false,
+      "qualified_function_count": 21,
+      "characters": 2,
+      "drones": 0
+    },
+    "renderer_utc": "2026-11-01T12:43:11.783Z",
+    "renderer": {
+      "backend": "aeris_d3d11_dcomp",
+      "camera_age_ms": 0.0387,
+      "capacity_timeouts": 0,
+      "capacity_wait_ms": 0.0009,
+      "device_errors": 0,
+      "entity_age_ms": 15.46,
+      "late_camera_updates": 7969,
+      "presented": 7964,
+      "render_ms": 0.3425
+    },
+    "errors": {
+      "agent_error": 0,
+      "script_error": 0,
+      "renderer_error": 0,
+      "attach_error": 0
+    },
+    "automatic_probe": {
+      "acquisition_ms": 2.2438,
+      "build": "0.2.9-887446532c83",
+      "camera_fov": 90.0,
+      "characters": 3,
+      "characters_before_filter": 5,
+      "correction_suspected": false,
+      "drone_operators": 1,
+      "drones": 1,
+      "game_build_id": "23452483",
+      "gameplay": true,
+      "gameplay_reason": "qualified_FPVGameState_begun_play",
+      "generation": 2,
+      "invalid_samples": 1,
+      "local_role": 2,
+      "local_team": 0,
+      "measurement_seconds": 1.0041404,
+      "movement_mode": -1,
+      "named_characters": 2,
+      "objectives": 5,
+      "objects": 130440,
+      "pid": 27972,
+      "position_speed_mps": 11.931556683010763,
+      "probe_only": true,
+      "projection_aspect": 1.7777780294418335,
+      "projection_axis": 0,
+      "qualified_function_count": 21,
+      "reason": "controlled_soldier_unavailable",
+      "rejected": {
+        "drone_type_or_identity": 2
+      },
+      "server_authority": false,
+      "state": "ready",
+      "valid_samples": 107,
+      "velocity_mps": 0.0
+    }
+  },
+  "portable": {
+    "archive": "dist/AerisFPV-0.2.9-887446532c83-portable.zip",
+    "archive_bytes": 36669316,
+    "archive_sha256": "C9F9FB9E0BC7A80AA99B84CE63442F4F1CE43A6D8CD48D2F9E1E1CFB074C2CD5",
+    "exe_sha256": "1186C2DF39EDBDCF24D0C1CD2E3DDE7942C5A89099AAA0F886A0F9BF194DEDCB",
+    "entries": [
+      "AerisFPV.exe",
+      "START_HERE_RU.txt",
+      "build-manifest.json",
+      "THIRD_PARTY_NOTICES.md",
+      "frida-COPYING",
+      "nlohmann-LICENSE.MIT"
+    ],
+    "integrity": "CRC and exact executable SHA-256 verified"
+  },
+  "extracted_no_connect_startup_exit": 0
+}

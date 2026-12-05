@@ -1,0 +1,140 @@
+{
+  "game_sha256": "b9ccb018c5685fd35b31caa819cfc74e6264ed8cce9b63c4179cdaa71120f38e",
+  "method": "Live read-only reflection in qualified own host plus exact-image Capstone disassembly; no gameplay calls by audit",
+  "survival_contract": {
+    "class_default_object_offset": 272,
+    "immunity_effect_class": "GE_DamageImmunity_C",
+    "immunity_context_vtable_rva": 143527816,
+    "tags": {
+      "immunity": {
+        "index": 69420,
+        "name": "Gameplay.DamageImmunity"
+      },
+      "magazine": {
+        "index": 1899556,
+        "name": "Weapon.MagazineAmmo"
+      },
+      "capacity": {
+        "index": 1899567,
+        "name": "Weapon.MagazineSize"
+      },
+      "spare": {
+        "index": 1899586,
+        "name": "Weapon.SpareAmmo"
+      }
+    },
+    "ammo_guard": {
+      "rva": 88047928,
+      "prefix_hex": "4585c00f8e55010000",
+      "item_register": "r14",
+      "tag_register": "rbx",
+      "count_register": "r8"
+    },
+    "stack_stride": 24,
+    "qualified_functions": [
+      {
+        "function": "AbilitySystemComponent.BP_ApplyGameplayEffectToSelf",
+        "exec_rva": 84600304,
+        "parms": 4,
+        "size": 48,
+        "flags": 67240963
+      },
+      {
+        "function": "AbilitySystemComponent.RemoveActiveGameplayEffect",
+        "exec_rva": 84673360,
+        "parms": 3,
+        "size": 13,
+        "flags": 67240966
+      },
+      {
+        "function": "AbilitySystemComponent.GetGameplayTagCount",
+        "exec_rva": 84644832,
+        "parms": 2,
+        "size": 12,
+        "flags": 1409418243
+      },
+      {
+        "function": "InventoryItemInstance.AddStatTagStack",
+        "exec_rva": 88026176,
+        "parms": 2,
+        "size": 12,
+        "flags": 67240965
+      },
+      {
+        "function": "InventoryItemInstance.RemoveStatTagStack",
+        "exec_rva": 88047696,
+        "parms": 2,
+        "size": 12,
+        "flags": 67240965
+      },
+      {
+        "function": "AbilitySystemBlueprintLibrary.GetActiveGameplayEffectTotalDuration",
+        "exec_rva": 84632896,
+        "flags": 67249155,
+        "parms": 2,
+        "size": 12
+      }
+    ]
+  },
+  "immunity_asset": {
+    "cdo": {
+      "index": 47842,
+      "serial": 48523,
+      "flags": "0x280031",
+      "name": "Default__GE_DamageImmunity_C",
+      "type": "GE_DamageImmunity_C"
+    },
+    "duration_policy": 1,
+    "components": [
+      {
+        "index": 47843,
+        "serial": 0,
+        "flags": "0x280029",
+        "name": "TargetTagsGameplayEffectComponent",
+        "type": "TargetTagsGameplayEffectComponent",
+        "outer_is_cdo": true,
+        "tags": {
+          "combined": [
+            "Gameplay.DamageImmunity"
+          ],
+          "added": [
+            "Gameplay.DamageImmunity"
+          ],
+          "removed": []
+        }
+      }
+    ]
+  },
+  "functions": [
+    {
+      "function": "AbilitySystemBlueprintLibrary.GetActiveGameplayEffectTotalDuration",
+      "exec_rva": 84632896,
+      "flags": 67249155,
+      "parms": 2,
+      "size": 12,
+      "fields": [
+        {
+          "name": "ActiveHandle",
+          "kind": "StructProperty",
+          "offset": 0,
+          "size": 8
+        },
+        {
+          "name": "ReturnValue",
+          "kind": "FloatProperty",
+          "offset": 8,
+          "size": 4
+        }
+      ]
+    }
+  ],
+  "native_evidence": [
+    "0x50ae791..0x50ae7f3: empty context shared-data check and engine context creation",
+    "0x53f8100: RBX holds parsed FGameplayTag",
+    "0x53f8133: R8D receives parsed StackCount",
+    "0x53f8138: test R8D; following jle skips full removal",
+    "R14 still holds original InventoryItemInstance at the qualified guard"
+  ],
+  "tag_index_rule": "Profile indices are hints only. Name pool scan resolves exact literal names in each process; a restart demonstrably changed asset tag indices.",
+  "gameplay_status": "God/infinite ammo not yet tested by user"
+}

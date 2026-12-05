@@ -1,0 +1,99 @@
+{
+  "scope": "new release verification; new friend visual result and actual flight remain pending",
+  "build": "0.2.9-72eb289f1842",
+  "source_revision": "72eb289f184294933b38656ecb3de240f57547ab",
+  "exe_sha256": "F5C945E592D26C68243F009CAF56BB62CED82DB7D923CE158B9114B2811108F5",
+  "clean_build": {
+    "command": ".\\build.ps1 -BuildDirectory build\\native-navigation-release -Package",
+    "exit_code": 0,
+    "ctest_passed": 16,
+    "seconds": 8.74
+  },
+  "native_guidance_checks": 2050,
+  "native_models": [
+    {
+      "arrival_seconds": 4.6,
+      "collisions": 0,
+      "scene": "building"
+    },
+    {
+      "arrival_seconds": 4.916666666666667,
+      "collisions": 0,
+      "scene": "roof_from_above"
+    },
+    {
+      "arrival_seconds": 2.033333333333333,
+      "collisions": 0,
+      "scene": "terminal"
+    }
+  ],
+  "renderer": {
+    "capacity_timeout_hides_stale_overlay": true,
+    "hidden_capacity_resize_cycles": 12,
+    "invalid_focus_minimize_late_stale_frame_checks": 7,
+    "layered_fallback_same_pixels": true,
+    "layered_hidden_upload_clear_cycles": 12,
+    "layered_stale_rejected_and_fullhd_resize": true,
+    "layered_test_readback_ms": 4.9657,
+    "layered_test_update_ms": 2.816
+  },
+  "live_read_only_probe": {
+    "command": "dist/AerisFPV-0.2.9-72eb289f1842/AerisFPV.exe --pid 20268 --probe 2 --root build/native-navigation-live-probe",
+    "exit_code": 0,
+    "valid_samples": 52,
+    "invalid_samples": 1,
+    "state": "ready",
+    "gameplay": true,
+    "qualified_function_count": 28
+  },
+  "portable": {
+    "command": "python work/package_current_portable.py --build 0.2.9-72eb289f1842",
+    "exit_code": 0,
+    "bytes": 36749264,
+    "sha256": "6942776148AF3F6D27A24471A95DBB798450A729E67384918049CA540C031883",
+    "entries": [
+      "AerisFPV.exe",
+      "build-manifest.json",
+      "THIRD_PARTY_NOTICES.md",
+      "frida-COPYING",
+      "nlohmann-LICENSE.MIT",
+      "START_HERE_RU.txt"
+    ],
+    "crc_and_exe_hash_verified": true,
+    "extracted_no_connect_probe_exit_code": 0
+  },
+  "old_process_shutdown": {
+    "command": "python work/finish_drone_update.py --pid 23236 --build 0.2.9-c77b7e89e12b",
+    "exit_code": 0,
+    "forced_termination": false,
+    "private_lifecycle_endpoint_verified": true,
+    "exe_hash_verified": true
+  },
+  "launch": {
+    "command": "Start-Process -FilePath dist/AerisFPV-0.2.9-72eb289f1842/AerisFPV.exe -ArgumentList @('--pid','20268','--verbose') -WorkingDirectory <repo> -WindowStyle Hidden -PassThru",
+    "aeris_pid": 32036,
+    "game_pid": 20268,
+    "single_interactive_copy_verified": true,
+    "observed": {
+      "utc": "2026-11-01T17:51:22.089Z",
+      "application_pid": 32036,
+      "build": "0.2.9-72eb289f1842",
+      "pid": 20268,
+      "state": "ready",
+      "reason": "",
+      "gameplay": true,
+      "functions": 28,
+      "requested": {
+        "fly": false,
+        "god": false,
+        "infinite_ammo": false,
+        "silent": false,
+        "speed": false
+      }
+    }
+  },
+  "gui_automation": false,
+  "active_game_movement_or_drone_test": false,
+  "friend_visual_acceptance": false,
+  "new_drone_gameplay_acceptance": false
+}

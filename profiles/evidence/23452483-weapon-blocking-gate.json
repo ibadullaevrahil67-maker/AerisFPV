@@ -1,0 +1,22 @@
+{
+  "game_sha256": "b9ccb018c5685fd35b31caa819cfc74e6264ed8cce9b63c4179cdaa71120f38e",
+  "function": "GA_WeaponFire_C.ExecuteUbergraph_GA_WeaponFire",
+  "flags": "0x808001",
+  "script_bytes": 7007,
+  "break_hit_result_function_reference_offset": 4255,
+  "blocking_output_local_offset": 1288,
+  "weapon_gate_offset": 4435,
+  "weapon_gate_opcode_prefix": "4f00",
+  "operand_matches_blocking_property": true,
+  "following_is_locally_controlled_call_offset": 4488,
+  "following_combat_call_offset": 4529,
+  "interpretation": "BreakHitResult output is consumed by EX_PopExecutionFlowIfNot; a non-blocking hit exits the current fire flow before combat. Native component return1 alone is insufficient.",
+  "api_reference": "https://dev.epicgames.com/documentation/unreal-engine/API/Runtime/CoreUObject/EExprToken",
+  "runtime_observation": {
+    "failed_build": "0.2.9-ef45d121eebb",
+    "component_events": 85,
+    "authority_health_observations": 43,
+    "combat_processed_events": 0
+  },
+  "correction": "Classify a positively intersected, live qualified target mesh as the blocking endpoint for this owned bullet; do not invent actor/bone/geometry/damage or modify original query/world collision"
+}

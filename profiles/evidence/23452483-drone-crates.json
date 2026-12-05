@@ -1,0 +1,314 @@
+{
+  "exe_sha256": "b9ccb018c5685fd35b31caa819cfc74e6264ed8cce9b63c4179cdaa71120f38e",
+  "method": "ReadProcessMemory only; no injection/calls/input/writes",
+  "classes": {
+    "BP_Pickup_Base_C": {
+      "super": "BP_InteractableObject_C",
+      "fields": [
+        {
+          "name": "UberGraphFrame",
+          "kind": "StructProperty",
+          "offset": 896,
+          "size": 8
+        },
+        {
+          "name": "RespawnWidgetComp",
+          "kind": "ObjectProperty",
+          "offset": 904,
+          "size": 8
+        },
+        {
+          "name": "StaticMesh",
+          "kind": "ObjectProperty",
+          "offset": 912,
+          "size": 8
+        },
+        {
+          "name": "Timeline_Time_7A0F10D04C28FEA3426CAD9A2DAB6434",
+          "kind": "FloatProperty",
+          "offset": 920,
+          "size": 4
+        },
+        {
+          "name": "Timeline__Direction_7A0F10D04C28FEA3426CAD9A2DAB6434",
+          "kind": "ByteProperty",
+          "offset": 924,
+          "size": 1
+        },
+        {
+          "name": "Timeline",
+          "kind": "ObjectProperty",
+          "offset": 928,
+          "size": 8
+        },
+        {
+          "name": "InventoryItemDefinition",
+          "kind": "ClassProperty",
+          "offset": 936,
+          "size": 8
+        },
+        {
+          "name": "Count",
+          "kind": "IntProperty",
+          "offset": 944,
+          "size": 4
+        },
+        {
+          "name": "RadialProgressBar",
+          "kind": "ObjectProperty",
+          "offset": 952,
+          "size": 8
+        },
+        {
+          "name": "MaxCount",
+          "kind": "IntProperty",
+          "offset": 960,
+          "size": 4
+        },
+        {
+          "name": "bCanPickup",
+          "kind": "BoolProperty",
+          "offset": 964,
+          "size": 1,
+          "mask": 255
+        }
+      ]
+    },
+    "BP_Pickup_Item_C": {
+      "super": "BP_Pickup_Base_C",
+      "fields": [
+        {
+          "name": "UberGraphFrame",
+          "kind": "StructProperty",
+          "offset": 968,
+          "size": 8
+        },
+        {
+          "name": "Socket_011",
+          "kind": "ObjectProperty",
+          "offset": 976,
+          "size": 8
+        },
+        {
+          "name": "Socket_012",
+          "kind": "ObjectProperty",
+          "offset": 984,
+          "size": 8
+        },
+        {
+          "name": "Socket_013",
+          "kind": "ObjectProperty",
+          "offset": 992,
+          "size": 8
+        },
+        {
+          "name": "Socket_014",
+          "kind": "ObjectProperty",
+          "offset": 1000,
+          "size": 8
+        },
+        {
+          "name": "Socket_010",
+          "kind": "ObjectProperty",
+          "offset": 1008,
+          "size": 8
+        },
+        {
+          "name": "Socket_015",
+          "kind": "ObjectProperty",
+          "offset": 1016,
+          "size": 8
+        },
+        {
+          "name": "Socket_09",
+          "kind": "ObjectProperty",
+          "offset": 1024,
+          "size": 8
+        },
+        {
+          "name": "Socket_06",
+          "kind": "ObjectProperty",
+          "offset": 1032,
+          "size": 8
+        },
+        {
+          "name": "Socket_02",
+          "kind": "ObjectProperty",
+          "offset": 1040,
+          "size": 8
+        },
+        {
+          "name": "Socket_03",
+          "kind": "ObjectProperty",
+          "offset": 1048,
+          "size": 8
+        },
+        {
+          "name": "Socket_04",
+          "kind": "ObjectProperty",
+          "offset": 1056,
+          "size": 8
+        },
+        {
+          "name": "Socket_05",
+          "kind": "ObjectProperty",
+          "offset": 1064,
+          "size": 8
+        },
+        {
+          "name": "Socket_08",
+          "kind": "ObjectProperty",
+          "offset": 1072,
+          "size": 8
+        },
+        {
+          "name": "Socket_01",
+          "kind": "ObjectProperty",
+          "offset": 1080,
+          "size": 8
+        },
+        {
+          "name": "Socket_07",
+          "kind": "ObjectProperty",
+          "offset": 1088,
+          "size": 8
+        },
+        {
+          "name": "Meshes",
+          "kind": "ArrayProperty",
+          "offset": 1096,
+          "size": 16
+        },
+        {
+          "name": "Mesh",
+          "kind": "ObjectProperty",
+          "offset": 1112,
+          "size": 8
+        }
+      ]
+    },
+    "BP_Pickup_Drone_C": {
+      "super": "BP_Pickup_Item_C",
+      "fields": [
+        {
+          "name": "Controller",
+          "kind": "ObjectProperty",
+          "offset": 1120,
+          "size": 8
+        },
+        {
+          "name": "Glasses",
+          "kind": "ObjectProperty",
+          "offset": 1128,
+          "size": 8
+        },
+        {
+          "name": "Color",
+          "kind": "StructProperty",
+          "offset": 1136,
+          "size": 16
+        }
+      ]
+    },
+    "BP_FPVBox_IEDW1_C": {
+      "super": "BP_Pickup_Drone_C",
+      "fields": []
+    },
+    "BP_Pickup_FPV_PG7VS_C": {
+      "super": "BP_Pickup_Drone_C",
+      "fields": []
+    },
+    "BP_Pickup_Striker_VOG17M_C": {
+      "super": "BP_Pickup_Drone_C",
+      "fields": []
+    }
+  },
+  "observations": [
+    {
+      "class": "BP_FPVBox_IEDW1_C",
+      "count": 3,
+      "max_count": 3,
+      "can_pickup": 0,
+      "actor_hidden": false,
+      "mesh_class": "StaticMeshComponent",
+      "mesh_owned_by_crate": true,
+      "extent_cm": [
+        50.34281245954974,
+        45.01421785869548,
+        34.7097701513595
+      ],
+      "radius_cm": 61.3616858419395
+    },
+    {
+      "class": "BP_FPVBox_IEDW1_C",
+      "count": 2,
+      "max_count": 3,
+      "can_pickup": 1,
+      "actor_hidden": false,
+      "mesh_class": "StaticMeshComponent",
+      "mesh_owned_by_crate": true,
+      "extent_cm": [
+        39.72345955250571,
+        44.880071115156476,
+        34.60826225303066
+      ],
+      "radius_cm": 61.3616858419395
+    },
+    {
+      "class": "BP_FPVBox_IEDW1_C",
+      "count": 3,
+      "max_count": 3,
+      "can_pickup": 0,
+      "actor_hidden": false,
+      "mesh_class": "StaticMeshComponent",
+      "mesh_owned_by_crate": true,
+      "extent_cm": [
+        54.62795824733625,
+        51.425100280706346,
+        33.441992834210396
+      ],
+      "radius_cm": 61.361685841939455
+    },
+    {
+      "class": "BP_FPVBox_IEDW1_C",
+      "count": 3,
+      "max_count": 3,
+      "can_pickup": 0,
+      "actor_hidden": false,
+      "mesh_class": "StaticMeshComponent",
+      "mesh_owned_by_crate": true,
+      "extent_cm": [
+        55.95935875152165,
+        53.30588504077173,
+        33.441992834210396
+      ],
+      "radius_cm": 61.361685841939455
+    }
+  ],
+  "notes": [
+    "StaticMesh field is an owned StaticMeshComponent with real world bounds. Pickup_Item.Mesh is a StaticMesh asset, not a component; do not use its bytes as bounds.",
+    "bCanPickup can be false on nonempty visible crates; do not use as existence/visibility filter.",
+    "Crates are separate display-only records, never player/drone aim targets.",
+    "These are observed actor counts in one local snapshot, not a promise of one crate per A-E objective or a fixed total on every map."
+  ],
+  "catalog_counts_at_followup": {
+    "BP_FPVBox_IEDW1_C": 4,
+    "BP_Pickup_FPV_PG7VS_C": 22,
+    "BP_Pickup_Striker_VOG17M_C": 5
+  },
+  "crate_static_mesh_asset_observed": "S_FPV_Box_Opened",
+  "crate_static_mesh_asset_observed_for_types": [
+    "BP_Pickup_Striker_VOG17M_C",
+    "BP_Pickup_FPV_PG7VS_C",
+    "BP_FPVBox_IEDW1_C"
+  ],
+  "foam_color_observations_2026_11_20": {
+    "field": "BP_Pickup_Drone_C.Color (LinearColor, offset 1136, size 16)",
+    "material_parameter": "FoamColor",
+    "method": "Local asset references and read-only game inspection. User identified red and blue foam as combat and yellow foam as excluded.",
+    "blue_iedw1": {"rgba": [0.0, 0.205254, 0.573959, 1.0], "count": 5},
+    "red_pg7vs": {"rgba": [0.573959, 0.0, 0.0, 1.0], "count": 5},
+    "yellow_striker_vog17m": {"rgba": [1.0, 0.437644, 0.0, 1.0], "count": 5},
+    "player_controlled_drone_from_yellow_box": "BP_Striker_C"
+  }
+}

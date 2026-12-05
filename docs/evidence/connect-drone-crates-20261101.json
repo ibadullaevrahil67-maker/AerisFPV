@@ -1,0 +1,46 @@
+{
+  "application_pid": 17272,
+  "build": "0.2.9-dcc223b636da",
+  "source_revision": "dcc223b636da8aa0174ee26b94cf72b4ea217075",
+  "exe_sha256": "0B9BF13FE8D6991DE4EE70E381CA10C210BF91D852230D6D8253B8BBCE8A7A42",
+  "arguments": "--verbose",
+  "previous_application_pid": 30192,
+  "normal_shutdown_exit": 0,
+  "backup": "C:\\Users\\levitant\\Documents\\Codex\\2026-10-30\\c-users-levitant-documents-codex-2026\\outputs\\Aeris-FPV\\work\\connect-dcc223b636da\\desktop-backup",
+  "launched_utc": "2026-11-01T19:42:59.5623894Z",
+  "snapshot_utc": "2026-11-01T19:43:25.975Z",
+  "state": "ready",
+  "reason": "",
+  "game_pid": 23876,
+  "gameplay": true,
+  "qualified_function_count": 28,
+  "connection": {
+    "candidates": 2,
+    "incompatible": 0,
+    "mode": "automatic",
+    "qualified": 1,
+    "unreadable": 1
+  },
+  "intentions": {
+    "fly": false,
+    "god": false,
+    "infinite_ammo": false,
+    "silent": true,
+    "speed": false
+  },
+  "agent_loaded": true,
+  "agent_ready": true,
+  "startup_fault_events": [],
+  "crate_switch_default": "off; user enables ESP Elements drone crates",
+  "tests_rerun": false,
+  "gameplay_verification": false,
+  "first_snapshot_utc": "2026-11-01T19:43:01.779Z",
+  "first_intentions": {
+    "fly": false,
+    "god": false,
+    "infinite_ammo": false,
+    "silent": false,
+    "speed": false
+  },
+  "commands_sent_by_assistant": "private old-app shutdown; normal new startup; no feature-toggle or gameplay commands"
+}

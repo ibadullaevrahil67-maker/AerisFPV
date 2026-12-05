@@ -1,0 +1,92 @@
+{
+  "scope": "user-provided friend logs; no active access to friend PC",
+  "archive_sha256": "2B166802FDD8A58F4E341CDEF81A7A97CAFBBFB5A877AD07AFD8F2EEDC28029D",
+  "sessions": [
+    {
+      "application_pid": 18008,
+      "build": "0.2.9-c772acecffe9",
+      "start_utc": "2026-11-01T17:14:04.392Z",
+      "end_utc": "2026-11-01T17:19:52.969Z",
+      "records": 1020,
+      "renderer_records": 172,
+      "last_capacity_timeouts": 3538,
+      "last_presented": 3059,
+      "last_hide_reasons": {
+        "expired_after_draw": 1,
+        "frame_capacity_timeout": 3538
+      },
+      "device_errors": 0,
+      "viewport": null,
+      "acquisition_ms_median": 3.61325,
+      "acquisition_ms_max": 47.8194
+    },
+    {
+      "application_pid": 6528,
+      "build": "0.2.9-c77b7e89e12b",
+      "start_utc": "2026-11-01T17:20:08.263Z",
+      "end_utc": "2026-11-01T17:23:17.043Z",
+      "records": 427,
+      "renderer_records": 90,
+      "last_capacity_timeouts": 2796,
+      "last_presented": 855,
+      "last_hide_reasons": {
+        "expired_after_draw": 1,
+        "frame_capacity_timeout": 2796,
+        "game_not_foreground": 1133,
+        "invalid_game_frame": 348
+      },
+      "device_errors": 0,
+      "viewport": [
+        1920,
+        1080
+      ],
+      "acquisition_ms_median": 3.9656,
+      "acquisition_ms_max": 1250.2606
+    },
+    {
+      "application_pid": 24824,
+      "build": "0.2.9-c77b7e89e12b",
+      "start_utc": "2026-11-01T17:23:28.372Z",
+      "end_utc": "2026-11-01T17:24:50.740Z",
+      "records": 159,
+      "renderer_records": 38,
+      "last_capacity_timeouts": 277,
+      "last_presented": 11,
+      "last_hide_reasons": {
+        "frame_capacity_timeout": 277,
+        "game_not_foreground": 358,
+        "invalid_game_frame": 1731
+      },
+      "device_errors": 0,
+      "viewport": [
+        1920,
+        1080
+      ],
+      "acquisition_ms_median": 0.0,
+      "acquisition_ms_max": 1356.9808
+    },
+    {
+      "application_pid": 12380,
+      "build": "0.2.9-c77b7e89e12b",
+      "start_utc": "2026-11-01T17:28:23.862Z",
+      "end_utc": "2026-11-01T17:31:13.560Z",
+      "records": 650,
+      "renderer_records": 83,
+      "last_capacity_timeouts": 211,
+      "last_presented": 1786,
+      "last_hide_reasons": {
+        "frame_capacity_timeout": 211,
+        "game_not_foreground": 981,
+        "invalid_game_frame": 4810
+      },
+      "device_errors": 0,
+      "viewport": [
+        1920,
+        1080
+      ],
+      "acquisition_ms_median": 3.4071,
+      "acquisition_ms_max": 1354.2031
+    }
+  ],
+  "inference_limits": "Capacity timeout hide path is directly counted; underlying driver/compositor scheduling cause and new fallback visual result are not established by these logs."
+}

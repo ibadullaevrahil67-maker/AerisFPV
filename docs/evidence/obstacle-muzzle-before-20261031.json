@@ -1,0 +1,50 @@
+{
+  "build": "0.2.9-5cc1e0557792",
+  "interval_utc": [
+    "2026-10-31T14:08:16",
+    "2026-10-31T14:08:24"
+  ],
+  "events": {
+    "obstacle_trace_applied": 7,
+    "obstacle_authority_health_observed": 7
+  },
+  "authority_health_observations": [
+    {
+      "before": 100,
+      "after": 100,
+      "decrease": 0
+    },
+    {
+      "before": 100,
+      "after": 100,
+      "decrease": 0
+    },
+    {
+      "before": 100,
+      "after": 100,
+      "decrease": 0
+    },
+    {
+      "before": 89.42571258544922,
+      "after": 89.42571258544922,
+      "decrease": 0
+    },
+    {
+      "before": 100,
+      "after": 100,
+      "decrease": 0
+    },
+    {
+      "before": 89.42571258544922,
+      "after": 89.42571258544922,
+      "decrease": 0
+    },
+    {
+      "before": 89.42571258544922,
+      "after": 89.42571258544922,
+      "decrease": 0
+    }
+  ],
+  "user_result": "User reported bullets did not pass through obstacles; user supplied shooting inputs.",
+  "limit": "Historical failed release observation, not gameplay proof for the new muzzle change"
+}

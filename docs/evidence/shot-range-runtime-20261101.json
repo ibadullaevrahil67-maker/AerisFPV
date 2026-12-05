@@ -1,0 +1,530 @@
+{
+  "build": "0.2.9-887446532c83",
+  "manifest": {
+    "source_revision": "887446532c8369602cbfb21fffc19fb68cd7dcc8",
+    "game_build_id": "23452483",
+    "exe_sha256": "1186C2DF39EDBDCF24D0C1CD2E3DDE7942C5A89099AAA0F886A0F9BF194DEDCB",
+    "compiler": "MSVC v143",
+    "sdk": "10.0.26100.0"
+  },
+  "delivery": {
+    "source_revision": "887446532c8369602cbfb21fffc19fb68cd7dcc8",
+    "arguments": [
+      "--pid",
+      "25940",
+      "--verbose"
+    ],
+    "game_pid": 25940,
+    "aeris_pid": 21692,
+    "exe_sha256": "1186C2DF39EDBDCF24D0C1CD2E3DDE7942C5A89099AAA0F886A0F9BF194DEDCB"
+  },
+  "user_acceptance": "User confirmed distant hits, then clarified he tested beyond100m; exact500m damage was not tested.",
+  "last_snapshot_utc": "2026-11-01T12:35:43.155Z",
+  "last_snapshot": {
+    "state": "game_not_found",
+    "local_role": -1,
+    "server_authority": false,
+    "qualified_function_count": 0
+  },
+  "last_agent_utc": "2026-11-01T12:32:27.652Z",
+  "range_counters": {
+    "range_ready": true,
+    "range_applied": 84,
+    "range_restored": 84,
+    "range_active": 0,
+    "range_engine_traces": 84
+  },
+  "native_trace_statistics": {
+    "aim": {
+      "count": 42,
+      "min_m": 499.99999999999994,
+      "max_m": 500.0000000000002
+    },
+    "muzzle": {
+      "count": 42,
+      "min_m": 68.31437648319074,
+      "max_m": 357.89281091448856
+    }
+  },
+  "selected_max_distance_m": 185.54023976986267,
+  "observed_health_max_distance_m": 185.54023976986267,
+  "health_observations": [
+    {
+      "utc": "2026-11-01T12:30:36.361Z",
+      "authority": "replicated_client_health",
+      "causality": "temporal_observation_not_exclusive_attribution",
+      "distance_m": 132.7184403271331,
+      "health_after": 90,
+      "health_before": 100,
+      "shot": 1,
+      "target_kind": "drone",
+      "target": "target-1"
+    },
+    {
+      "utc": "2026-11-01T12:30:36.763Z",
+      "authority": "replicated_client_health",
+      "causality": "temporal_observation_not_exclusive_attribution",
+      "distance_m": 138.91134310685177,
+      "health_after": 80,
+      "health_before": 90,
+      "shot": 3,
+      "target_kind": "drone",
+      "target": "target-1"
+    },
+    {
+      "utc": "2026-11-01T12:31:07.751Z",
+      "authority": "replicated_client_health",
+      "causality": "temporal_observation_not_exclusive_attribution",
+      "distance_m": 124.19135046308006,
+      "health_after": 90,
+      "health_before": 100,
+      "shot": 11,
+      "target_kind": "drone",
+      "target": "target-2"
+    },
+    {
+      "utc": "2026-11-01T12:31:08.052Z",
+      "authority": "replicated_client_health",
+      "causality": "temporal_observation_not_exclusive_attribution",
+      "distance_m": 122.06242945016203,
+      "health_after": 80,
+      "health_before": 90,
+      "shot": 13,
+      "target_kind": "drone",
+      "target": "target-2"
+    },
+    {
+      "utc": "2026-11-01T12:31:08.556Z",
+      "authority": "replicated_client_health",
+      "causality": "temporal_observation_not_exclusive_attribution",
+      "distance_m": 119.11408410541868,
+      "health_after": 70,
+      "health_before": 80,
+      "shot": 15,
+      "target_kind": "drone",
+      "target": "target-2"
+    },
+    {
+      "utc": "2026-11-01T12:31:11.172Z",
+      "authority": "replicated_client_health",
+      "causality": "temporal_observation_not_exclusive_attribution",
+      "distance_m": 118.75525319778903,
+      "health_after": 75.25,
+      "health_before": 100,
+      "shot": 17,
+      "target_kind": "soldier",
+      "target": "target-3"
+    },
+    {
+      "utc": "2026-11-01T12:31:11.777Z",
+      "authority": "replicated_client_health",
+      "causality": "temporal_observation_not_exclusive_attribution",
+      "distance_m": 121.82956156945536,
+      "health_after": 50.5,
+      "health_before": 75.25,
+      "shot": 21,
+      "target_kind": "soldier",
+      "target": "target-3"
+    },
+    {
+      "utc": "2026-11-01T12:31:12.581Z",
+      "authority": "replicated_client_health",
+      "causality": "temporal_observation_not_exclusive_attribution",
+      "distance_m": 122.91196098465487,
+      "health_after": 1,
+      "health_before": 50.5,
+      "shot": 23,
+      "target_kind": "soldier",
+      "target": "target-3"
+    },
+    {
+      "utc": "2026-11-01T12:31:12.883Z",
+      "authority": "replicated_client_health",
+      "causality": "temporal_observation_not_exclusive_attribution",
+      "distance_m": 123.98860438019426,
+      "health_after": 0,
+      "health_before": 1,
+      "shot": 27,
+      "target_kind": "soldier",
+      "target": "target-3"
+    },
+    {
+      "utc": "2026-11-01T12:31:17.111Z",
+      "authority": "replicated_client_health",
+      "causality": "temporal_observation_not_exclusive_attribution",
+      "distance_m": 111.13251306104706,
+      "health_after": 90,
+      "health_before": 100,
+      "shot": 31,
+      "target_kind": "drone",
+      "target": "target-4"
+    },
+    {
+      "utc": "2026-11-01T12:31:17.312Z",
+      "authority": "replicated_client_health",
+      "causality": "temporal_observation_not_exclusive_attribution",
+      "distance_m": 112.63280145103813,
+      "health_after": 80,
+      "health_before": 90,
+      "shot": 33,
+      "target_kind": "drone",
+      "target": "target-4"
+    },
+    {
+      "utc": "2026-11-01T12:31:17.615Z",
+      "authority": "replicated_client_health",
+      "causality": "temporal_observation_not_exclusive_attribution",
+      "distance_m": 114.42072938292962,
+      "health_after": 70,
+      "health_before": 80,
+      "shot": 35,
+      "target_kind": "drone",
+      "target": "target-4"
+    },
+    {
+      "utc": "2026-11-01T12:31:18.017Z",
+      "authority": "replicated_client_health",
+      "causality": "temporal_observation_not_exclusive_attribution",
+      "distance_m": 116.79028022664748,
+      "health_after": 50,
+      "health_before": 60,
+      "shot": 39,
+      "target_kind": "drone",
+      "target": "target-4"
+    },
+    {
+      "utc": "2026-11-01T12:31:18.219Z",
+      "authority": "replicated_client_health",
+      "causality": "temporal_observation_not_exclusive_attribution",
+      "distance_m": 118.33810826976048,
+      "health_after": 40,
+      "health_before": 50,
+      "shot": 41,
+      "target_kind": "drone",
+      "target": "target-4"
+    },
+    {
+      "utc": "2026-11-01T12:31:32.312Z",
+      "authority": "replicated_client_health",
+      "causality": "temporal_observation_not_exclusive_attribution",
+      "distance_m": 118.5677885873002,
+      "health_after": 50.5,
+      "health_before": 100,
+      "shot": 61,
+      "target_kind": "soldier",
+      "target": "target-5"
+    },
+    {
+      "utc": "2026-11-01T12:31:33.218Z",
+      "authority": "replicated_client_health",
+      "causality": "temporal_observation_not_exclusive_attribution",
+      "distance_m": 110.25191423670992,
+      "health_after": 1,
+      "health_before": 50.5,
+      "shot": 65,
+      "target_kind": "soldier",
+      "target": "target-5"
+    },
+    {
+      "utc": "2026-11-01T12:31:33.520Z",
+      "authority": "replicated_client_health",
+      "causality": "temporal_observation_not_exclusive_attribution",
+      "distance_m": 110.44718218765311,
+      "health_after": 0,
+      "health_before": 1,
+      "shot": 67,
+      "target_kind": "soldier",
+      "target": "target-5"
+    },
+    {
+      "utc": "2026-11-01T12:31:41.574Z",
+      "authority": "replicated_client_health",
+      "causality": "temporal_observation_not_exclusive_attribution",
+      "distance_m": 181.16575089459155,
+      "health_after": 80,
+      "health_before": 90,
+      "shot": 69,
+      "target_kind": "drone",
+      "target": "target-6"
+    },
+    {
+      "utc": "2026-11-01T12:31:41.775Z",
+      "authority": "replicated_client_health",
+      "causality": "temporal_observation_not_exclusive_attribution",
+      "distance_m": 182.60943732051462,
+      "health_after": 70,
+      "health_before": 80,
+      "shot": 71,
+      "target_kind": "drone",
+      "target": "target-6"
+    },
+    {
+      "utc": "2026-11-01T12:31:41.975Z",
+      "authority": "replicated_client_health",
+      "causality": "temporal_observation_not_exclusive_attribution",
+      "distance_m": 183.66579585609077,
+      "health_after": 60,
+      "health_before": 70,
+      "shot": 73,
+      "target_kind": "drone",
+      "target": "target-6"
+    },
+    {
+      "utc": "2026-11-01T12:31:42.176Z",
+      "authority": "replicated_client_health",
+      "causality": "temporal_observation_not_exclusive_attribution",
+      "distance_m": 184.56956025095474,
+      "health_after": 50,
+      "health_before": 60,
+      "shot": 75,
+      "target_kind": "drone",
+      "target": "target-6"
+    },
+    {
+      "utc": "2026-11-01T12:31:42.378Z",
+      "authority": "replicated_client_health",
+      "causality": "temporal_observation_not_exclusive_attribution",
+      "distance_m": 185.54023976986267,
+      "health_after": 40,
+      "health_before": 50,
+      "shot": 77,
+      "target_kind": "drone",
+      "target": "target-6"
+    }
+  ],
+  "matching_native_health_rep_notifications": [
+    {
+      "target_kind": "drone",
+      "distance_from_local_root_m": 133.54692893471892,
+      "old_parameter": 100,
+      "current_health": 90,
+      "actor_role": 1,
+      "origin": "real_FPVHealthSet_OnRep_Health_native_dispatch",
+      "causality": "network_notify_observed_not_exclusive_shot_attribution",
+      "target": "target-1"
+    },
+    {
+      "target_kind": "drone",
+      "distance_from_local_root_m": 140.2627433599592,
+      "old_parameter": 90,
+      "current_health": 80,
+      "actor_role": 1,
+      "origin": "real_FPVHealthSet_OnRep_Health_native_dispatch",
+      "causality": "network_notify_observed_not_exclusive_shot_attribution",
+      "target": "target-1"
+    },
+    {
+      "target_kind": "drone",
+      "distance_from_local_root_m": 121.09846450289842,
+      "old_parameter": 100,
+      "current_health": 90,
+      "actor_role": 1,
+      "origin": "real_FPVHealthSet_OnRep_Health_native_dispatch",
+      "causality": "network_notify_observed_not_exclusive_shot_attribution",
+      "target": "target-2"
+    },
+    {
+      "target_kind": "drone",
+      "distance_from_local_root_m": 118.81429961099043,
+      "old_parameter": 90,
+      "current_health": 80,
+      "actor_role": 1,
+      "origin": "real_FPVHealthSet_OnRep_Health_native_dispatch",
+      "causality": "network_notify_observed_not_exclusive_shot_attribution",
+      "target": "target-2"
+    },
+    {
+      "target_kind": "drone",
+      "distance_from_local_root_m": 115.7733834112132,
+      "old_parameter": 80,
+      "current_health": 70,
+      "actor_role": 1,
+      "origin": "real_FPVHealthSet_OnRep_Health_native_dispatch",
+      "causality": "network_notify_observed_not_exclusive_shot_attribution",
+      "target": "target-2"
+    },
+    {
+      "target_kind": "soldier",
+      "distance_from_local_root_m": 118.10672593795385,
+      "old_parameter": 100,
+      "current_health": 75.25,
+      "actor_role": 1,
+      "origin": "real_FPVHealthSet_OnRep_Health_native_dispatch",
+      "causality": "network_notify_observed_not_exclusive_shot_attribution",
+      "target": "target-3"
+    },
+    {
+      "target_kind": "soldier",
+      "distance_from_local_root_m": 119.76426332050531,
+      "old_parameter": 75.25,
+      "current_health": 50.5,
+      "actor_role": 1,
+      "origin": "real_FPVHealthSet_OnRep_Health_native_dispatch",
+      "causality": "network_notify_observed_not_exclusive_shot_attribution",
+      "target": "target-3"
+    },
+    {
+      "target_kind": "soldier",
+      "distance_from_local_root_m": 121.68205814996787,
+      "old_parameter": 50.5,
+      "current_health": 1,
+      "actor_role": 1,
+      "origin": "real_FPVHealthSet_OnRep_Health_native_dispatch",
+      "causality": "network_notify_observed_not_exclusive_shot_attribution",
+      "target": "target-3"
+    },
+    {
+      "target_kind": "soldier",
+      "distance_from_local_root_m": 121.80533011151894,
+      "old_parameter": 1,
+      "current_health": 0,
+      "actor_role": 1,
+      "origin": "real_FPVHealthSet_OnRep_Health_native_dispatch",
+      "causality": "network_notify_observed_not_exclusive_shot_attribution",
+      "target": "target-3"
+    },
+    {
+      "target_kind": "drone",
+      "distance_from_local_root_m": 110.25427147839639,
+      "old_parameter": 100,
+      "current_health": 90,
+      "actor_role": 1,
+      "origin": "real_FPVHealthSet_OnRep_Health_native_dispatch",
+      "causality": "network_notify_observed_not_exclusive_shot_attribution",
+      "target": "target-4"
+    },
+    {
+      "target_kind": "drone",
+      "distance_from_local_root_m": 111.61996385679932,
+      "old_parameter": 90,
+      "current_health": 80,
+      "actor_role": 1,
+      "origin": "real_FPVHealthSet_OnRep_Health_native_dispatch",
+      "causality": "network_notify_observed_not_exclusive_shot_attribution",
+      "target": "target-4"
+    },
+    {
+      "target_kind": "drone",
+      "distance_from_local_root_m": 113.39558753759722,
+      "old_parameter": 80,
+      "current_health": 70,
+      "actor_role": 1,
+      "origin": "real_FPVHealthSet_OnRep_Health_native_dispatch",
+      "causality": "network_notify_observed_not_exclusive_shot_attribution",
+      "target": "target-4"
+    },
+    {
+      "target_kind": "drone",
+      "distance_from_local_root_m": 114.54327909441905,
+      "old_parameter": 70,
+      "current_health": 60,
+      "actor_role": 1,
+      "origin": "real_FPVHealthSet_OnRep_Health_native_dispatch",
+      "causality": "network_notify_observed_not_exclusive_shot_attribution",
+      "target": "target-4"
+    },
+    {
+      "target_kind": "drone",
+      "distance_from_local_root_m": 115.74575073805441,
+      "old_parameter": 60,
+      "current_health": 50,
+      "actor_role": 1,
+      "origin": "real_FPVHealthSet_OnRep_Health_native_dispatch",
+      "causality": "network_notify_observed_not_exclusive_shot_attribution",
+      "target": "target-4"
+    },
+    {
+      "target_kind": "drone",
+      "distance_from_local_root_m": 117.08077782444681,
+      "old_parameter": 50,
+      "current_health": 40,
+      "actor_role": 1,
+      "origin": "real_FPVHealthSet_OnRep_Health_native_dispatch",
+      "causality": "network_notify_observed_not_exclusive_shot_attribution",
+      "target": "target-4"
+    },
+    {
+      "target_kind": "soldier",
+      "distance_from_local_root_m": 112.93374345558588,
+      "old_parameter": 100,
+      "current_health": 50.5,
+      "actor_role": 1,
+      "origin": "real_FPVHealthSet_OnRep_Health_native_dispatch",
+      "causality": "network_notify_observed_not_exclusive_shot_attribution",
+      "target": "target-5"
+    },
+    {
+      "target_kind": "soldier",
+      "distance_from_local_root_m": 108.50458594018764,
+      "old_parameter": 50.5,
+      "current_health": 1,
+      "actor_role": 1,
+      "origin": "real_FPVHealthSet_OnRep_Health_native_dispatch",
+      "causality": "network_notify_observed_not_exclusive_shot_attribution",
+      "target": "target-5"
+    },
+    {
+      "target_kind": "soldier",
+      "distance_from_local_root_m": 107.51755765399204,
+      "old_parameter": 1,
+      "current_health": 0,
+      "actor_role": 1,
+      "origin": "real_FPVHealthSet_OnRep_Health_native_dispatch",
+      "causality": "network_notify_observed_not_exclusive_shot_attribution",
+      "target": "target-5"
+    }
+  ],
+  "rep_notify_contract": {
+    "exec_rva": 88045136,
+    "flags": 4719617,
+    "params": 1,
+    "size": 16,
+    "prefix": "488bc448895810488968184889702057"
+  },
+  "errors": {
+    "agent_error": 0,
+    "script_error": 0,
+    "attach_error": 0,
+    "renderer_error": 0,
+    "range_restore_abandoned": 0
+  },
+  "release_probe": {
+    "acquisition_ms": 4.0916,
+    "build": "0.2.9-887446532c83",
+    "camera_fov": 79.99999237060547,
+    "characters": 12,
+    "characters_before_filter": 23,
+    "correction_suspected": false,
+    "drone_operators": 4,
+    "drones": 4,
+    "game_build_id": "23452483",
+    "gameplay": true,
+    "gameplay_reason": "qualified_FPVGameState_begun_play",
+    "generation": 2,
+    "invalid_samples": 1,
+    "local_role": 2,
+    "local_team": 0,
+    "measurement_seconds": 1.000688,
+    "movement_mode": 1,
+    "named_characters": 8,
+    "objectives": 5,
+    "objects": 106599,
+    "pid": 25940,
+    "position_speed_mps": 4.432439938266946,
+    "probe_only": true,
+    "projection_aspect": 1.3331547975540161,
+    "projection_axis": 0,
+    "qualified_function_count": 21,
+    "reason": "",
+    "rejected": {
+      "dead_or_downed": 1,
+      "drone_current_owner": 1,
+      "drone_type_or_identity": 9
+    },
+    "server_authority": false,
+    "state": "ready",
+    "valid_samples": 120,
+    "velocity_mps": 6.000000000000153
+  },
+  "limits": "Real native rays are500m; sampled damage and native OnRep support extension beyond100m. No target at the500m boundary was tested. Health observations/rep-notifies are temporal correlations, not exclusive attribution in a multiplayer match."
+}

@@ -1,0 +1,805 @@
+{
+  "exe_sha256": "b9ccb018c5685fd35b31caa819cfc74e6264ed8cce9b63c4179cdaa71120f38e",
+  "method": "ReadProcessMemory only; no injection/API calls/writes/input",
+  "object_count": 192706,
+  "matching_loaded_objects": [
+    {
+      "name": "MovieSceneTimeWarpGetter",
+      "kind": "Class",
+      "owner": "/Script/MovieScene"
+    },
+    {
+      "name": "ProjectileMovementComponent",
+      "kind": "Class",
+      "owner": "/Script/Engine"
+    },
+    {
+      "name": "DefaultModularVehicleInputModifier",
+      "kind": "Class",
+      "owner": "/Script/ChaosVehiclesCore"
+    },
+    {
+      "name": "VehicleInputProducerBase",
+      "kind": "Class",
+      "owner": "/Script/ChaosVehiclesCore"
+    },
+    {
+      "name": "ChaosVehicles",
+      "kind": "Class",
+      "owner": "/Script/ChaosVehiclesEngine"
+    },
+    {
+      "name": "ChaosVehicleMovementComponent",
+      "kind": "Class",
+      "owner": "/Script/ChaosVehicles"
+    },
+    {
+      "name": "ChaosVehicleWheel",
+      "kind": "Class",
+      "owner": "/Script/ChaosVehicles"
+    },
+    {
+      "name": "ChaosWheeledVehicleMovementComponent",
+      "kind": "Class",
+      "owner": "/Script/ChaosVehicles"
+    },
+    {
+      "name": "VehicleAnimationInstance",
+      "kind": "Class",
+      "owner": "/Script/ChaosVehicles"
+    },
+    {
+      "name": "WheeledVehiclePawn",
+      "kind": "Class",
+      "owner": "/Script/ChaosVehicles"
+    },
+    {
+      "name": "FPVWheeledVehiclePawn",
+      "kind": "Class",
+      "owner": "/Script/FPVKamikazeDrone"
+    },
+    {
+      "name": "InventoryItemFragment",
+      "kind": "Class",
+      "owner": "/Script/FPVKamikazeDrone"
+    },
+    {
+      "name": "InventoryFragment_EquippableItem",
+      "kind": "Class",
+      "owner": "/Script/FPVKamikazeDrone"
+    },
+    {
+      "name": "InventoryFragment_PickupIcon",
+      "kind": "Class",
+      "owner": "/Script/FPVKamikazeDrone"
+    },
+    {
+      "name": "InventoryFragment_QuickBarIcon",
+      "kind": "Class",
+      "owner": "/Script/FPVKamikazeDrone"
+    },
+    {
+      "name": "InventoryFragment_SetStats",
+      "kind": "Class",
+      "owner": "/Script/FPVKamikazeDrone"
+    },
+    {
+      "name": "InventoryItemDefinition",
+      "kind": "Class",
+      "owner": "/Script/FPVKamikazeDrone"
+    },
+    {
+      "name": "InventoryFunctionLibrary",
+      "kind": "Class",
+      "owner": "/Script/FPVKamikazeDrone"
+    },
+    {
+      "name": "InventoryItemInstance",
+      "kind": "Class",
+      "owner": "/Script/FPVKamikazeDrone"
+    },
+    {
+      "name": "InventoryManagerComponent",
+      "kind": "Class",
+      "owner": "/Script/FPVKamikazeDrone"
+    },
+    {
+      "name": "SIK_InventoryLibrary",
+      "kind": "Class",
+      "owner": "/Script/SteamIntegrationKit"
+    },
+    {
+      "name": "SIK_InventorySubsystem",
+      "kind": "Class",
+      "owner": "/Script/SteamIntegrationKit"
+    },
+    {
+      "name": "SIK_FlushInventoryCache",
+      "kind": "Class",
+      "owner": "/Script/SteamWeb"
+    },
+    {
+      "name": "SIK_GetInventory",
+      "kind": "Class",
+      "owner": "/Script/SteamWeb"
+    },
+    {
+      "name": "Blueprint_PredictProjectilePath_Advanced",
+      "kind": "Function",
+      "owner": "GameplayStatics"
+    },
+    {
+      "name": "Blueprint_PredictProjectilePath_ByObjectType",
+      "kind": "Function",
+      "owner": "GameplayStatics"
+    },
+    {
+      "name": "Blueprint_PredictProjectilePath_ByTraceChannel",
+      "kind": "Function",
+      "owner": "GameplayStatics"
+    },
+    {
+      "name": "BlueprintSuggestProjectileVelocity",
+      "kind": "Function",
+      "owner": "GameplayStatics"
+    },
+    {
+      "name": "SuggestProjectileVelocity_CustomArc",
+      "kind": "Function",
+      "owner": "GameplayStatics"
+    },
+    {
+      "name": "SuggestProjectileVelocity_MovingTarget",
+      "kind": "Function",
+      "owner": "GameplayStatics"
+    },
+    {
+      "name": "ResetVehicle",
+      "kind": "Function",
+      "owner": "ChaosVehicleMovementComponent"
+    },
+    {
+      "name": "GetVehicle",
+      "kind": "Function",
+      "owner": "VehicleAnimationInstance"
+    },
+    {
+      "name": "GetInventoryManager",
+      "kind": "Function",
+      "owner": "CombatUnitInterface"
+    },
+    {
+      "name": "GetPickupInventory",
+      "kind": "Function",
+      "owner": "Pickupable"
+    },
+    {
+      "name": "AddPickupToInventory",
+      "kind": "Function",
+      "owner": "PickupableStatics"
+    },
+    {
+      "name": "FlushInventoryCache",
+      "kind": "Function",
+      "owner": "SIK_FlushInventoryCache"
+    },
+    {
+      "name": "GetInventory",
+      "kind": "Function",
+      "owner": "SIK_GetInventory"
+    },
+    {
+      "name": "STTask_EnterVehicle_C",
+      "kind": "BlueprintGeneratedClass",
+      "owner": "/Game/Characters/AI/Tasks/STTask_EnterVehicle"
+    },
+    {
+      "name": "ExecuteUbergraph_STTask_EnterVehicle",
+      "kind": "Function",
+      "owner": "STTask_EnterVehicle_C"
+    },
+    {
+      "name": "GE_Grenade_Cooldown_C",
+      "kind": "BlueprintGeneratedClass",
+      "owner": "/Game/GameplayEffects/Ammunition/GE_Grenade_Cooldown"
+    },
+    {
+      "name": "GE_Vehicle_SetMaxHealth_C",
+      "kind": "BlueprintGeneratedClass",
+      "owner": "/Game/GameplayEffects/Vehicles/GE_Vehicle_SetMaxHealth"
+    },
+    {
+      "name": "GE_Vehicle_Engine_Burning_C",
+      "kind": "BlueprintGeneratedClass",
+      "owner": "/Game/GameplayEffects/Vehicles/GE_Vehicle_Engine_Burning"
+    },
+    {
+      "name": "GE_Damage_Vehicle_Burning_C",
+      "kind": "BlueprintGeneratedClass",
+      "owner": "/Game/GameplayEffects/Vehicles/GE_Damage_Vehicle_Burning"
+    },
+    {
+      "name": "GE_Vehicle_FatalDamage_C",
+      "kind": "BlueprintGeneratedClass",
+      "owner": "/Game/GameplayEffects/Vehicles/GE_Vehicle_FatalDamage"
+    },
+    {
+      "name": "GE_Vehicle_State_Damaged_C",
+      "kind": "BlueprintGeneratedClass",
+      "owner": "/Game/GameplayEffects/Vehicles/GE_Vehicle_State_Damaged"
+    },
+    {
+      "name": "GE_Vehicle_State_Critical_C",
+      "kind": "BlueprintGeneratedClass",
+      "owner": "/Game/GameplayEffects/Vehicles/GE_Vehicle_State_Critical"
+    },
+    {
+      "name": "GE_Damage_Character_VehicleImpact_C",
+      "kind": "BlueprintGeneratedClass",
+      "owner": "/Game/GameplayEffects/Character/GE_Damage_Character_VehicleImpact"
+    },
+    {
+      "name": "GE_Vehicle_State_Eliminated_C",
+      "kind": "BlueprintGeneratedClass",
+      "owner": "/Game/GameplayEffects/Vehicles/GE_Vehicle_State_Eliminated"
+    },
+    {
+      "name": "BP_UAZ3151_RearWheel_C",
+      "kind": "BlueprintGeneratedClass",
+      "owner": "/Game/Vehicles/UAZ3151/BP_UAZ3151_RearWheel"
+    },
+    {
+      "name": "SK_UAZ3151",
+      "kind": "SkeletalMesh",
+      "owner": "/Game/Vehicles/UAZ3151/SK_UAZ3151"
+    },
+    {
+      "name": "BP_Preview_UAZ_C",
+      "kind": "BlueprintGeneratedClass",
+      "owner": "/Game/MapEditor/Placeables/BP_Preview_UAZ"
+    },
+    {
+      "name": "SK_UAZ3151_N",
+      "kind": "SkeletalMesh",
+      "owner": "/Game/Vehicles/UAZ3151/SK_UAZ3151_N"
+    },
+    {
+      "name": "SM_UAZ3151_Damaged",
+      "kind": "StaticMesh",
+      "owner": "/Game/Vehicles/UAZ3151/Damaged/SM_UAZ3151_Damaged"
+    },
+    {
+      "name": "SM_grenade",
+      "kind": "StaticMesh",
+      "owner": "/Game/Ammunition/Default/Mesh/SM_grenade"
+    },
+    {
+      "name": "BP_UAZ3151_FrontWheel_C",
+      "kind": "BlueprintGeneratedClass",
+      "owner": "/Game/Vehicles/UAZ3151/BP_UAZ3151_FrontWheel"
+    },
+    {
+      "name": "Add Fake Projectile Data",
+      "kind": "Function",
+      "owner": "BP_Weapon_Base_C"
+    },
+    {
+      "name": "BP_Vehicle_Base_C",
+      "kind": "BlueprintGeneratedClass",
+      "owner": "/Game/Vehicles/BP_Vehicle_Base"
+    },
+    {
+      "name": "GA_VehicleFire_C",
+      "kind": "BlueprintGeneratedClass",
+      "owner": "/Game/Vehicles/Abilities/GA_VehicleFire"
+    },
+    {
+      "name": "SpawnProjectile",
+      "kind": "Function",
+      "owner": "GA_VehicleFire_C"
+    },
+    {
+      "name": "ExecuteUbergraph_GA_VehicleFire",
+      "kind": "Function",
+      "owner": "GA_VehicleFire_C"
+    },
+    {
+      "name": "BndEvt__BP_Vehicle_Base_HealthComponent_K2Node_ComponentBoundEvent_3_FPVHealth_DeathEvent__DelegateSignature",
+      "kind": "Function",
+      "owner": "BP_Vehicle_Base_C"
+    },
+    {
+      "name": "BndEvt__BP_Vehicle_Base_EngineModule_K2Node_ComponentBoundEvent_0_OnModuleDestroyed__DelegateSignature",
+      "kind": "Function",
+      "owner": "BP_Vehicle_Base_C"
+    },
+    {
+      "name": "BndEvt__BP_Vehicle_Base_FuelTankModule_K2Node_ComponentBoundEvent_1_OnModuleDestroyed__DelegateSignature",
+      "kind": "Function",
+      "owner": "BP_Vehicle_Base_C"
+    },
+    {
+      "name": "BP_VehicleComponent_C",
+      "kind": "BlueprintGeneratedClass",
+      "owner": "/Game/Vehicles/BP_VehicleComponent"
+    },
+    {
+      "name": "ExecuteUbergraph_BP_Vehicle_Base",
+      "kind": "Function",
+      "owner": "BP_Vehicle_Base_C"
+    },
+    {
+      "name": "ExecuteUbergraph_BP_VehicleComponent",
+      "kind": "Function",
+      "owner": "BP_VehicleComponent_C"
+    },
+    {
+      "name": "BP_VehicleSpawner_C",
+      "kind": "BlueprintGeneratedClass",
+      "owner": "/Game/Vehicles/BP_VehicleSpawner"
+    },
+    {
+      "name": "ExecuteUbergraph_BP_VehicleSpawner",
+      "kind": "Function",
+      "owner": "BP_VehicleSpawner_C"
+    },
+    {
+      "name": "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_UAZ3151_AnimGraphNode_ModifyBone_01852B51440E8D0806B7ECA6FF36AA7F",
+      "kind": "Function",
+      "owner": "ABP_UAZ3151_C"
+    },
+    {
+      "name": "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_UAZ3151_AnimGraphNode_ModifyBone_0E27FC0D4157A6A2B85CBE97A6B8AC42",
+      "kind": "Function",
+      "owner": "ABP_UAZ3151_C"
+    },
+    {
+      "name": "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_UAZ3151_AnimGraphNode_ModifyBone_51B6395142B4F7C56DE51AA0DF1A2072",
+      "kind": "Function",
+      "owner": "ABP_UAZ3151_C"
+    },
+    {
+      "name": "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_UAZ3151_AnimGraphNode_ModifyBone_BC2E1A5E4037C24B7D9F008948DB92F4",
+      "kind": "Function",
+      "owner": "ABP_UAZ3151_C"
+    },
+    {
+      "name": "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_UAZ3151_AnimGraphNode_ModifyBone_D8E7FDEA45FD38D8434D69A858C8F909",
+      "kind": "Function",
+      "owner": "ABP_UAZ3151_C"
+    },
+    {
+      "name": "ExecuteUbergraph_ABP_UAZ3151",
+      "kind": "Function",
+      "owner": "ABP_UAZ3151_C"
+    },
+    {
+      "name": "BP_UAZ3151_C",
+      "kind": "BlueprintGeneratedClass",
+      "owner": "/Game/Vehicles/UAZ3151/BP_UAZ3151"
+    },
+    {
+      "name": "ExecuteUbergraph_BP_UAZ3151",
+      "kind": "Function",
+      "owner": "BP_UAZ3151_C"
+    },
+    {
+      "name": "BP_Spawner_UAZ3151_C",
+      "kind": "BlueprintGeneratedClass",
+      "owner": "/Game/Vehicles/UAZ3151/BP_Spawner_UAZ3151"
+    },
+    {
+      "name": "OnRep_Vehicle",
+      "kind": "Function",
+      "owner": "BP_Character_Base_C"
+    },
+    {
+      "name": "ExitVehicle",
+      "kind": "Function",
+      "owner": "BP_Character_Base_C"
+    },
+    {
+      "name": "CheckVehicleImpact",
+      "kind": "Function",
+      "owner": "BP_Character_Base_C"
+    },
+    {
+      "name": "AddInitialInventory",
+      "kind": "Function",
+      "owner": "BP_Character_Base_C"
+    },
+    {
+      "name": "ServerVehicleImpact",
+      "kind": "Function",
+      "owner": "BP_Character_Base_C"
+    },
+    {
+      "name": "ClientExitVehicle",
+      "kind": "Function",
+      "owner": "BP_Character_Base_C"
+    },
+    {
+      "name": "STTask_DriveVehicle_C",
+      "kind": "BlueprintGeneratedClass",
+      "owner": "/Game/Characters/AI/Tasks/STTask_DriveVehicle"
+    },
+    {
+      "name": "ExecuteUbergraph_STTask_DriveVehicle",
+      "kind": "Function",
+      "owner": "STTask_DriveVehicle_C"
+    },
+    {
+      "name": "GA_Grenade_C",
+      "kind": "BlueprintGeneratedClass",
+      "owner": "/Game/Characters/Abilities/GA_Grenade"
+    },
+    {
+      "name": "ExecuteUbergraph_GA_Grenade",
+      "kind": "Function",
+      "owner": "GA_Grenade_C"
+    },
+    {
+      "name": "BndEvt__WBP_Settings_VehicleButton_K2Node_ComponentBoundEvent_7_CommonButtonBaseClicked__DelegateSignature",
+      "kind": "Function",
+      "owner": "WBP_Settings_C"
+    },
+    {
+      "name": "OnK_VehicleAxisSensitivityChanged",
+      "kind": "Function",
+      "owner": "WBP_Settings_C"
+    },
+    {
+      "name": "OnK_VehicleInvertAxisYChanged",
+      "kind": "Function",
+      "owner": "WBP_Settings_C"
+    },
+    {
+      "name": "GA_Vehicle_C",
+      "kind": "BlueprintGeneratedClass",
+      "owner": "/Game/Characters/Abilities/GA_Vehicle"
+    },
+    {
+      "name": "ExecuteUbergraph_GA_Vehicle",
+      "kind": "Function",
+      "owner": "GA_Vehicle_C"
+    },
+    {
+      "name": "OnExitVehicle",
+      "kind": "Function",
+      "owner": "GA_Vehicle_C"
+    },
+    {
+      "name": "SetControlRotationInVehicle",
+      "kind": "Function",
+      "owner": "GA_Vehicle_C"
+    },
+    {
+      "name": "OnExitVehicle__DelegateSignature",
+      "kind": "Function",
+      "owner": "AIC_Character_C"
+    },
+    {
+      "name": "STTask_ExitVehicle_C",
+      "kind": "BlueprintGeneratedClass",
+      "owner": "/Game/Characters/AI/Tasks/STTask_ExitVehicle"
+    },
+    {
+      "name": "ExecuteUbergraph_STTask_ExitVehicle",
+      "kind": "Function",
+      "owner": "STTask_ExitVehicle_C"
+    },
+    {
+      "name": "SpawnVehicles",
+      "kind": "Function",
+      "owner": "BP_ScoreGameState_C"
+    },
+    {
+      "name": "SpawnVehicle",
+      "kind": "Function",
+      "owner": "BP_SaveLoadManager_C"
+    },
+    {
+      "name": "Explosions_Grenade_Noise-Exterior_03",
+      "kind": "SoundWave",
+      "owner": "/Game/Audio/Sounds/Explosions/Explosions_Grenade_Noise-Exterior_03"
+    },
+    {
+      "name": "Explosions_Grenade_Punch-Close_05",
+      "kind": "SoundWave",
+      "owner": "/Game/Audio/Sounds/Explosions/Explosions_Grenade_Punch-Close_05"
+    },
+    {
+      "name": "Explosions_Grenade_SFX_05",
+      "kind": "SoundWave",
+      "owner": "/Game/Audio/Sounds/Explosions/Explosions_Grenade_SFX_05"
+    },
+    {
+      "name": "Explosions_Grenade_Ricochet_02",
+      "kind": "SoundWave",
+      "owner": "/Game/Audio/Sounds/Explosions/Explosions_Grenade_Ricochet_02"
+    },
+    {
+      "name": "Explosions_Grenade_Noise-Exterior-Distant_07",
+      "kind": "SoundWave",
+      "owner": "/Game/Audio/Sounds/Explosions/Explosions_Grenade_Noise-Exterior-Distant_07"
+    },
+    {
+      "name": "Explosions_Grenade_Punch-Close_03",
+      "kind": "SoundWave",
+      "owner": "/Game/Audio/Sounds/Explosions/Explosions_Grenade_Punch-Close_03"
+    },
+    {
+      "name": "Explosions_Grenade_Noise-Exterior-Distant_05",
+      "kind": "SoundWave",
+      "owner": "/Game/Audio/Sounds/Explosions/Explosions_Grenade_Noise-Exterior-Distant_05"
+    },
+    {
+      "name": "Explosions_Grenade_Noise-Exterior-Distant_04",
+      "kind": "SoundWave",
+      "owner": "/Game/Audio/Sounds/Explosions/Explosions_Grenade_Noise-Exterior-Distant_04"
+    },
+    {
+      "name": "Explosions_Grenade_Ricochet_08",
+      "kind": "SoundWave",
+      "owner": "/Game/Audio/Sounds/Explosions/Explosions_Grenade_Ricochet_08"
+    },
+    {
+      "name": "Explosions_Grenade_Ricochet_05",
+      "kind": "SoundWave",
+      "owner": "/Game/Audio/Sounds/Explosions/Explosions_Grenade_Ricochet_05"
+    },
+    {
+      "name": "Explosions_Grenade_Noise-Interior_04",
+      "kind": "SoundWave",
+      "owner": "/Game/Audio/Sounds/Explosions/Explosions_Grenade_Noise-Interior_04"
+    },
+    {
+      "name": "Explosions_Grenade_SFX_04",
+      "kind": "SoundWave",
+      "owner": "/Game/Audio/Sounds/Explosions/Explosions_Grenade_SFX_04"
+    },
+    {
+      "name": "Explosions_Grenade_SFX_06",
+      "kind": "SoundWave",
+      "owner": "/Game/Audio/Sounds/Explosions/Explosions_Grenade_SFX_06"
+    },
+    {
+      "name": "Explosions_Grenade_SFX_03",
+      "kind": "SoundWave",
+      "owner": "/Game/Audio/Sounds/Explosions/Explosions_Grenade_SFX_03"
+    },
+    {
+      "name": "Explosions_Grenade_Punch-Close_01",
+      "kind": "SoundWave",
+      "owner": "/Game/Audio/Sounds/Explosions/Explosions_Grenade_Punch-Close_01"
+    },
+    {
+      "name": "Explosions_Grenade_Noise-Exterior_04",
+      "kind": "SoundWave",
+      "owner": "/Game/Audio/Sounds/Explosions/Explosions_Grenade_Noise-Exterior_04"
+    },
+    {
+      "name": "Explosions_Grenade_Noise-Interior-Distant_04",
+      "kind": "SoundWave",
+      "owner": "/Game/Audio/Sounds/Explosions/Explosions_Grenade_Noise-Interior-Distant_04"
+    },
+    {
+      "name": "Explosions_Grenade_Punch-Close_02",
+      "kind": "SoundWave",
+      "owner": "/Game/Audio/Sounds/Explosions/Explosions_Grenade_Punch-Close_02"
+    },
+    {
+      "name": "Explosions_Grenade_Ricochet_03",
+      "kind": "SoundWave",
+      "owner": "/Game/Audio/Sounds/Explosions/Explosions_Grenade_Ricochet_03"
+    },
+    {
+      "name": "Explosions_Grenade_Punch-Close_06",
+      "kind": "SoundWave",
+      "owner": "/Game/Audio/Sounds/Explosions/Explosions_Grenade_Punch-Close_06"
+    },
+    {
+      "name": "Explosions_Grenade_Ricochet_07",
+      "kind": "SoundWave",
+      "owner": "/Game/Audio/Sounds/Explosions/Explosions_Grenade_Ricochet_07"
+    },
+    {
+      "name": "Explosions_Grenade_Punch-Distant_02",
+      "kind": "SoundWave",
+      "owner": "/Game/Audio/Sounds/Explosions/Explosions_Grenade_Punch-Distant_02"
+    },
+    {
+      "name": "Explosions_Grenade_Punch-Distant_04",
+      "kind": "SoundWave",
+      "owner": "/Game/Audio/Sounds/Explosions/Explosions_Grenade_Punch-Distant_04"
+    },
+    {
+      "name": "Explosions_Grenade_Noise-Exterior_01",
+      "kind": "SoundWave",
+      "owner": "/Game/Audio/Sounds/Explosions/Explosions_Grenade_Noise-Exterior_01"
+    },
+    {
+      "name": "Explosions_Grenade_Punch-Distant_01",
+      "kind": "SoundWave",
+      "owner": "/Game/Audio/Sounds/Explosions/Explosions_Grenade_Punch-Distant_01"
+    },
+    {
+      "name": "Explosions_Grenade_Noise-Exterior-Distant_02",
+      "kind": "SoundWave",
+      "owner": "/Game/Audio/Sounds/Explosions/Explosions_Grenade_Noise-Exterior-Distant_02"
+    },
+    {
+      "name": "Explosions_Grenade_Noise-Exterior-Distant_06",
+      "kind": "SoundWave",
+      "owner": "/Game/Audio/Sounds/Explosions/Explosions_Grenade_Noise-Exterior-Distant_06"
+    },
+    {
+      "name": "Explosions_Grenade_SFX_01",
+      "kind": "SoundWave",
+      "owner": "/Game/Audio/Sounds/Explosions/Explosions_Grenade_SFX_01"
+    },
+    {
+      "name": "Explosions_Grenade_Punch-Close_04",
+      "kind": "SoundWave",
+      "owner": "/Game/Audio/Sounds/Explosions/Explosions_Grenade_Punch-Close_04"
+    },
+    {
+      "name": "Explosions_Grenade_Noise-Exterior-Distant_03",
+      "kind": "SoundWave",
+      "owner": "/Game/Audio/Sounds/Explosions/Explosions_Grenade_Noise-Exterior-Distant_03"
+    },
+    {
+      "name": "Explosions_Grenade_Ricochet_04",
+      "kind": "SoundWave",
+      "owner": "/Game/Audio/Sounds/Explosions/Explosions_Grenade_Ricochet_04"
+    },
+    {
+      "name": "Explosions_Grenade_Noise-Exterior-Distant_01",
+      "kind": "SoundWave",
+      "owner": "/Game/Audio/Sounds/Explosions/Explosions_Grenade_Noise-Exterior-Distant_01"
+    },
+    {
+      "name": "Explosions_Grenade_Ricochet_06",
+      "kind": "SoundWave",
+      "owner": "/Game/Audio/Sounds/Explosions/Explosions_Grenade_Ricochet_06"
+    },
+    {
+      "name": "Explosions_Grenade_Noise-Interior-Distant_02",
+      "kind": "SoundWave",
+      "owner": "/Game/Audio/Sounds/Explosions/Explosions_Grenade_Noise-Interior-Distant_02"
+    },
+    {
+      "name": "Explosions_Grenade_Noise-Interior_02",
+      "kind": "SoundWave",
+      "owner": "/Game/Audio/Sounds/Explosions/Explosions_Grenade_Noise-Interior_02"
+    },
+    {
+      "name": "Explosions_Grenade_Noise-Interior-Distant_03",
+      "kind": "SoundWave",
+      "owner": "/Game/Audio/Sounds/Explosions/Explosions_Grenade_Noise-Interior-Distant_03"
+    },
+    {
+      "name": "Explosions_Grenade_Noise-Interior_01",
+      "kind": "SoundWave",
+      "owner": "/Game/Audio/Sounds/Explosions/Explosions_Grenade_Noise-Interior_01"
+    },
+    {
+      "name": "Explosions_Grenade_Noise-Interior-Distant_01",
+      "kind": "SoundWave",
+      "owner": "/Game/Audio/Sounds/Explosions/Explosions_Grenade_Noise-Interior-Distant_01"
+    },
+    {
+      "name": "Explosions_Grenade_Noise-Exterior-Distant_08",
+      "kind": "SoundWave",
+      "owner": "/Game/Audio/Sounds/Explosions/Explosions_Grenade_Noise-Exterior-Distant_08"
+    },
+    {
+      "name": "Explosions_Grenade_Punch-Distant_03",
+      "kind": "SoundWave",
+      "owner": "/Game/Audio/Sounds/Explosions/Explosions_Grenade_Punch-Distant_03"
+    },
+    {
+      "name": "Explosions_Grenade_SFX_02",
+      "kind": "SoundWave",
+      "owner": "/Game/Audio/Sounds/Explosions/Explosions_Grenade_SFX_02"
+    },
+    {
+      "name": "Explosions_Grenade_Noise-Exterior_02",
+      "kind": "SoundWave",
+      "owner": "/Game/Audio/Sounds/Explosions/Explosions_Grenade_Noise-Exterior_02"
+    },
+    {
+      "name": "Explosions_Grenade_Noise-Interior_03",
+      "kind": "SoundWave",
+      "owner": "/Game/Audio/Sounds/Explosions/Explosions_Grenade_Noise-Interior_03"
+    },
+    {
+      "name": "Explosions_Grenade_Ricochet_01",
+      "kind": "SoundWave",
+      "owner": "/Game/Audio/Sounds/Explosions/Explosions_Grenade_Ricochet_01"
+    },
+    {
+      "name": "GCN_CharacterDamage_VehicleImpact_C",
+      "kind": "BlueprintGeneratedClass",
+      "owner": "/Game/GameplayCues/Character/GCN_CharacterDamage_VehicleImpact"
+    },
+    {
+      "name": "GCN_Vehicle_State_Critical_C",
+      "kind": "BlueprintGeneratedClass",
+      "owner": "/Game/GameplayCues/Vehicles/GCN_Vehicle_State_Critical"
+    },
+    {
+      "name": "GCN_Vehicle_State_Damaged_C",
+      "kind": "BlueprintGeneratedClass",
+      "owner": "/Game/GameplayCues/Vehicles/GCN_Vehicle_State_Damaged"
+    },
+    {
+      "name": "GCN_Vehicle_State_Eliminated_C",
+      "kind": "BlueprintGeneratedClass",
+      "owner": "/Game/GameplayCues/Vehicles/GCN_Vehicle_State_Eliminated"
+    },
+    {
+      "name": "GCN_Vehicle_Engine_Burning_C",
+      "kind": "BlueprintGeneratedClass",
+      "owner": "/Game/GameplayCues/Vehicles/GCN_Vehicle_Engine_Burning"
+    },
+    {
+      "name": "S_GrenadeBox",
+      "kind": "StaticMesh",
+      "owner": "/Game/Environment/Props/GrenadeBox/Meshes/S_GrenadeBox"
+    }
+  ],
+  "vehicle_instances": [
+    {
+      "type": "BP_UAZ3151_C",
+      "root_type": "SkeletalMeshComponent",
+      "root_outer_matches": true,
+      "extent_cm": [
+        169.9755096165379,
+        230.2916160608485,
+        101.08754315793465
+      ]
+    },
+    {
+      "type": "BP_UAZ3151_C",
+      "root_type": "SkeletalMeshComponent",
+      "root_outer_matches": true,
+      "extent_cm": [
+        202.29161835662055,
+        96.93445063231596,
+        79.32257231673842
+      ]
+    },
+    {
+      "type": "BP_UAZ3151_C",
+      "root_type": "SkeletalMeshComponent",
+      "root_outer_matches": true,
+      "extent_cm": [
+        109.28418655161316,
+        208.97298497822715,
+        83.34403053830248
+      ]
+    },
+    {
+      "type": "BP_UAZ3151_C",
+      "root_type": "SkeletalMeshComponent",
+      "root_outer_matches": true,
+      "extent_cm": [
+        207.97471850351872,
+        221.6192129148215,
+        98.68620450711829
+      ]
+    },
+    {
+      "type": "BP_UAZ3151_C",
+      "root_type": "SkeletalMeshComponent",
+      "root_outer_matches": true,
+      "extent_cm": [
+        113.37286554305156,
+        208.23380183091598,
+        86.72800692969976
+      ]
+    }
+  ],
+  "limit": "Loaded objects only; absence does not prove absence in cooked packages"
+}

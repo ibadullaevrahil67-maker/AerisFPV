@@ -1,0 +1,10 @@
+/build/
+/dist/
+/work/
+/logs/
+*.dmp
+*.obj
+*.pdb
+*.exe
+*.dll
+__pycache__/
