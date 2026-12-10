@@ -74,7 +74,7 @@ static void text(Graphics& g, const std::wstring& value, int x, int y, int w, in
         // rasters. Reuse the same small navigation glyph bitmap for cached tabs
         // and full-frame comparisons. This cache is local to the render thread.
         using Key=std::tuple<std::wstring,int,int,int,bool,ARGB>;
-        struct Entry {std::unique_ptr<Gdiplus::Bitmap> pixels;uint64_t used;};
+        struct Entry {std::string pixels;uint64_t used;};
         static thread_local std::map<Key,Entry> cache;
         static thread_local uint64_t clock{};
         Key key{value,w,h,size,bold,c.GetValue()};
@@ -91,10 +91,20 @@ static void text(Graphics& g, const std::wstring& value, int x, int y, int w, in
                 raster.SetTextRenderingHint(TextRenderingHintAntiAliasGridFit);
                 text(raster,value,0,0,w,h,size,bold,c);
             }
-            found=cache.emplace(std::move(key),Entry{std::move(image),0}).first;
+            Rect region(0,0,w,h);BitmapData bits{};
+            if(image->LockBits(&region,ImageLockModeRead,PixelFormat32bppARGB,&bits)!=Ok)
+                throw std::runtime_error("Cannot cache navigation text");
+            std::string pixels(size_t(w)*h*4,'\0');
+            for(int row=0;row<h;++row)
+                std::memcpy(pixels.data()+size_t(row)*w*4,
+                    static_cast<const char*>(bits.Scan0)+ptrdiff_t(row)*bits.Stride,size_t(w)*4);
+            image->UnlockBits(&bits);
+            found=cache.emplace(std::move(key),Entry{std::move(pixels),0}).first;
         }
         found->second.used=++clock;
-        g.DrawImage(found->second.pixels.get(),x,y,w,h);
+        Gdiplus::Bitmap cached(w,h,w*4,PixelFormat32bppARGB,
+            reinterpret_cast<BYTE*>(found->second.pixels.data()));
+        g.DrawImage(&cached,x,y,w,h);
         return;
     }
     FontFamily family(L"Segoe UI");
