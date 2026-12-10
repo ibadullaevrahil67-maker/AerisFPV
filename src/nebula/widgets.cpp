@@ -180,7 +180,7 @@ bool BeginGroup(const char *id, unsigned, const char *title, bool *)
     using namespace theme;
     index_label(title);
     ImGui::PushID(id);
-    ImGui::PushStyleColor(ImGuiCol_ChildBg, P.group);
+    ImGui::PushStyleColor(ImGuiCol_ChildBg, WithAlpha(P.group, 1.f - .17f * glow_strength));
     ImGui::PushStyleVar(ImGuiStyleVar_WindowPadding, ImVec2(dp(12), dp(10)));
     const bool visible = ImGui::BeginChild("##panel", ImVec2(0, 0),
                                            ImGuiChildFlags_AutoResizeY | ImGuiChildFlags_AlwaysAutoResize |
@@ -300,12 +300,12 @@ bool Button(const char *label, unsigned, ButtonKind kind, ImVec2 size)
     index_label(label);
     if (size.y == 0)
         size.y = dp(30);
-    ImGui::PushStyleColor(ImGuiCol_Button, kind == Btn_Primary  ? P.accent
+    ImGui::PushStyleColor(ImGuiCol_Button, kind == Btn_Primary  ? Mix(P.field, P.accent, .16f)
                                            : kind == Btn_Danger ? WithAlpha(P.danger, .12f)
                                                                 : P.field);
-    ImGui::PushStyleColor(ImGuiCol_ButtonHovered, kind == Btn_Primary ? Mix(P.accent, P.text, .12f) : P.hover);
-    ImGui::PushStyleColor(ImGuiCol_ButtonActive, kind == Btn_Primary ? Mix(P.accent, P.bg, .12f) : P.borderStrong);
-    ImGui::PushStyleColor(ImGuiCol_Text, kind == Btn_Primary ? P.bg : kind == Btn_Danger ? P.danger : P.text);
+    ImGui::PushStyleColor(ImGuiCol_ButtonHovered, kind == Btn_Primary ? Mix(P.field, P.accent, .26f) : P.hover);
+    ImGui::PushStyleColor(ImGuiCol_ButtonActive, kind == Btn_Primary ? Mix(P.field, P.accent, .34f) : P.borderStrong);
+    ImGui::PushStyleColor(ImGuiCol_Text, kind == Btn_Danger ? P.danger : P.text);
     const bool pressed = ImGui::Button(label, size);
     ImGui::PopStyleColor(4);
     return pressed;

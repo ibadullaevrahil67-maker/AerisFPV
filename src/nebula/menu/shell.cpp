@@ -126,7 +126,7 @@ void search_popup(ImVec2 anchor)
 void sidebar(float width, bool compact)
 {
     using namespace theme;
-    ImGui::PushStyleColor(ImGuiCol_ChildBg, P.sidebar);
+    ImGui::PushStyleColor(ImGuiCol_ChildBg, WithAlpha(P.sidebar, 1.f - .08f * glow_strength));
     ImGui::BeginChild("##navigation", {width, 0}, ImGuiChildFlags_NavFlattened,
                       ImGuiWindowFlags_NoScrollbar | ImGuiWindowFlags_NoScrollWithMouse);
     ImGui::PopStyleColor();
@@ -136,7 +136,7 @@ void sidebar(float width, bool compact)
     const float logo_x = compact ? (width - logo_height * .68f) * .5f : dp(20);
     fpv::wordmark(
         [&](float x1, float y1, float x2, float y2, bool suffix) {
-            draw->AddLine({x1, y1}, {x2, y2}, Col(suffix ? Hex(0xB8D393) : P.text), dp(1.7f));
+            draw->AddLine({x1, y1}, {x2, y2}, Col(suffix ? Hex(0xAFC3D0) : P.text), dp(1.7f));
         },
         origin.x + logo_x, origin.y + dp(24), logo_height, compact);
     for (int page = 0; page < Page_COUNT; ++page)
@@ -306,10 +306,12 @@ void Render()
     ImGui::SetNextWindowPos(viewport->Pos);
     ImGui::SetNextWindowSize(viewport->Size);
     ImGui::PushStyleVar(ImGuiStyleVar_WindowPadding, {0, 0});
+    ImGui::PushStyleColor(ImGuiCol_WindowBg, WithAlpha(P.bg, 1.f - .58f * glow_strength));
     ImGui::Begin("##aeris_root", nullptr,
                  ImGuiWindowFlags_NoDecoration | ImGuiWindowFlags_NoMove | ImGuiWindowFlags_NoResize |
                      ImGuiWindowFlags_NoSavedSettings | ImGuiWindowFlags_NoBringToFrontOnFocus);
     ImGui::PopStyleVar();
+    ImGui::PopStyleColor();
     const bool compact = settings->at("appearance").value("layout", std::string{}) == "nebula_compact";
     sidebar(dp(compact ? 60.f : 164.f), compact);
     ImGui::SameLine(0, 0);

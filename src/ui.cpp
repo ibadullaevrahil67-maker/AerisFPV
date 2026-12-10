@@ -2,6 +2,7 @@
 #include "adapter.h"
 #include "aeris_menu.h"
 #include "launcher.h"
+#include "glass_material.h"
 #include "nebula/renderer.h"
 #include "nebula/widgets.h"
 #include "config_library.h"
@@ -825,7 +826,11 @@ int renderer_check(const std::filesystem::path &root)
                 draw_launcher(graphics, launcher_width, launcher_height, LauncherStatus::waiting, true);
             }
             png(root / "launcher.png", launcher);
-            report["launcher"] = {{"width", launcher_width}, {"height", launcher_height}};
+            const auto& glass=launcher_glass_pixels(launcher_width,launcher_height);
+            if(glass.size()!=size_t(launcher_width)*launcher_height*4) throw std::runtime_error("launcher_glass_shader_missing");
+            const auto* cached=glass.data();
+            if(launcher_glass_pixels(launcher_width,launcher_height).data()!=cached) throw std::runtime_error("launcher_glass_cache_missed");
+            report["launcher"] = {{"width", launcher_width}, {"height", launcher_height}, {"glass_shader",true}, {"cached_material",true}};
         }
         {
             NebulaRenderer nebula;
@@ -852,6 +857,16 @@ int renderer_check(const std::filesystem::path &root)
                     throw std::runtime_error("nebula_idle_frame");
                 png(root / (std::string("nebula-") + names[i] + ".png"), frame.pixels);
             }
+            if(!nebula.glass_active()) throw std::runtime_error("menu_glass_shader_missing");
+            const auto frosted=draw().pixels.rgba;
+            auto plain=settings; plain["appearance"]["glass_strength"]=0.;
+            view_settings=&plain;
+            const auto flat=draw();
+            if(nebula.glass_active() || flat.pixels.rgba==frosted || flat.pixels.width!=800)
+                throw std::runtime_error("menu_flat_material_fallback");
+            png(root/"nebula-flat-fallback.png",flat.pixels);
+            view_settings=&settings; draw();
+            report["glass_material"]={{"shader_rendered",true},{"plain_fallback",true},{"static_background",true}};
             auto english=settings;
             english["appearance"]["language"]="en";
             view_settings=&english;
@@ -1001,7 +1016,7 @@ int renderer_check(const std::filesystem::path &root)
             echo::MenuWindow window;
             if (!window.hidden_window_test(nebula.render(compact, 640, 480, "", L"").pixels))
                 throw std::runtime_error("nebula_window_fixture:" + window.error());
-            if (!nebula.device_recovery_test(settings))
+            if (!nebula.device_recovery_test(settings) || !nebula.glass_active())
                 throw std::runtime_error("nebula_software_device_recovery");
             report["nebula_menu"] = {{"views", names.size()}, {"config_binding", true},
                 {"keyboard_navigation", true}, {"key_capture",true}, {"key_conflict_and_escape",true}, {"bilingual_views",true}, {"named_config_actions",true}, {"search", true}, {"capture_privacy_binding", true},

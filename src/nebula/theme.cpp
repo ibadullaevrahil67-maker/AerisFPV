@@ -74,32 +74,32 @@ void SetDpi(float value)
     style.GrabMinSize = dp(9);
     style.ScrollbarRounding = dp(3);
     style.ScrollbarSize = dp(5);
-    style.DisabledAlpha = .45f;
+    style.DisabledAlpha = .68f;
     style.HoverDelayShort = .35f;
     style.Colors[ImGuiCol_NavCursor] = {0, 0, 0, 0};
 }
 void SetAccent(int index, bool instant)
 {
-    constexpr unsigned colors[] = {0xB8D393, 0x88B9CA, 0x8EC6AE, 0xD6A28B, 0xBAACD1, 0xCFBF8A, 0xCF9292, 0xB9C1C7};
+    constexpr unsigned colors[] = {0x9DB6C5, 0x9DB6C5, 0x9BB8AE, 0xBCA997, 0xADB1C7, 0xBCB397, 0xBD9FA5, 0xB9C4CF};
     target_accent = Hex(colors[std::clamp(index, 0, 7)]);
     if (instant)
         P.accent = target_accent;
 }
 void Setup()
 {
-    P.bg = Hex(0x15191D);
-    P.sidebar = Hex(0x111518);
-    P.group = Hex(0x1C2227);
-    P.field = Hex(0x272F35);
-    P.hover = Hex(0x303A41);
-    P.border = Hex(0x293137);
-    P.borderStrong = Hex(0x435058);
-    P.text = Hex(0xEDF0E9);
-    P.textDim = Hex(0xB3BDC3);
-    P.textMute = Hex(0x7E8C94);
-    P.success = Hex(0xA8CA8A);
-    P.warning = Hex(0xD3B17C);
-    P.danger = Hex(0xD89292);
+    P.bg = Hex(0x202834);
+    P.sidebar = Hex(0x1C242E);
+    P.group = Hex(0x2C3542);
+    P.field = Hex(0x374352);
+    P.hover = Hex(0x435164);
+    P.border = Hex(0x3E4B5B);
+    P.borderStrong = Hex(0x5C6E82);
+    P.text = Hex(0xE2E9F2);
+    P.textDim = Hex(0xCCD6E3);
+    P.textMute = Hex(0xB2C0D1);
+    P.success = Hex(0xACBFB3);
+    P.warning = Hex(0xC3B394);
+    P.danger = Hex(0xCDA6AA);
     SetDpi(dpi);
     SetAccent(0, true);
     Tick(0);

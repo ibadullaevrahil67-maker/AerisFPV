@@ -1,4 +1,5 @@
 #include "renderer.h"
+#include "glass_material.h"
 #include "graphics_failure.h"
 #include "app.h"
 #include "menu.h"
@@ -79,6 +80,8 @@ const char* nebula_version() { return "v0.2.9"; }
 
 struct NebulaRenderer::Impl
 {
+    GlassMaterial glass;
+    bool glass_active{};
     ImGuiContext* ui{};
     ComPtr<ID3D11Device> device;
     ComPtr<ID3D11DeviceContext> context;
@@ -105,6 +108,8 @@ struct NebulaRenderer::Impl
             activate();
             if (ImGui::GetIO().BackendRendererUserData) ImGui_ImplDX11_Shutdown();
         }
+        glass.reset();
+        glass_active=false;
         if (context) context->ClearState();
         target.Reset(); surface.Reset(); staging.Reset();
         context.Reset(); device.Reset();
@@ -189,6 +194,7 @@ struct NebulaRenderer::Impl
 NebulaRenderer::NebulaRenderer() : impl_(std::make_unique<Impl>()) {}
 NebulaRenderer::~NebulaRenderer() = default;
 
+bool NebulaRenderer::glass_active() const { return impl_->glass_active; }
 int NebulaRenderer::page() const { return menu::S.page; }
 bool NebulaRenderer::needs_runtime_data() const { return page() == menu::Page_Drone || page() == menu::Page_Teleport; }
 int NebulaRenderer::width() const { return impl_->width; }
@@ -360,6 +366,7 @@ void NebulaRenderer::render_once(const Json& settings, int client_width, int cli
     state.context->OMSetRenderTargets(1, &target, nullptr);
     const float clear[] = {theme::P.bg.x, theme::P.bg.y, theme::P.bg.z, 1.f};
     state.context->ClearRenderTargetView(target, clear);
+    state.glass_active = theme::glow_strength > 0 && state.glass.draw(state.device.Get(),state.context.Get(),target,state.width,state.height,theme::glow_strength);
     ImGui_ImplDX11_RenderDrawData(ImGui::GetDrawData());
     result.pixels = state.pixels();
 

@@ -37,6 +37,9 @@ set(SKIP_INSTALL_ALL ON)
 add_subdirectory(third_party/nebula/freetype EXCLUDE_FROM_ALL)
 set_source_files_properties(third_party/nebula/freetype/src/base/ftver.rc
     DIRECTORY third_party/nebula/freetype PROPERTIES HEADER_FILE_ONLY ON)
+add_library(GlassMaterial STATIC src/glass_material.cpp)
+target_include_directories(GlassMaterial PUBLIC src)
+target_link_libraries(GlassMaterial PUBLIC d3d11 d3dcompiler)
 add_library(NebulaMenu STATIC
     src/nebula/renderer.cpp src/nebula/menu/shell.cpp src/nebula/menu/aeris_pages.cpp
     src/nebula/theme.cpp src/nebula/widgets.cpp
@@ -47,7 +50,7 @@ add_library(NebulaMenu STATIC
 target_include_directories(NebulaMenu PRIVATE src/nebula "${NEBULA_IMGUI}"
     "${NEBULA_IMGUI}/backends" "${NEBULA_IMGUI}/misc/freetype")
 target_compile_definitions(NebulaMenu PRIVATE IMGUI_DEFINE_MATH_OPERATORS IMGUI_ENABLE_FREETYPE)
-target_link_libraries(NebulaMenu PRIVATE AerisMenu freetype d3d11 d3dcompiler)
+target_link_libraries(NebulaMenu PRIVATE AerisMenu freetype GlassMaterial d3d11 d3dcompiler)
 
 add_executable(AerisFPV src/main.cpp src/bridge.cpp src/ui.cpp src/launcher.cpp src/licenses.cpp src/menu_canvas_tests.cpp src/gpu_overlay.cpp src/instrumentation_check.cpp aeris/artwork.rc)
 target_include_directories(AerisFPV PRIVATE "${FRIDA_DEVKIT}" "${CMAKE_CURRENT_SOURCE_DIR}/aeris")

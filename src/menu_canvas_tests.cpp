@@ -2,6 +2,7 @@
 #include <cmath>
 #include <stdexcept>
 #include <tuple>
+#include <fstream>
 namespace fpv
 {
 Json menu_interaction_tests()
@@ -56,8 +57,19 @@ Json menu_interaction_tests()
         auto begin = Clock::now();
         auto full = reference.render(settings, 2560, 1440, status);
         fullMax = std::max(fullMax, std::chrono::duration<double, std::milli>(Clock::now() - begin).count());
-        require(full.rgba == canvas.pixels.rgba,
-                "interactive patch accumulated ghost pixels or differs from complete render");
+        if(full.rgba != canvas.pixels.rgba)
+        {
+            size_t different=0,first=0;
+            for(size_t i=0;i<full.rgba.size();++i)
+                if(full.rgba[i]!=canvas.pixels.rgba[i]) {if(!different)first=i; ++different;}
+            std::filesystem::create_directories("build/legacy-render-diagnostic");
+            std::ofstream("build/legacy-render-diagnostic/expected.rgba",std::ios::binary).write(full.rgba.data(),full.rgba.size());
+            std::ofstream("build/legacy-render-diagnostic/actual.rgba",std::ios::binary).write(canvas.pixels.rgba.data(),canvas.pixels.rgba.size());
+            std::ofstream("build/legacy-render-diagnostic/frame.json") << Json{{"width",full.width},{"height",full.height}};
+            throw std::runtime_error("interactive patch mismatch: comparison="+std::to_string(comparisons)+
+                " page="+std::to_string(canvas.menu.page())+" bytes="+std::to_string(different)+
+                " first="+std::to_string(first));
+        }
         ++comparisons;
     };
     // FOV scalar slider, at its actual compact Aeris control geometry.

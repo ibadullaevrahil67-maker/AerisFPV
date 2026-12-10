@@ -81,7 +81,7 @@ void Field(int page, int index)
 {
     const auto& control = echo::controls_for_page(page).at(index);
     auto label = Utf8(echo::translate(*settings, control.label));
-    if (control.key == "glass_strength") label = Tr("Glow strength", "Яркость свечения");
+    if (control.key == "glass_strength") label = Tr("Glass depth", "Глубина стекла");
     if (control.key == "ui_scale") label = Tr("UI scale", "Масштаб");
     if (control.key == "aim_point") label = Tr("Aim point", "Точка цели");
     if (control.key == "fly_speed") label = Tr("Fly speed", "Скорость полёта");
