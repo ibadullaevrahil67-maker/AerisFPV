@@ -11,6 +11,8 @@
 #include <algorithm>
 #include <cmath>
 #include <stdexcept>
+#include <map>
+#include <tuple>
 
 namespace echo {
 using namespace Gdiplus;
@@ -66,7 +68,35 @@ static void line(Graphics& g, const Color& c, int x1, int y1, int x2, int y2, fl
     g.DrawLine(&p, x1, y1, x2, y2);
 }
 static void text(Graphics& g, const std::wstring& value, int x, int y, int w, int h,
-                 int size, bool bold, const Color& c) {
+                 int size, bool bold, const Color& c, bool stable_navigation=false) {
+    if(stable_navigation && w>0 && h>0) {
+        // GDI+ can round a few glyph edge pixels differently on repeated full
+        // rasters. Reuse the same small navigation glyph bitmap for cached tabs
+        // and full-frame comparisons. This cache is local to the render thread.
+        using Key=std::tuple<std::wstring,int,int,int,bool,ARGB>;
+        struct Entry {std::unique_ptr<Gdiplus::Bitmap> pixels;uint64_t used;};
+        static thread_local std::map<Key,Entry> cache;
+        static thread_local uint64_t clock{};
+        Key key{value,w,h,size,bold,c.GetValue()};
+        auto found=cache.find(key);
+        if(found==cache.end()) {
+            if(cache.size()>=64) {
+                const auto oldest=std::min_element(cache.begin(),cache.end(),[](const auto& a,const auto& b){return a.second.used<b.second.used;});
+                cache.erase(oldest);
+            }
+            auto image=std::make_unique<Gdiplus::Bitmap>(w,h,PixelFormat32bppARGB);
+            {
+                Graphics raster(image.get());raster.Clear(Color(0,0,0,0));
+                raster.SetSmoothingMode(SmoothingModeAntiAlias);
+                raster.SetTextRenderingHint(TextRenderingHintAntiAliasGridFit);
+                text(raster,value,0,0,w,h,size,bold,c);
+            }
+            found=cache.emplace(std::move(key),Entry{std::move(image),0}).first;
+        }
+        found->second.used=++clock;
+        g.DrawImage(found->second.pixels.get(),x,y,w,h);
+        return;
+    }
     FontFamily family(L"Segoe UI");
     Font font(&family, static_cast<REAL>(size<=14?std::max(13,size):size), bold ? FontStyleBold : FontStyleRegular, UnitPixel);
     SolidBrush brush(c);
@@ -297,7 +327,7 @@ Bitmap Menu::render(const Json& settings, int client_width, int client_height, c
                  static_cast<int>(i)==page_?nav_selected:nav_unselected);
         text(g,translate(settings,pages()[i].title),box.left+s(47),box.top+s(11),
              box.right-box.left-s(55),box.bottom-box.top-s(10),
-             std::max(12,s(14)),false,static_cast<int>(i)==page_?p.text:(p.tinted_controls?p.muted:parse_color("#C0D2E1")));
+             std::max(12,s(14)),false,static_cast<int>(i)==page_?p.text:(p.tinted_controls?p.muted:parse_color("#C0D2E1")),true);
         hits_.push_back({box,{},static_cast<int>(i),-1});
     }
     text(g,translate(settings,pages()[page_].title),left+s(24),top+s(18),
