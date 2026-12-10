@@ -48,7 +48,7 @@ void launcher_background(Gdiplus::Graphics& graphics,int width,int height)
 void draw_launcher(Gdiplus::Graphics &graphics, int width, int height, LauncherStatus status, bool russian)
 {
     using namespace Gdiplus;
-    const float w = float(launcher_width), h = float(launcher_height);
+    const float w = float(launcher_width);
     launcher_background(graphics,width,height);
     graphics.SetTextRenderingHint(TextRenderingHintAntiAliasGridFit);
 

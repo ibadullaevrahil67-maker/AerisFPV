@@ -81,6 +81,7 @@ struct MenuWindow::Impl {
     int gpu_width{},gpu_height{};
     int width{},height{},menu_width{},menu_height{},cursor_additions{};
     bool input_link_used{},cursor_sampled{},cursor_showing{},cursor_placement_pending{};
+    unsigned cursor_position_calls{};
     POINT origin{};RECT original_clip{},released_clip{};std::atomic<bool> active{};bool clip_saved{},clip_restore_valid{};
     std::atomic<unsigned> buttons{},routed_buttons{};std::array<bool,256> keys{};
     std::atomic<uint32_t> input_generation{1};std::atomic<bool> move_pending{};std::atomic<uint64_t> routed_position{};
@@ -342,6 +343,7 @@ struct MenuWindow::Impl {
             self->cursor_placement_pending=false;
             if(allowed) {
                 const auto position=menu_cursor_position(self->origin,self->width,self->height,self->menu_width,self->menu_height);
+                ++self->cursor_position_calls;
                 if(!SetCursorPos(position.x,position.y))self->error="Menu cursor placement failed";
                 self->ensure_cursor();self->send({Kind::cursor_position});
             }
@@ -637,8 +639,7 @@ bool MenuWindow::hidden_window_test(const Bitmap& bitmap) {
     expect(!defer_close(false,true,true),"Non-restoring teardown must not wait for foreground input");
     const auto style=GetWindowLongPtrW(p.window,GWL_EXSTYLE);
     const auto cursor=GetCursor();const auto additions=p.cursor_additions;
-    POINT cursor_point{};expect(GetCursorPos(&cursor_point)!=FALSE,"Hidden fixture cursor position query");
-    LASTINPUTINFO input_before{sizeof(LASTINPUTINFO)};const bool input_before_valid=GetLastInputInfo(&input_before)!=FALSE;
+    const auto position_calls=p.cursor_position_calls;
     for(unsigned cycle=0;cycle<1000;++cycle) {
         ensure_cursor();SendMessageW(p.window,cursor_refresh,0,0);
         SendMessageW(p.window,WM_SETCURSOR,WPARAM(p.window),MAKELPARAM(HTCLIENT,WM_MOUSEMOVE));
@@ -674,14 +675,10 @@ bool MenuWindow::hidden_window_test(const Bitmap& bitmap) {
     SendMessageW(p.window,cursor_place,p.input_generation,0);
     expect(!p.cursor_placement_pending&&GetCursor()==cursor,
         "Inactive current placement must cancel without moving or replacing another app's cursor");
-    POINT after_point{};const bool after_valid=GetCursorPos(&after_point)!=FALSE;
-    LASTINPUTINFO input_after{sizeof(LASTINPUTINFO)};const bool input_after_valid=GetLastInputInfo(&input_after)!=FALSE;
-    expect(after_valid&&after_point.x==cursor_point.x&&after_point.y==cursor_point.y,
-        "Hidden queued cursor placement must preserve the physical cursor position; before="+std::to_string(cursor_point.x)+","+std::to_string(cursor_point.y)+
-        "; after="+std::to_string(after_point.x)+","+std::to_string(after_point.y)+
-        "; lastInputBefore="+(input_before_valid?std::to_string(input_before.dwTime):"unavailable")+
-        "; lastInputAfter="+(input_after_valid?std::to_string(input_after.dwTime):"unavailable")+
-        "; active="+std::to_string(p.active));
+    // Measure this window's actual SetCursorPos calls, independently of physical
+    // mouse motion or desktop/DPI changes outside the hidden fixture.
+    expect(p.cursor_position_calls==position_calls,
+        "Hidden queued cursor placement must never call SetCursorPos");
     // Replay the observed orphaned right-Shift window key-down, with no
     // matching window key-up: the global hotkey hook owns that release.
     // These are private hidden-window messages, never physical input.
