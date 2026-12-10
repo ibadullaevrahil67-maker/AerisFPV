@@ -1,4 +1,5 @@
 #include "launcher.h"
+#include "glass_material.h"
 #include "launcher_resources.h"
 #include <dwmapi.h>
 #include <objidl.h>
@@ -25,29 +26,44 @@ const wchar_t *launcher_label(LauncherStatus status, bool russian)
         return russian ? L"Ожидание игры" : L"Waiting for the game";
     }
 }
+void launcher_background(Gdiplus::Graphics& graphics,int width,int height)
+{
+    using namespace Gdiplus;
+    const float w=float(launcher_width),h=float(launcher_height);
+    graphics.SetPageUnit(UnitPixel);
+    graphics.ScaleTransform(float(width) / w, float(height) / h);
+    graphics.Clear(Color(32, 40, 52));
+    const auto& pixels=launcher_glass_pixels(launcher_width,launcher_height);
+    if(pixels.size()==size_t(launcher_width)*launcher_height*4)
+    {
+        Bitmap backdrop(launcher_width,launcher_height,launcher_width*4,PixelFormat32bppARGB,
+                        reinterpret_cast<BYTE*>(const_cast<char*>(pixels.data())));
+        graphics.DrawImage(&backdrop,0.f,0.f,w,h);
+    }
+    // Translucent, softly lit pane; the shader stays underneath the text.
+    echo::brand::round_rect(graphics,RectF(20,25,w-40,h-53),14,Color(120,49,60,75));
+}
 } // namespace
 
 void draw_launcher(Gdiplus::Graphics &graphics, int width, int height, LauncherStatus status, bool russian)
 {
     using namespace Gdiplus;
-    const float w = float(launcher_width), h = float(launcher_height);
-    graphics.SetPageUnit(UnitPixel);
-    graphics.ScaleTransform(float(width) / w, float(height) / h);
-    graphics.Clear(Color(21, 25, 29));
+    const float w = float(launcher_width);
+    launcher_background(graphics,width,height);
     graphics.SetTextRenderingHint(TextRenderingHintAntiAliasGridFit);
 
     graphics.SetSmoothingMode(SmoothingModeAntiAlias);
     const float logo_height = 28;
     wordmark(
         [&](float x1, float y1, float x2, float y2, bool suffix) {
-            Pen pen(suffix ? Color(184, 211, 147) : Color(237, 240, 233), 2.3f);
+            Pen pen(suffix ? Color(175, 195, 208) : Color(226, 233, 242), 2.3f);
             graphics.DrawLine(&pen, x1, y1, x2, y2);
         },
         (w - wordmark_width(logo_height)) * .5f, 53.f, logo_height);
     echo::brand::centered_label(graphics, launcher_label(status, russian), 24.f, 116.f, w - 48.f, 40.f, 18.f, false,
-                                Color(237, 240, 233));
+                                Color(226, 233, 242));
     echo::brand::centered_label(graphics, russian ? L"Лицензии и авторские права" : L"Licenses and copyrights", 24, 178,
-                                w - 48, 28, 12, false, Color(126, 140, 148));
+                                w - 48, 28, 12, false, Color(178, 192, 209));
 }
 
 LauncherWindow::LauncherWindow()
@@ -179,12 +195,17 @@ LRESULT CALLBACK LauncherWindow::window_proc(HWND window, UINT message, WPARAM w
         const auto *item = reinterpret_cast<DRAWITEMSTRUCT *>(l);
         if (item->CtlID != 10)
             break;
-        const auto brush = CreateSolidBrush(RGB(21, 25, 29));
-        FillRect(item->hDC, &item->rcItem, brush);
-        DeleteObject(brush);
+        {
+            RECT client{}; GetClientRect(window,&client);
+            RECT link{}; GetWindowRect(self->licenses_link_,&link);
+            POINT offset{link.left,link.top}; ScreenToClient(window,&offset);
+            Gdiplus::Graphics background(item->hDC);
+            background.TranslateTransform(float(-offset.x),float(-offset.y));
+            launcher_background(background,client.right,client.bottom);
+        }
         const auto old = SelectObject(item->hDC, self->link_font_);
         SetBkMode(item->hDC, TRANSPARENT);
-        SetTextColor(item->hDC, item->itemState & (ODS_FOCUS | ODS_SELECTED) ? RGB(184, 211, 147) : RGB(126, 140, 148));
+        SetTextColor(item->hDC, item->itemState & (ODS_FOCUS | ODS_SELECTED) ? RGB(175, 195, 208) : RGB(178, 192, 209));
         wchar_t label[96]{};
         GetWindowTextW(item->hwndItem, label, 96);
         auto bounds = item->rcItem;

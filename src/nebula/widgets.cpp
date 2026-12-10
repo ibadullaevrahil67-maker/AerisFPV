@@ -135,6 +135,16 @@ void DrawIcon(ImDrawList *draw, unsigned kind, ImVec2 c, float size, ImU32 color
         }
         break;
     case icon::Folder:
+    {
+        // A single, continuous folder outline with an integrated tab.
+        const ImVec2 points[] = {
+            c + ImVec2(-r, -.78f * r), c + ImVec2(-.35f * r, -.78f * r),
+            c + ImVec2(-.04f * r, -.43f * r), c + ImVec2(r, -.43f * r),
+            c + ImVec2(r, .78f * r), c + ImVec2(-r, .78f * r)};
+        draw->AddPolyline(points, int(std::size(points)), color, ImDrawFlags_Closed, stroke);
+        line(-1.f, -.20f, 1.f, -.20f);
+        break;
+    }
     case icon::Save:
         draw->AddRect(c - ImVec2(r, r * .6f), c + ImVec2(r, r * .8f), color, theme::dp(2), 0, stroke);
         line(-1, -.6f, -.2f, -.6f);
@@ -170,7 +180,7 @@ bool BeginGroup(const char *id, unsigned, const char *title, bool *)
     using namespace theme;
     index_label(title);
     ImGui::PushID(id);
-    ImGui::PushStyleColor(ImGuiCol_ChildBg, P.group);
+    ImGui::PushStyleColor(ImGuiCol_ChildBg, WithAlpha(P.group, 1.f - .17f * glow_strength));
     ImGui::PushStyleVar(ImGuiStyleVar_WindowPadding, ImVec2(dp(12), dp(10)));
     const bool visible = ImGui::BeginChild("##panel", ImVec2(0, 0),
                                            ImGuiChildFlags_AutoResizeY | ImGuiChildFlags_AlwaysAutoResize |
@@ -204,8 +214,6 @@ bool Checkbox(const char *label, bool *value)
     const ImVec2 start(origin.x + width - dp(32), origin.y + dp(7));
     draw->AddRectFilled(start, start + ImVec2(dp(32), dp(17)), Col(Mix(P.borderStrong, P.accent, t)), dp(8.5f));
     draw->AddCircleFilled(start + ImVec2(dp(8.5f + 15 * t), dp(8.5f)), dp(5.5f), Col(Mix(P.text, P.bg, t)), 16);
-    if (ImGui::IsItemFocused())
-        draw->AddRect(origin, origin + ImVec2(width, height), Col(P.accent), dp(4));
     return clicked;
 }
 bool Slider(const char *label, float *value, float low, float high, const char *format)
@@ -228,7 +236,7 @@ bool Slider(const char *label, float *value, float low, float high, const char *
     ImGui::PopStyleColor(5);
     const auto a = ImGui::GetItemRectMin(), b = ImGui::GetItemRectMax();
     const float y = (a.y + b.y) * .5f;
-    const float fraction = std::clamp((*value - low) / (high - low), 0.f, 1.f);
+    const float fraction = Anim(ImGui::GetID("##thumb_animation"), std::clamp((*value - low) / (high - low), 0.f, 1.f), 24.f);
     const float x = std::lerp(a.x + dp(4), b.x - dp(4), fraction);
     auto *drawing = ImGui::GetWindowDrawList();
     drawing->AddLine({a.x + dp(4), y}, {b.x - dp(4), y}, Col(P.borderStrong), dp(3));
@@ -249,7 +257,24 @@ bool Combo(const char *label, int *current, const char *const *items, int count)
             width * .45f);
     ImGui::SetCursorScreenPos(start + ImVec2(width * .48f, 0));
     ImGui::SetNextItemWidth(width * .52f);
-    const bool changed = ImGui::Combo("##choice", current, items, count);
+    bool changed = false;
+    const char* preview = *current >= 0 && *current < count ? items[*current] : "";
+    if (ImGui::BeginCombo("##choice", preview, ImGuiComboFlags_NoArrowButton))
+    {
+        for (int index = 0; index < count; ++index)
+        {
+            ImGui::PushID(index);
+            const bool selected = index == *current;
+            if (ImGui::Selectable(items[index], selected))
+            {
+                changed = index != *current;
+                *current = index;
+            }
+            if (selected) ImGui::SetItemDefaultFocus();
+            ImGui::PopID();
+        }
+        ImGui::EndCombo();
+    }
     ImGui::PopID();
     return changed;
 }
@@ -275,12 +300,12 @@ bool Button(const char *label, unsigned, ButtonKind kind, ImVec2 size)
     index_label(label);
     if (size.y == 0)
         size.y = dp(30);
-    ImGui::PushStyleColor(ImGuiCol_Button, kind == Btn_Primary  ? P.accent
+    ImGui::PushStyleColor(ImGuiCol_Button, kind == Btn_Primary  ? Mix(P.field, P.accent, .16f)
                                            : kind == Btn_Danger ? WithAlpha(P.danger, .12f)
                                                                 : P.field);
-    ImGui::PushStyleColor(ImGuiCol_ButtonHovered, kind == Btn_Primary ? Mix(P.accent, P.text, .12f) : P.hover);
-    ImGui::PushStyleColor(ImGuiCol_ButtonActive, kind == Btn_Primary ? Mix(P.accent, P.bg, .12f) : P.borderStrong);
-    ImGui::PushStyleColor(ImGuiCol_Text, kind == Btn_Primary ? P.bg : kind == Btn_Danger ? P.danger : P.text);
+    ImGui::PushStyleColor(ImGuiCol_ButtonHovered, kind == Btn_Primary ? Mix(P.field, P.accent, .26f) : P.hover);
+    ImGui::PushStyleColor(ImGuiCol_ButtonActive, kind == Btn_Primary ? Mix(P.field, P.accent, .34f) : P.borderStrong);
+    ImGui::PushStyleColor(ImGuiCol_Text, kind == Btn_Danger ? P.danger : P.text);
     const bool pressed = ImGui::Button(label, size);
     ImGui::PopStyleColor(4);
     return pressed;

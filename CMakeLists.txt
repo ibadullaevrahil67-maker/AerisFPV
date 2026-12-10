@@ -20,9 +20,9 @@ endif()
 find_package(Python3 COMPONENTS Interpreter REQUIRED)
 set_property(DIRECTORY APPEND PROPERTY CMAKE_CONFIGURE_DEPENDS profiles/23452483.json agent/runtime.js agent/drone_guidance.js tests/drone_native_checks.js tests/drone_recovery_checks.js tests/drone_attack_checks.js tests/drone_agility_checks.js aeris/agent/03_math.js scripts/embed.py aeris/menu-visual-defaults.json licenses/catalog.json)
 execute_process(COMMAND "${Python3_EXECUTABLE}" "${CMAKE_CURRENT_SOURCE_DIR}/scripts/embed.py" "${CMAKE_CURRENT_SOURCE_DIR}" "${CMAKE_CURRENT_BINARY_DIR}/generated/embedded.h" COMMAND_ERROR_IS_FATAL ANY)
-add_library(FpvCore STATIC src/core.cpp src/adapter.cpp src/esp_frame.cpp src/game_graphics.cpp src/teleport.cpp src/aeris_menu.cpp aeris/native/runtime/target_metrics.cpp)
+add_library(FpvCore STATIC src/core.cpp src/config_library.cpp src/adapter.cpp src/esp_frame.cpp src/game_graphics.cpp src/teleport.cpp src/aeris_menu.cpp aeris/native/runtime/target_metrics.cpp)
 target_include_directories(FpvCore PUBLIC src third_party "${CMAKE_CURRENT_BINARY_DIR}/generated")
-target_link_libraries(FpvCore PUBLIC bcrypt psapi version)
+target_link_libraries(FpvCore PUBLIC bcrypt psapi version user32)
 add_library(AerisMenu STATIC src/menu_canvas.cpp aeris/native/src/menu.cpp aeris/native/src/menu_window.cpp aeris/native/src/localization.cpp)
 target_compile_definitions(AerisMenu PUBLIC AERIS_READ_ONLY_EXTERNAL=1)
 target_include_directories(AerisMenu PUBLIC src third_party)
@@ -37,6 +37,9 @@ set(SKIP_INSTALL_ALL ON)
 add_subdirectory(third_party/nebula/freetype EXCLUDE_FROM_ALL)
 set_source_files_properties(third_party/nebula/freetype/src/base/ftver.rc
     DIRECTORY third_party/nebula/freetype PROPERTIES HEADER_FILE_ONLY ON)
+add_library(GlassMaterial STATIC src/glass_material.cpp)
+target_include_directories(GlassMaterial PUBLIC src)
+target_link_libraries(GlassMaterial PUBLIC d3d11 d3dcompiler)
 add_library(NebulaMenu STATIC
     src/nebula/renderer.cpp src/nebula/menu/shell.cpp src/nebula/menu/aeris_pages.cpp
     src/nebula/theme.cpp src/nebula/widgets.cpp
@@ -47,7 +50,7 @@ add_library(NebulaMenu STATIC
 target_include_directories(NebulaMenu PRIVATE src/nebula "${NEBULA_IMGUI}"
     "${NEBULA_IMGUI}/backends" "${NEBULA_IMGUI}/misc/freetype")
 target_compile_definitions(NebulaMenu PRIVATE IMGUI_DEFINE_MATH_OPERATORS IMGUI_ENABLE_FREETYPE)
-target_link_libraries(NebulaMenu PRIVATE AerisMenu freetype d3d11 d3dcompiler)
+target_link_libraries(NebulaMenu PRIVATE AerisMenu freetype GlassMaterial d3d11 d3dcompiler)
 
 add_executable(AerisFPV src/main.cpp src/bridge.cpp src/ui.cpp src/launcher.cpp src/licenses.cpp src/menu_canvas_tests.cpp src/gpu_overlay.cpp src/instrumentation_check.cpp aeris/artwork.rc)
 target_include_directories(AerisFPV PRIVATE "${FRIDA_DEVKIT}" "${CMAKE_CURRENT_SOURCE_DIR}/aeris")
@@ -93,3 +96,7 @@ add_test(NAME drone_agility_scenarios COMMAND "${NODE_EXECUTABLE}" tests/drone_a
 set_tests_properties(drone_agility_scenarios PROPERTIES WORKING_DIRECTORY "${CMAKE_CURRENT_SOURCE_DIR}")
 add_test(NAME survival_control_flow COMMAND "${NODE_EXECUTABLE}" tests/survival_tests.js)
 set_tests_properties(survival_control_flow PROPERTIES WORKING_DIRECTORY "${CMAKE_CURRENT_SOURCE_DIR}")
+
+add_executable(FpvConfigLibraryTests tests/config_library_tests.cpp)
+target_link_libraries(FpvConfigLibraryTests PRIVATE FpvCore)
+add_test(NAME named_configurations COMMAND FpvConfigLibraryTests "${CMAKE_CURRENT_BINARY_DIR}/config-library-fixture")

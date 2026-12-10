@@ -1,4 +1,5 @@
 #include "menu.h"
+#include "config_library.h"
 #include "brand.h"
 #include "theme.h"
 #include "localization.h"
@@ -10,11 +11,13 @@
 #include <algorithm>
 #include <cmath>
 #include <stdexcept>
+#include <map>
+#include <tuple>
 
 namespace echo {
 using namespace Gdiplus;
 struct Page { std::wstring title; std::vector<Control> controls; };
-static constexpr std::array app_actions{"save", "load", "diagnostics", "exit", "graphics_apply", "graphics_restore"};
+static constexpr std::array app_actions{"exit"};
 static const std::vector<Page>& pages() {
     static const std::vector<Page> data = {
         {L"Silent aim", {
@@ -23,7 +26,7 @@ static const std::vector<Page>& pages() {
             {L"Target priority", "aim", "target_priority", ControlKind::choice, {{L"Crosshair","crosshair"},{L"Distance","distance"},{L"Health","health"}}},
             {L"Maximum distance", "aim", "max_distance_m", ControlKind::slider},
             {L"FOV (full angle, deg)", "aim", "fov_degrees", ControlKind::slider},
-            {L"Сквозь препятствия", "aim", "through_obstacles"}, {L"Наводиться на дроны", "aim", "drones"}}},
+            {L"Through obstacles", "aim", "through_obstacles"}, {L"Target drones", "aim", "drones"}}},
         {L"ESP", {
             {L"Box","esp","box"}, {L"Skeleton","esp","skeleton"}, {L"Distance","esp","distance_label"},
             {L"Show Allies","esp","show_allies"}, {L"Maximum distance","esp","max_distance_m",ControlKind::slider},
@@ -34,25 +37,25 @@ static const std::vector<Page>& pages() {
             {L"Teammate skeleton","esp","friendly_skeleton_color",ControlKind::color},
             {L"RGB box","esp","rgb_box"}, {L"RGB skeleton","esp","rgb_skeleton"},
             {L"RGB box","esp","friendly_rgb_box"}, {L"RGB skeleton","esp","friendly_rgb_skeleton"},
-            {L"Ники игроков","esp","player_names"}, {L"Дроны: рамка и дистанция","esp","drones"}, {L"Ящики с боевыми дронами","esp","drone_crates"}}},
+            {L"Player names","esp","player_names"}, {L"Drone boxes and distance","esp","drones"}, {L"Combat drone crates","esp","drone_crates"}}},
         {L"Appearance", {
             {L"Theme","appearance","theme",ControlKind::choice,{{L"Warm Slate","crimson_glass"},{L"Monochrome","monochrome"},{L"Emerald","emerald"},{L"Violet","violet"}}},
             {L"UI scale","appearance","ui_scale",ControlKind::choice,{{L"90%",.9},{L"100%",1.},{L"110%",1.1},{L"125%",1.25},{L"140%",1.4}}},
             {L"Glass strength","appearance","glass_strength",ControlKind::slider},
             {L"Language","appearance","language",ControlKind::choice,{{L"English","en"},{L"Русский","ru"}}},
             {L"Animations","appearance","animations",ControlKind::toggle,{{L"Enabled","full"},{L"Disabled","off"}}},
-            {L"Recording mode (hide ESP)","appearance","recording_mode"}}},
+            {L"Hide ESP from recordings","appearance","recording_mode"}}},
         {L"Movement", {
-            {L"Fly (soldier)","movement","fly"}, {L"Fly speed (m/s)","movement","fly_speed",ControlKind::slider},
-            {L"SpeedHack (soldier)","movement","speed"}, {L"Speed multiplier","movement","multiplier",ControlKind::slider},
-            {L"Бессмертие (хост)","survival","god"}, {L"Бесконечные патроны (хост)","survival","infinite_ammo"}}},
+            {L"Soldier flight (host)","movement","fly"}, {L"Fly speed (m/s)","movement","fly_speed",ControlKind::slider},
+            {L"Soldier speed (host)","movement","speed"}, {L"Speed multiplier","movement","multiplier",ControlKind::slider},
+            {L"Invulnerability (host)","survival","god"}, {L"Infinite ammunition (host)","survival","infinite_ammo"}}},
         {L"Settings", {
-            {L"Menu key","keys","menu",ControlKind::choice,{{L"Insert",VK_INSERT},{L"F1",VK_F1},{L"F2",VK_F2},{L"F3",VK_F3},{L"F4",VK_F4},{L"F5",VK_F5},{L"F6",VK_F6},{L"F7",VK_F7},{L"F8",VK_F8},{L"F9",VK_F9},{L"F10",VK_F10},{L"F11",VK_F11},{L"F12",VK_F12}}},
-            {L"Fly key","keys","fly",ControlKind::choice,{{L"F1",VK_F1},{L"F2",VK_F2},{L"F3",VK_F3},{L"F4",VK_F4},{L"F5",VK_F5},{L"F6",VK_F6},{L"F7",VK_F7},{L"F8",VK_F8},{L"F9",VK_F9},{L"F10",VK_F10},{L"F11",VK_F11},{L"F12",VK_F12}}},
-            {L"Speed key","keys","speed",ControlKind::choice,{{L"F1",VK_F1},{L"F2",VK_F2},{L"F3",VK_F3},{L"F4",VK_F4},{L"F5",VK_F5},{L"F6",VK_F6},{L"F7",VK_F7},{L"F8",VK_F8},{L"F9",VK_F9},{L"F10",VK_F10},{L"F11",VK_F11},{L"F12",VK_F12}}},
-            {L"Silent key","keys","aim",ControlKind::choice,{{L"F1",VK_F1},{L"F2",VK_F2},{L"F3",VK_F3},{L"F4",VK_F4},{L"F5",VK_F5},{L"F6",VK_F6},{L"F7",VK_F7},{L"F8",VK_F8},{L"F9",VK_F9},{L"F10",VK_F10},{L"F11",VK_F11},{L"F12",VK_F12}}}}},
+            {L"Menu key","keys","menu",ControlKind::choice},
+            {L"Fly key","keys","fly",ControlKind::choice},
+            {L"Speed key","keys","speed",ControlKind::choice},
+            {L"Silent key","keys","aim",ControlKind::choice}}},
         {L"Teleport", {}},
-        {L"Автопилот дрона", {{L"Скорость полёта (м/с)","drone","speed_mps",ControlKind::slider}}}};
+        {L"Drone autopilot", {{L"Drone flight speed (m/s)","drone","speed_mps",ControlKind::slider}}}};
     return data;
 }
 
@@ -65,7 +68,45 @@ static void line(Graphics& g, const Color& c, int x1, int y1, int x2, int y2, fl
     g.DrawLine(&p, x1, y1, x2, y2);
 }
 static void text(Graphics& g, const std::wstring& value, int x, int y, int w, int h,
-                 int size, bool bold, const Color& c) {
+                 int size, bool bold, const Color& c, bool stable_navigation=false) {
+    if(stable_navigation && w>0 && h>0) {
+        // GDI+ can round a few glyph edge pixels differently on repeated full
+        // rasters. Reuse the same small navigation glyph bitmap for cached tabs
+        // and full-frame comparisons. This cache is local to the render thread.
+        using Key=std::tuple<std::wstring,int,int,int,bool,ARGB>;
+        struct Entry {std::string pixels;uint64_t used;};
+        static thread_local std::map<Key,Entry> cache;
+        static thread_local uint64_t clock{};
+        Key key{value,w,h,size,bold,c.GetValue()};
+        auto found=cache.find(key);
+        if(found==cache.end()) {
+            if(cache.size()>=64) {
+                const auto oldest=std::min_element(cache.begin(),cache.end(),[](const auto& a,const auto& b){return a.second.used<b.second.used;});
+                cache.erase(oldest);
+            }
+            auto image=std::make_unique<Gdiplus::Bitmap>(w,h,PixelFormat32bppARGB);
+            {
+                Graphics raster(image.get());raster.Clear(Color(0,0,0,0));
+                raster.SetSmoothingMode(SmoothingModeAntiAlias);
+                raster.SetTextRenderingHint(TextRenderingHintAntiAliasGridFit);
+                text(raster,value,0,0,w,h,size,bold,c);
+            }
+            Rect region(0,0,w,h);BitmapData bits{};
+            if(image->LockBits(&region,ImageLockModeRead,PixelFormat32bppARGB,&bits)!=Ok)
+                throw std::runtime_error("Cannot cache navigation text");
+            std::string pixels(size_t(w)*h*4,'\0');
+            for(int row=0;row<h;++row)
+                std::memcpy(pixels.data()+size_t(row)*w*4,
+                    static_cast<const char*>(bits.Scan0)+ptrdiff_t(row)*bits.Stride,size_t(w)*4);
+            image->UnlockBits(&bits);
+            found=cache.emplace(std::move(key),Entry{std::move(pixels),0}).first;
+        }
+        found->second.used=++clock;
+        Gdiplus::Bitmap cached(w,h,w*4,PixelFormat32bppARGB,
+            reinterpret_cast<BYTE*>(found->second.pixels.data()));
+        g.DrawImage(&cached,x,y,w,h);
+        return;
+    }
     FontFamily family(L"Segoe UI");
     Font font(&family, static_cast<REAL>(size<=14?std::max(13,size):size), bold ? FontStyleBold : FontStyleRegular, UnitPixel);
     SolidBrush brush(c);
@@ -120,6 +161,10 @@ static void nav_icon(Graphics& g, int page, int x, int y, const Color& color) {
     }
 }
 static std::wstring display_value(const Control& c, const Json& value) {
+    if(c.section=="keys") {
+        const auto text=fpv::binding_key_name(value.get<int>());
+        return std::wstring(text.begin(),text.end());
+    }
     if (c.kind == ControlKind::choice) {
         for (const auto& item : c.choices) if (item.second == value) return item.first;
         return L"?";
@@ -127,8 +172,8 @@ static std::wstring display_value(const Control& c, const Json& value) {
     if (value.is_number()) {
         wchar_t result[80];
         if (c.key == "glass_strength"||(c.section=="radar"&&(c.key=="x"||c.key=="y"))) swprintf_s(result, L"%.0f%%", value.get<double>()*100);
-        else if(c.key=="multiplier") swprintf_s(result,L"%.2fx",value.get<double>());
-        else if(c.key=="fly_speed") swprintf_s(result,L"%.1f m/s",value.get<double>());
+        else if(c.key=="multiplier") swprintf_s(result,L"%.0fx",value.get<double>());
+        else if(c.key=="fly_speed") swprintf_s(result,L"%.0f m/s",value.get<double>());
         else if(c.key=="fov_degrees") swprintf_s(result,L"%.1f°",value.get<double>());
         else if (c.key == "smooth_lambda") swprintf_s(result, L"%.1f", value.get<double>());
         else swprintf_s(result, L"%.0f%s", value.get<double>(),
@@ -292,7 +337,7 @@ Bitmap Menu::render(const Json& settings, int client_width, int client_height, c
                  static_cast<int>(i)==page_?nav_selected:nav_unselected);
         text(g,translate(settings,pages()[i].title),box.left+s(47),box.top+s(11),
              box.right-box.left-s(55),box.bottom-box.top-s(10),
-             std::max(12,s(14)),false,static_cast<int>(i)==page_?p.text:(p.tinted_controls?p.muted:parse_color("#C0D2E1")));
+             std::max(12,s(14)),false,static_cast<int>(i)==page_?p.text:(p.tinted_controls?p.muted:parse_color("#C0D2E1")),true);
         hits_.push_back({box,{},static_cast<int>(i),-1});
     }
     text(g,translate(settings,pages()[page_].title),left+s(24),top+s(18),
@@ -326,9 +371,6 @@ Bitmap Menu::render(const Json& settings, int client_width, int client_height, c
     if(page_==4) {
         const int x=left+s(22), y=divider+s(17), w=right-left-s(44), gap=s(12), cw=(w-gap)/2;
         for(int i=0;i<4;++i){const int xx=x+(i%2)*(cw+gap),yy=y+(i/2)*s(80);RECT box{xx,yy,xx+cw,yy+s(68)};auto value=draw_control(g,p,controls[i],settings,box,scale);hits_.push_back({box,value,-1,i});}
-        const wchar_t* names[]={L"Save config",L"Load config",L"Diagnostic report",L"Exit application",
-                                L"Game smoothness (up to 120 FPS)", L"Restore game FPS limit"};
-        for(int i=0;i<int(std::size(names));++i){const int xx=x+(i%2)*(cw+gap),yy=y+s(174)+(i/2)*s(51);RECT box{xx,yy,xx+cw,yy+s(44)};brand::round_rect(g,RectF(float(xx),float(yy),float(cw),float(s(44))),float(s(9)),p.raised);text(g,translate(settings,names[i]),xx+s(14),yy+s(10),cw-s(28),s(26),s(14),false,p.text);hits_.push_back({box,box,-1,-1,300+i});}
         text(g,status,x,y+s(330),w,s(64),s(12),false,p.muted);
     }
     else
@@ -513,6 +555,7 @@ bool Menu::pointer_down(int x,int y,const Json& settings,MenuChange& change) {
         if(c.kind==ControlKind::color){esp_color_=hit.control;color_background_.reset();++view_revision_;return false;}
         if (c.kind==ControlKind::toggle) change.value=toggled_value(c,current);
         else if (c.kind==ControlKind::choice) {
+            if(c.choices.empty()) return false;
             size_t index=0;
             for (size_t i=0;i<c.choices.size();++i) if(c.choices[i].second==current){index=i+1;break;}
             change.value=c.choices[index%c.choices.size()].second;
@@ -541,6 +584,7 @@ bool Menu::adjust(const Hit& hit,int steps,const Json& settings,MenuChange& chan
     if(c.kind==ControlKind::color){esp_color_=hit.control;color_background_.reset();++view_revision_;return false;}
     if(c.kind==ControlKind::toggle) change.value=toggled_value(c,current);
     else if(c.kind==ControlKind::choice) {
+        if(c.choices.empty()) return false;
         int index{};for(size_t i=0;i<c.choices.size();++i) if(c.choices[i].second==current) index=int(i);
         const auto count=int(c.choices.size());index=((index+steps)%count+count)%count;change.value=c.choices[index].second;
     } else {

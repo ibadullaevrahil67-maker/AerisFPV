@@ -42,6 +42,7 @@ Json aeris_settings(const Config &c)
         {"survival", {{"god", c.god}, {"infinite_ammo", c.infinite_ammo}}},
         {"drone",{{"players",Json::array()},{"selected",""},{"status",""},{"ready",false},{"speed_mps",c.drone_speed},{"allies",c.drone_allies}}},
         {"teleport",{{"players",Json::array()},{"points",Json::array()},{"selected",""},{"status",""}}},
+        {"configs", {{"names",Json::array()}, {"busy",false}, {"message",""}}},
         {"keys", {{"menu", c.menu_key}, {"fly", c.fly_key}, {"speed", c.speed_key}, {"aim", c.aim_key}}}};
 }
 void apply_aeris_change(Config &c, const echo::MenuChange &change)
@@ -51,7 +52,7 @@ void apply_aeris_change(Config &c, const echo::MenuChange &change)
     }
     auto data = aeris_settings(c);
     if (!data.contains(change.section) || !data[change.section].contains(change.key))
-        throw std::runtime_error("unknown_menu_binding");
+        throw std::runtime_error("unknown_menu_binding:" + change.section + "." + change.key);
     data[change.section][change.key] = change.value;
     c.appearance = data["appearance"];
     c.visuals = data["esp"];
@@ -102,9 +103,9 @@ Json schema()
     slider("esp.max_distance_m", 1, 500, 500, 1);
     slider("aim.fov_degrees", 1, 90, 10, .5);
     slider("appearance.glass_strength", 0, 1, 1, .01);
-    slider("movement.fly_speed", 1, 20, 5, .5);
+    slider("movement.fly_speed", 1, 20, 5, 1);
     slider("drone.speed_mps", 5, 200, 200, 1);
-    slider("movement.multiplier", 1, 3, 1.5, .05);
+    slider("movement.multiplier", 1, 3, 2, 1);
     return result;
 }
 std::string resource(unsigned id)

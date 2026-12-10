@@ -15,8 +15,8 @@ namespace fpv
 {
 namespace
 {
-constexpr COLORREF background = RGB(21, 25, 29), panel = RGB(28, 34, 39), text = RGB(237, 240, 233),
-                   muted = RGB(179, 189, 195);
+constexpr COLORREF background = RGB(32, 40, 52), panel = RGB(44, 53, 66), text = RGB(226, 233, 242),
+                   muted = RGB(204, 214, 227);
 std::wstring wide(const std::string &value)
 {
     const int count = MultiByteToWideChar(CP_UTF8, MB_ERR_INVALID_CHARS, value.data(), int(value.size()), nullptr, 0);
@@ -268,7 +268,7 @@ struct LicensesWindow::Impl
         graphics.SetSmoothingMode(Gdiplus::SmoothingModeAntiAlias);
         wordmark(
             [&](float x1, float y1, float x2, float y2, bool suffix) {
-                Gdiplus::Pen pen(suffix ? Gdiplus::Color(255, 184, 211, 147) : Gdiplus::Color(255, 237, 240, 233),
+                Gdiplus::Pen pen(suffix ? Gdiplus::Color(255, 175, 195, 208) : Gdiplus::Color(255, 226, 233, 242),
                                  float(scale(2)));
                 graphics.DrawLine(&pen, x1, y1, x2, y2);
             },
@@ -350,7 +350,7 @@ struct LicensesWindow::Impl
                 FillRect(item->hDC, &item->rcItem, self->panel_brush);
                 const auto old = SelectObject(item->hDC, self->font);
                 SetBkMode(item->hDC, TRANSPARENT);
-                SetTextColor(item->hDC, item->itemState & ODS_DISABLED ? RGB(100, 110, 115) : RGB(184, 211, 147));
+                SetTextColor(item->hDC, item->itemState & ODS_DISABLED ? RGB(146, 160, 177) : RGB(175, 195, 208));
                 auto bounds = item->rcItem;
                 DrawTextW(item->hDC, L"Сохранить исходники и лицензии…", -1, &bounds,
                           DT_SINGLELINE | DT_CENTER | DT_VCENTER);
@@ -359,14 +359,14 @@ struct LicensesWindow::Impl
                 return TRUE;
             }
             const bool active = (item->itemState & ODS_SELECTED) != 0;
-            const auto brush = CreateSolidBrush(active ? RGB(46, 57, 51) : panel);
+            const auto brush = CreateSolidBrush(active ? RGB(57, 73, 91) : panel);
             FillRect(item->hDC, &item->rcItem, brush);
             DeleteObject(brush);
             if (item->itemID == UINT(-1))
                 return TRUE;
             const auto old = SelectObject(item->hDC, self->font);
             SetBkMode(item->hDC, TRANSPARENT);
-            SetTextColor(item->hDC, active ? RGB(184, 211, 147) : muted);
+            SetTextColor(item->hDC, active ? RGB(175, 195, 208) : muted);
             auto rect = item->rcItem;
             rect.left += self->scale(12);
             rect.right -= self->scale(8);

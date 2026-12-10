@@ -27,8 +27,11 @@ public:
     void input(Kind, int x, int y, int value);
     void focus(bool active);
     bool capture_escape() const;
+    bool wants_keyboard() const;
+    bool blocks_shortcut(int key) const;
     bool frame_due() const;
     int page() const;
+    bool glass_active() const;
     bool needs_runtime_data() const;
     int width() const;
     int height() const;

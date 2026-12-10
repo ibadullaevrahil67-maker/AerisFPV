@@ -52,7 +52,7 @@ def package(project, build, destination, devkit):
         raise RuntimeError("Application object files unavailable")
     for source in object_files:
         shutil.copy2(source, objects / source.name)
-    library_files = [build / "Release" / name for name in ("FpvCore.lib", "AerisMenu.lib", "NebulaMenu.lib")]
+    library_files = [build / "Release" / name for name in ("FpvCore.lib", "AerisMenu.lib", "NebulaMenu.lib", "GlassMaterial.lib")]
     library_files += [build / "third_party/nebula/freetype/Release/freetype.lib", devkit / "frida-core.lib"]
     for source in library_files:
         shutil.copy2(source, libraries / source.name)

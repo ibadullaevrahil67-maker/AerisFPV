@@ -272,7 +272,7 @@ int main()
         apply_aeris_change(loaded, {"esp", "rgb_box", false});
         check(!loaded.visuals["rgb_box"].get<bool>(), "Aeris RGB toggle changes runtime config");
         apply_aeris_change(loaded, {"movement", "fly_speed", 12.5});
-        expect_near(loaded.fly_speed, 12.5, "Aeris movement slider wired");
+        expect_near(loaded.fly_speed, 13, "Aeris movement slider stores whole metres per second");
         apply_aeris_change(loaded, {"esp", "max_distance_m", 900});
         expect_near(loaded.esp_distance, 500, "Aeris menu range bounded at runtime");
         loaded.appearance["ui_scale"] = 99.;
